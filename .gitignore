@@ -1,0 +1,33 @@
+# 데이터 (원본 · 가공 모두 커밋 금지)
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.zip
+
+# 비밀
+.env
+.env.*
+!.env.example
+
+# OS · 에디터
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+mlruns/
+wandb/
+*.pt
+*.pth
+*.joblib
