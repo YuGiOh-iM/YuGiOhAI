@@ -1,3 +1,5 @@
+<!-- 제목은 말머리로 시작: feat / fix / docs / refactor / test / chore   예) feat: 상권 지도 화면 추가 -->
+
 ## 무엇을 했나
 
 
