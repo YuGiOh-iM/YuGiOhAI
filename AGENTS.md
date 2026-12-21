@@ -1,4 +1,4 @@
-# AGENTS.md (ai)
+# AGENTS.md (YuGiOhAI)
 
 답변 · 보고는 한국어로.
 
