@@ -1,0 +1,23 @@
+name: PR 제목 검사
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  pr-title:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 말머리 확인
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          pattern='^(feat|fix|docs|refactor|test|chore)(\([^)]+\))?: .+'
+          if [[ "$TITLE" =~ $pattern ]]; then
+            echo "통과"
+          else
+            echo "::error::PR 제목은 'feat: 로그인 화면 추가'처럼 말머리로 시작해야 합니다. 쓸 수 있는 말머리: feat, fix, docs, refactor, test, chore"
+            exit 1
+          fi
