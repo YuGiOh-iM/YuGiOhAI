@@ -96,6 +96,22 @@ python preprocessing/build_train_panel.py \
 
 ---
 
+## join_localpay_panel.py
+
+`지역화폐_혜택_날짜표_합본.csv`를 최종 학습 패널(`train_panel_10cities_dong_day.csv`)에 `(date, city_nm)` 기준으로 `LEFT JOIN`합니다.
+
+```bash
+python preprocessing/join_localpay_panel.py \
+  --panel data/processed/train_panel/train_panel_10cities_dong_day.csv \
+  --localpay data/external/지역화폐_혜택_날짜표_합본.csv \
+  --out data/processed/train_panel/train_panel_10cities_dong_day.csv
+```
+
+- 추가 컬럼 5개 (`73열 → 78열`): `incentive_pct`, `charge_limit_manwon`, `cashback_pct`, `localpay_grade`, `mourning`
+- 미확인 기간은 `0`으로 채우지 않고 빈칸(`""`)으로 유지합니다.
+
+---
+
 ## build_population_admdong.py
 
 행정안전부 주민등록 인구통계(`20241231.csv`, `20251031.csv`, 공공데이터포털)에서 10개 시 **271개 행정동별 총인구 · 성별 · 10세 단위 연령대 · 2030/60+ 비중 · 평균연령**을 정제합니다.
