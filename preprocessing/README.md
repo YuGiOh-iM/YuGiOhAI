@@ -93,3 +93,39 @@ python preprocessing/build_train_panel.py \
   - `festival_detail_demo_hour.csv`: 96개 축제(±7일) 행사 동 한정 시간대 × 성별 × 연령 상세 집계 (FE 상세화면용)
   - `TRAIN_PANEL_QA.md`: 결측 · 용인 2024.10 복구 · 2024.12 CP949 검증 리포트
 - **오프라인 대면 업종(`amt_offline`, `cnt_offline`)**: `미디어/통신`, `공공/기업/단체` 대분류 및 `제조/도매`, `방문판매`, `무점포서비스` 중분류 제외.
+
+---
+
+## build_population_admdong.py
+
+행정안전부 주민등록 인구통계(`20241231.csv`, `20251031.csv`, 공공데이터포털)에서 10개 시 **271개 행정동별 총인구 · 성별 · 10세 단위 연령대 · 2030/60+ 비중 · 평균연령**을 정제합니다.
+
+```bash
+python preprocessing/build_population_admdong.py \
+  --pop-202412 data/raw/pop/20241231.csv \
+  --pop-202510 data/raw/pop/20251031.csv \
+  --boundary-dir data/external/boundary \
+  --out data/processed/population
+```
+
+- `20241231.csv`: **271/271개 동 100% 1:1 일치** (`총인구 6,461,561명`)
+- `20251031.csv`: 2025년 행정동 개편 3개 동(안양 박달1·2동, 용인 유림동)을 카드 기준 2024.04 코드로 매핑·합산해 **271/271개 동 100% 일치** (`총인구 6,479,544명`)
+
+---
+
+## build_air_quality_daily.py
+
+에어코리아 최종확정 측정자료(`2022.zip` ~ `2025.zip`)에서 10개 시 일별 미세먼지(**PM10 · PM2.5**)를 병렬 집계해 `(date, city)` 기준 **14,000행** 테이블을 생성합니다.
+
+```bash
+python preprocessing/build_air_quality_daily.py \
+  --zip-2022 data/raw/air/2022.zip \
+  --zip-2023 data/raw/air/2023.zip \
+  --zip-2024 data/raw/air/2024.zip \
+  --zip-2025 data/raw/air/2025.zip \
+  --out data/processed/air_quality \
+  --workers 6
+```
+
+- `도시대기` 측정망 우선 집계, 14,000행 전수 **원본 결측 0건 (100% 실측)**
+- 환경부 예보 등급 플래그(`pm10_bad >= 81`, `pm10_very_bad >= 151`, `pm25_bad >= 36`, `pm25_very_bad >= 76`, `air_bad_any`) 포함
