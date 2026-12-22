@@ -113,6 +113,24 @@ python preprocessing/build_population_admdong.py \
 
 ---
 
+## build_naver_search.py
+
+[네이버 데이터랩 검색어트렌드](https://datalab.naver.com/keyword/trendSearch.naver) 화면에서 내려받은 엑셀을 합쳐, 축제 35개 이름의 일별 검색량을 **96회차(event_id)**에 연결합니다. `pandas`와 `openpyxl`이 필요합니다.
+
+```bash
+python preprocessing/build_naver_search.py \
+  --xlsx-dir data/raw/naver_datalab \
+  --festivals data/processed/master_festivals.csv \
+  --out data/processed/naver_search
+```
+
+- 엑셀 받는 조건: 일간, 2022-01-01 ~ 2025-10-31, 기기·성별·연령 전체. 데이터랩 값은 파일마다 최댓값이 100인 상대값이라, 모든 파일의 주제어 1번에 `수원화성문화제`를 넣어 눈금을 맞춤
+- 생성 파일 (커밋 금지): `naver_search_daily.csv` (49,000행), `naver_search_event_daily.csv` (축제 앞뒤 60일, 11,747행), `naver_search_event_summary.csv` (96행), `naver_file_check.csv` (파일별 점검표)
+- **누수 주의**: 모델 입력으로는 축제 시작 전 값(`search_base_mean`, `search_pre28_mean`, `search_pre7_*`)만 사용. `search_fest_*`와 `search_peak_date`는 결과 해석용
+- 부천세계비보이대회 2024는 앞뒤 60일 검색량이 전부 0이라 빈칸 처리 (연결 95/96회차)
+
+---
+
 ## build_air_quality_daily.py
 
 에어코리아 최종확정 측정자료(`2022.zip` ~ `2025.zip`)에서 10개 시 일별 미세먼지(**PM10 · PM2.5**)를 병렬 집계해 `(date, city)` 기준 **14,000행** 테이블을 생성합니다.
