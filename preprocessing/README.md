@@ -60,11 +60,11 @@ python preprocessing/build_unified_master.py \
   --out data/processed/unified_master
 ```
 
-- 생성 파일 (`data/processed/unified_master/`, 커밋 금지):
-  - `master_external_dong_day.csv`: **408,800행** (292동 × 1,400일, 날씨·특보·축제500m/동일시·시경계인접동·스포츠/콘서트·`is_clean_control_day`·`is_clean_control_fest_only`·`has_card_data`·`has_events_data`)
-  - `master_festivals.csv`: **101건** (축제 + 결산 63건 + 실제 폴리곤 500m/인접 동 + 날씨·스포츠/콘서트 중첩 요약)
-  - `master_festival_flags_by_dong_day.csv`: **6,410행** (실제 폴리곤 500m `same` + 동일 시 `nb` + 시 경계 포함 `nb_all` 플래그)
-  - `master_weather_city_day.csv`: **16,800행** (12개 시 × 1,400일 보완 날씨 결측 0%, `min <= avg <= max` 100% 보장 + 기상특보)
+- 생성 파일 (`data/processed/unified_master/`, 커밋 금지, **기본 10개 시 = 메인 9개 시 + 부천, 271개 동**; 과천·이천은 2025년 10개월만 존재 & 스포츠/콘서트 미수집으로 기본 제외, 필요 시 `--include-partial-25`로 포함 가능):
+  - `master_external_dong_day.csv`: **379,400행** (271동 × 1,400일, 날씨·특보·축제500m/동일시·시경계인접동·스포츠/콘서트·`is_clean_control_day`·`is_clean_control_fest_only`·`has_card_data`·`has_events_data`)
+  - `master_festivals.csv`: **10개 시 축제** (결산 + 실제 폴리곤 500m/인접 동 + 날씨·스포츠/콘서트 중첩 요약)
+  - `master_festival_flags_by_dong_day.csv`: 실제 폴리곤 500m `same` + 동일 시 `nb` + 시 경계 포함 `nb_all` 플래그
+  - `master_weather_city_day.csv`: **14,000행** (10개 시 × 1,400일 보완 날씨 결측 0%, `min <= avg <= max` 100% 보장 + 기상특보)
 - 크로스체크 반영 보정 내역:
   - 기존 8방향 근사 500m를 실제 폴리곤 경계 거리로 보정(39건)하고, 장기 축제 4건(부천국제판타스틱영화제 2022~2024 · 이천 설봉산별빛축제 2025) 공식 행사장 좌표 보완
   - 축제 날짜 오타 2건 교정 (`안양충훈벚꽃축제 2025` `4/5~4/6`, `화성 정조효문화제 2023` `10/7~10/8`)

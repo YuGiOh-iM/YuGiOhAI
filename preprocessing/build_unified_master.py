@@ -1,11 +1,13 @@
 """
 외부 데이터(날씨 · 기상특보 · 지역축제/결산 · 스포츠/콘서트 · 행정동 경계) 통합 마스터 생성 스크립트
+- 기본 분석 범위: 10개 시 (메인 9개 시 + 부천, 271개 동)
+  * 과천 · 이천(2025.01~10만 존재, 스포츠·콘서트 미수집)은 기본 제외 (--include-partial-25 옵션으로 포함 가능)
 - 입력: 팀 구글 드라이브(07_추가확보데이터) 각 폴더의 CSV 및 경계 JSON/GeoJSON
 - 출력:
-  1) master_external_dong_day.csv (292동 x 1,400일 = 408,800행, 카드 매출에 (date, admi_cty_no) 1회 LEFT JOIN)
-  2) master_festivals.csv (101건: 축제 + 결산 + 실제 폴리곤 500m/인접 동 + 날씨·스포츠/콘서트 중첩 요약)
+  1) master_external_dong_day.csv (271동 x 1,400일 = 379,400행, 카드 매출에 (date, admi_cty_no) 1회 LEFT JOIN)
+  2) master_festivals.csv (10개 시 축제 + 결산 + 실제 폴리곤 500m/인접 동 + 날씨·스포츠/콘서트 중첩 요약)
   3) master_festival_flags_by_dong_day.csv (실제 폴리곤 500m same + 동일 시/시 경계 포함 인접 동 nb 플래그)
-  4) master_weather_city_day.csv (12개 시 x 1,400일 = 16,800행, 보완 날씨 + 기상특보, min<=avg<=max 100% 보장)
+  4) master_weather_city_day.csv (10개 시 x 1,400일 = 14,000행, 보완 날씨 + 기상특보, min<=avg<=max 100% 보장)
   5) QA_REPORT.md (무결성 검증, 크로스체크 수정 내역 및 8방향 근사 대비 보정 내역)
 
 실행 예시:
@@ -47,8 +49,9 @@ VERIFIED_DATE_FIXES = {
     "화성-정조효문화제-2023": ("2023-10-07", "2023-10-08", "2"),      # 기존 2023-10-07(1일) 누락 교정
 }
 
-# 스포츠·콘서트 수집 대상 10개 시 (과천·이천은 미수집)
+# 스포츠·콘서트 수집 대상 10개 시 (과천·이천은 미수집 및 2025.01~10만 존재하여 기본 제외)
 EVENTS_COLLECTED_GROUPS = {"main_9cities", "bucheon_22_24"}
+PARTIAL_25_CITIES = {"과천", "이천"}
 
 
 def load_csv(path):
@@ -65,18 +68,24 @@ def daterange(start_str, end_str):
         cur += timedelta(days=1)
 
 
-def build(weather_dir, festivals_dir, events_dir, boundary_dir, out_dir):
+def build(weather_dir, festivals_dir, events_dir, boundary_dir, out_dir, include_partial_25=False):
     os.makedirs(out_dir, exist_ok=True)
+    excluded_cities = set() if include_partial_25 else PARTIAL_25_CITIES
 
-    # 1. 행정동 경계 마스터 및 500m 매퍼 로드
+    # 1. 행정동 경계 마스터 및 500m 매퍼 로드 (기본 10개 시 271개 동)
     with open(os.path.join(boundary_dir, "admdong_12cities_master.json"), encoding="utf-8") as f:
-        dong_master = json.load(f)
+        dong_master_all = json.load(f)
+    dong_master = [
+        d for d in dong_master_all
+        if CITY_FULL_TO_SHORT[d["city_nm"]] not in excluded_cities
+    ]
     dong_by_code = {d["admi_cty_no"]: d for d in dong_master}
+    valid_codes = set(dong_by_code.keys())
     mapper = FestivalDongMapper(boundary_dir=boundary_dir)
 
-    # 2. 날씨 + 기상특보 통합 (12개 시 x 1,400일) + 기온 순서 역전 보정
-    w_rows = load_csv(os.path.join(weather_dir, "weather_daily.csv"))
-    ww_rows = load_csv(os.path.join(weather_dir, "weather_warning_daily.csv"))
+    # 2. 날씨 + 기상특보 통합 (10개 시 x 1,400일 = 14,000행) + 기온 순서 역전 보정
+    w_rows = [r for r in load_csv(os.path.join(weather_dir, "weather_daily.csv")) if r["city"] not in excluded_cities]
+    ww_rows = [r for r in load_csv(os.path.join(weather_dir, "weather_warning_daily.csv")) if r["city"] not in excluded_cities]
     ww_map = {(r["date"], r["city"]): r for r in ww_rows}
 
     weather_master = []
@@ -131,13 +140,16 @@ def build(weather_dir, festivals_dir, events_dir, boundary_dir, out_dir):
         w.writerows(weather_master)
     print(f"Saved master_weather_city_day.csv: {len(weather_master):,} rows (temp order fixed: {len(temp_fixed_log)})")
 
-    # 3. 스포츠·콘서트 교란 이벤트 로드
-    ef_rows = load_csv(os.path.join(events_dir, "event_flags_by_dong_day.csv"))
+    # 3. 스포츠·콘서트 교란 이벤트 로드 (대상 행정동만)
+    ef_rows = [
+        r for r in load_csv(os.path.join(events_dir, "event_flags_by_dong_day.csv"))
+        if r["admi_cty_no"] in valid_codes
+    ]
     ef_by_key = {(r["date"], r["admi_cty_no"]): r for r in ef_rows}
 
     # 4. 축제 + 결산 + 실제 폴리곤 500m/인접 동(동일 시 & 시 경계 포함) 매핑 + 날씨·이벤트 중첩 요약
-    f_rows = load_csv(os.path.join(festivals_dir, "festivals_2022_2025.csv"))
-    fb_rows = load_csv(os.path.join(festivals_dir, "festival_budget.csv"))
+    f_rows = [r for r in load_csv(os.path.join(festivals_dir, "festivals_2022_2025.csv")) if r["city"] not in excluded_cities]
+    fb_rows = [r for r in load_csv(os.path.join(festivals_dir, "festival_budget.csv")) if r["city"] not in excluded_cities]
     fb_by_id = {r["event_id"]: r for r in fb_rows}
 
     fest_dd = defaultdict(lambda: {
@@ -190,8 +202,12 @@ def build(weather_dir, festivals_dir, events_dir, boundary_dir, out_dir):
                 nb_same = sorted(nb_same_set)
                 nb_all = sorted(nb_all_set)
             else:
-                nb_same = [n["admi_cty_no"] for n in mres["neighbor_dongs_same_city"]]
-                nb_all = [n["admi_cty_no"] for n in mres["neighbor_dongs_all_12cities"]]
+                nb_same = [n["admi_cty_no"] for n in mres["neighbor_dongs_same_city"] if n["admi_cty_no"] in valid_codes]
+                nb_all = [n["admi_cty_no"] for n in mres["neighbor_dongs_all_12cities"] if n["admi_cty_no"] in valid_codes]
+
+            poly_500 = [c for c in poly_500 if c in valid_codes]
+            poly_500_nms = [dong_by_code[c]["dong_nm"] for c in poly_500]
+            old_500 = [c for c in old_500 if c in valid_codes]
 
             added = sorted(set(poly_500) - set(old_500))
             removed = sorted(set(old_500) - set(poly_500))
@@ -409,16 +425,21 @@ def build(weather_dir, festivals_dir, events_dir, boundary_dir, out_dir):
     print(f"Saved master_external_dong_day.csv: {row_cnt:,} rows")
 
     # 7. QA_REPORT.md 작성
+    n_cities = 12 if include_partial_25 else 10
+    n_dongs = len(dong_master)
     qa_lines = [
-        "# 외부 데이터 통합 마스터 QA 및 명세 보고서 (v2 — 크로스체크 반영, 2026-12-22)",
+        f"# 외부 데이터 통합 마스터 QA 및 명세 보고서 (v3 — {n_cities}개 시 확정본, 2026-12-22)",
         "",
-        "## 1. 통합 대상 및 결과 파일",
+        "## 1. 분석 범위 및 결과 파일",
+        f"- **분석 대상**: **{n_cities}개 시 ({n_dongs}개 동)** — 메인 9개 시(46개월: 2022.01~2025.10) + 부천시(36개월: 2022.01~2024.12)"
+        + ("" if include_partial_25 else " *(과천·이천은 2025.01~10 10개월만 존재 & 스포츠·콘서트 미수집으로 팀 합의에 따라 제외)*"),
+        "",
         "| 파일명 | 행 수 | 키(Join Key) | 설명 |",
         "|---|---:|---|---|",
-        f"| `master_external_dong_day.csv` | **{row_cnt:,}** | `(date, admi_cty_no)` | **모델 입력용 원스톱 통합 테이블** (292동 × 1,400일, 날씨·특보·축제500m/인접동·스포츠/콘서트·대조군 기준 포함) |",
-        f"| `master_festivals.csv` | **{len(master_festivals)}** | `event_id` | 축제 101건(분석 83 + 장기 18) + 결산(63건) + **실제 폴리곤 500m/인접 동** + 날씨·스포츠/콘서트 중첩 요약 |",
+        f"| `master_external_dong_day.csv` | **{row_cnt:,}** | `(date, admi_cty_no)` | **모델 입력용 원스톱 통합 테이블** ({n_dongs}동 × 1,400일, 날씨·특보·축제500m/인접동·스포츠/콘서트·대조군 기준 포함) |",
+        f"| `master_festivals.csv` | **{len(master_festivals)}** | `event_id` | {n_cities}개 시 축제 {len(master_festivals)}건 + 결산 + **실제 폴리곤 500m/인접 동** + 날씨·스포츠/콘서트 중첩 요약 |",
         f"| `master_festival_flags_by_dong_day.csv` | **{len(ff_out):,}** | `(date, admi_cty_no)` | 실제 폴리곤 기반 축제 500m(`same`) · 동일 시(`nb`) · 시 경계 포함(`nb_all`) 플래그 |",
-        f"| `master_weather_city_day.csv` | **{len(weather_master):,}** | `(date, city)` | 12개 시 × 1,400일 보완 날씨(`min <= avg <= max` 100% 보장) + 기상특보 |",
+        f"| `master_weather_city_day.csv` | **{len(weather_master):,}** | `(date, city)` | {n_cities}개 시 × 1,400일 보완 날씨(`min <= avg <= max` 100% 보장) + 기상특보 |",
         "",
         "## 2. 팀원 크로스체크 반영 내역 (v2 수정 완료)",
         "1. **축제 날짜 오타 2건 교정 (공식 원문 확인 완료)**:",
@@ -455,9 +476,10 @@ def main():
     parser.add_argument("--events-dir", required=True, help="event_flags_by_dong_day.csv 폴더")
     parser.add_argument("--boundary-dir", required=True, help="admdong_12cities_master.json, gyeonggi_12cities_full.geojson, admdong_neighbors.json 폴더")
     parser.add_argument("--out", required=True, help="통합 마스터 출력 폴더")
+    parser.add_argument("--include-partial-25", action="store_true", help="과천·이천(2025년 10개월)까지 포함할 때 사용 (기본 제외)")
     args = parser.parse_args()
 
-    build(args.weather_dir, args.festivals_dir, args.events_dir, args.boundary_dir, args.out)
+    build(args.weather_dir, args.festivals_dir, args.events_dir, args.boundary_dir, args.out, args.include_partial_25)
 
 
 if __name__ == "__main__":
