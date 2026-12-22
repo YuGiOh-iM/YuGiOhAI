@@ -171,6 +171,12 @@ def build(weather_dir, festivals_dir, events_dir, boundary_dir, out_dir, include
         if eid in VERIFIED_DATE_FIXES:
             r["start"], r["end"], r["days"] = VERIFIED_DATE_FIXES[eid]
 
+        # 최종 start~end 기준으로 weekend(토·일 포함 여부) 항상 재계산
+        r["weekend"] = "1" if any(
+            datetime.strptime(d, "%Y-%m-%d").date().weekday() >= 5
+            for d in daterange(r["start"], r["end"])
+        ) else "0"
+
         if (not r["lat"] or not r["lon"]) and eid in VERIFIED_COORDS:
             v_nm, v_lat, v_lon = VERIFIED_COORDS[eid]
             r["venue"] = v_nm
