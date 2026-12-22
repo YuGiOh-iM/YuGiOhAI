@@ -70,3 +70,26 @@ python preprocessing/build_unified_master.py \
   - 축제 날짜 오타 2건 교정 (`안양충훈벚꽃축제 2025` `4/5~4/6`, `화성 정조효문화제 2023` `10/7~10/8`)
   - 기온 순서 역전 6건 보정 (`ta_avg_f`가 실측 `[min, max]` 밖인 경우 실측 중간값 적용, `ta_avg_order_fixed=1` 표시)
   - `is_clean_control_day`에 시 경계 포함 축제/장기축제 인접 동(`fest_nb_all`, `long_fest_nb_all`)과 동일 동 스포츠·콘서트 제외 반영, 과천·이천 미수집 구분용 `has_events_data` 추가
+
+---
+
+## build_train_panel.py
+
+10개 시(메인 9개 시 46개월 + 부천 36개월) 원천 카드 데이터(`경기도_카드소비데이터.zip`)를 일별로 스트리밍 집계하고, 10개 시 외부 통합 마스터(`379,400행`) 및 공휴일·연휴·2025 소비쿠폰 변수를 결합해 **최종 모델 학습용 데이터셋**을 생성합니다.
+
+```bash
+python preprocessing/build_train_panel.py \
+  --card-zip 경기도_카드소비데이터.zip \
+  --override-zip 202410=data/raw/202410_fixed.zip \
+  --master-dir data/processed/unified_master \
+  --out data/processed/train_panel \
+  --workers 6
+```
+
+- 외부 라이브러리 없이 표준 Python 병렬 처리(`multiprocessing`)로 동작합니다.
+- 생성 파일 (`data/processed/train_panel/`, 커밋 금지):
+  - `train_panel_10cities_dong_day.csv`: **379,400행** (271동 × 1,400일, 외부 마스터 + 공휴일/소비쿠폰 + 전체/오프라인/9개 대분류 매출·건수)
+  - `card_daily_10cities_by_cat.csv`: 일 × 행정동 × 대분류 Long 테이블
+  - `festival_detail_demo_hour.csv`: 96개 축제(±7일) 행사 동 한정 시간대 × 성별 × 연령 상세 집계 (FE 상세화면용)
+  - `TRAIN_PANEL_QA.md`: 결측 · 용인 2024.10 복구 · 2024.12 CP949 검증 리포트
+- **오프라인 대면 업종(`amt_offline`, `cnt_offline`)**: `미디어/통신`, `공공/기업/단체` 대분류 및 `제조/도매`, `방문판매`, `무점포서비스` 중분류 제외.
