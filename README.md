@@ -59,7 +59,7 @@ iM Digital Banker Academy 유희왕 팀 프로젝트이며 기간은 2026-12-21 
 
 1. `main`에서 브랜치를 딴다: `feat/기능`, `fix/버그`, `docs/문서`
 2. PR 제목은 말머리로 시작한다: `feat: 무엇을 했는지` (feat · fix · docs · refactor · test · chore). 없으면 병합이 막힌다.
-3. PR을 올리고 팀원 1명 승인 후 병합한다. `main`에 직접 push하지 않는다.
+3. PR을 올리고 제목 검사를 통과하면 병합한다. `main`에 직접 push하지 않는다.
 4. 병합하면 작업 브랜치는 자동으로 지워진다.
 
 자세한 규칙: [팀 컨벤션](https://github.com/YuGiOh-iM/.github/blob/main/CONTRIBUTING.md)
