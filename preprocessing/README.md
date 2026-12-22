@@ -16,6 +16,23 @@ python preprocessing/aggregate_monthly.py --out data/processed/monthly 카드소
 
 ---
 
+## build_admdong_boundaries.py
+
+`vuski/admdongkor` `HangJeongDong_ver20240401.geojson`에서 경기도 12개 시(메인 9개 시 + 부천 · 과천 · 이천) **292개 행정동 경계 · 인접 동 사전 · FE 지도용 경량 GeoJSON**을 생성합니다.
+
+```bash
+# 자동 다운로드 후 생성
+python preprocessing/build_admdong_boundaries.py --out data/external/boundary
+
+# 로컬 GeoJSON 파일 사용 시
+python preprocessing/build_admdong_boundaries.py --geojson path/to/HangJeongDong_ver20240401.geojson --out data/external/boundary
+```
+
+- 카드 데이터 46개월 전 기간(부천 3개 구 37개 동 포함)과 **292/292개 동 100% 1:1 일치** (`ver20251001` 미매칭 3개 동: 안양 박달1·2동, 용인 유림동 해결)
+- 생성 파일 (커밋 금지): `admdong_12cities_master.csv/.json`, `admdong_neighbors.json`, `gyeonggi_10cities_full/fe.geojson` (271동, FE 341KB), `gyeonggi_12cities_full/fe.geojson` (292동, FE 381KB)
+
+---
+
 ## map_festival_to_dongs.py
 
 `admdongkor ver20240401` 실제 행정동 폴리곤 경계(12개 시 292개 동 100% 일치)를 기준으로, 축제 좌표 `(lat, lon)`에서 **500m 반경 내 행정동(`same`)**과 **동일 시 · 12개 시 인접 동(`nb`)**을 계산합니다. 외부 GIS 라이브러리 없이 표준 Python만으로 동작합니다.
