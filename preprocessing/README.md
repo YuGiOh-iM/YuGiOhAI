@@ -129,3 +129,21 @@ python preprocessing/build_air_quality_daily.py \
 
 - `도시대기` 측정망 우선 집계, 14,000행 전수 **원본 결측 0건 (100% 실측)**
 - 환경부 예보 등급 플래그(`pm10_bad >= 81`, `pm10_very_bad >= 151`, `pm25_bad >= 36`, `pm25_very_bad >= 76`, `air_bad_any`) 포함
+
+---
+
+## build_market_flags.py
+
+공공데이터포털 [전국전통시장표준데이터](https://www.data.go.kr/data/15012894/standard.do)에서 10개 시 전통시장을 골라 행정동 코드(`admi_cty_no`)를 붙이고, 271개 동별 시장 수와 축제 회차별 주변 시장 여부를 계산합니다. 온누리상품권 환급처럼 전통시장에서만 열리는 행사가 어느 동에 걸리는지 구분할 때 씁니다.
+
+```bash
+python preprocessing/build_market_flags.py \
+  --market data/raw/market/전국전통시장표준데이터.csv \
+  --boundary-dir data/external/boundary \
+  --festivals data/processed/master_festivals.csv \
+  --out data/processed/market
+```
+
+- 생성 파일 (커밋 금지): `traditional_markets_10cities.csv` (71곳), `market_by_dong.csv` (271동, 시장 있는 동 60개), `festival_market_flags.csv` (96회차, 500m 동에 시장이 있는 회차 36개)
+- 경계 밖에 찍힌 좌표는 1km 안 가장 가까운 동으로 붙이고 `boundary_gap_m`에 거리를 남김 (궁평항 1곳, 25m)
+- 2026-11-09 기준 목록이라 그 전에 문 닫은 시장은 빠져 있을 수 있고, 온누리상품권 사용 여부는 원본이 비어 있어 알 수 없음
