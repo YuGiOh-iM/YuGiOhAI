@@ -1,0 +1,2938 @@
+- event_id: 과천-과천공연예술축제-2025
+  city: 과천
+  name: 과천공연예술축제
+  year: 2025
+  start: '2025-09-19'
+  end: '2025-09-21'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 과천시민회관
+  lon: 126.989031722864
+  lat: 37.4284076010021
+  main_dong: '41290510'
+  main_dong_name: 중앙동
+  dongs_500m:
+  - '41290510'
+  - '41290530'
+  - '41290515'
+  dongs_500m_names:
+  - 중앙동
+  - 별양동
+  - 원문동
+  budget:
+    total_cost_won: 1373612610
+    revenue_won: 0
+    net_cost_won: 1373612610
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 과천축제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 광명-경기정원문화박람회-2023
+  city: 광명
+  name: 경기정원문화박람회
+  year: 2023
+  start: '2023-10-06'
+  end: '2023-10-08'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 광명새빛공원 주차장
+  lon: 126.88705149411
+  lat: 37.4137495534576
+  main_dong: '41210655'
+  main_dong_name: 일직동
+  dongs_500m:
+  - '41210655'
+  - '41171600'
+  dongs_500m_names:
+  - 일직동
+  - 석수2동
+  budget:
+    total_cost_won: 918573910
+    revenue_won: 0
+    net_cost_won: 918573910
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 2023 제11회 경기정원문화박람회
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 광명-광명동굴대한민국와인페스티벌-2024
+  city: 광명
+  name: 광명동굴 대한민국 와인페스티벌
+  year: 2024
+  start: '2024-10-04'
+  end: '2024-10-06'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 광명동굴
+  lon: 126.86573588470833
+  lat: 37.42646315305282
+  main_dong: '41210660'
+  main_dong_name: 학온동
+  dongs_500m:
+  - '41210660'
+  - '41210650'
+  dongs_500m_names:
+  - 학온동
+  - 소하2동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://kyeonggi.com/article/20240926580095
+  note: 신규 후보, 광명동굴 일원(학온동). 2022·2023·2025 개최 기록 없음
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 광명-페스티벌광명-2022
+  city: 광명
+  name: 페스티벌 광명
+  year: 2022
+  start: '2022-10-08'
+  end: '2022-10-09'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 한글날
+  venue: 철산역 7호선
+  lon: 126.868211027014
+  lat: 37.4761928424537
+  main_dong: '41210610'
+  main_dong_name: 철산3동
+  dongs_500m:
+  - '41210610'
+  - '41210600'
+  - '41210620'
+  dongs_500m_names:
+  - 철산3동
+  - 철산2동
+  - 철산4동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: '사용자 제공(공식 안내: 2022.10.8.(토)~10.9.(일) 11:00~22:00)'
+  note: 사용자 확인
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 광명-페스티벌광명-2023
+  city: 광명
+  name: 페스티벌 광명
+  year: 2023
+  start: '2023-10-21'
+  end: '2023-10-22'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 광명시민체육관
+  lon: 126.87081290343576
+  lat: 37.46341488696885
+  main_dong: '41210631'
+  main_dong_name: 하안1동
+  dongs_500m:
+  - '41210631'
+  - '41210632'
+  dongs_500m_names:
+  - 하안1동
+  - 하안2동
+  budget:
+    total_cost_won: 448816760
+    revenue_won: 0
+    net_cost_won: 448816760
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 페스티벌 광명
+  date_source: http://www.metroseoul.co.kr/article/20230925500623
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 광명-페스티벌광명-2024
+  city: 광명
+  name: 페스티벌 광명
+  year: 2024
+  start: '2024-09-28'
+  end: '2024-09-29'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 광명시민체육관
+  lon: 126.87081290343576
+  lat: 37.46341488696885
+  main_dong: '41210631'
+  main_dong_name: 하안1동
+  dongs_500m:
+  - '41210631'
+  - '41210632'
+  dongs_500m_names:
+  - 하안1동
+  - 하안2동
+  budget:
+    total_cost_won: 439337450
+    revenue_won: 0
+    net_cost_won: 439337450
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 페스티벌 광명
+  date_source: https://www.kyeonggi.com/article/20240910580109
+  note: 사전 보도
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 광명-페스티벌광명-2025
+  city: 광명
+  name: 페스티벌 광명
+  year: 2025
+  start: '2025-10-03'
+  end: '2025-10-04'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  venue: 철산역 7호선
+  lon: 126.868211027014
+  lat: 37.4761928424537
+  main_dong: '41210610'
+  main_dong_name: 철산3동
+  dongs_500m:
+  - '41210610'
+  - '41210600'
+  - '41210620'
+  dongs_500m_names:
+  - 철산3동
+  - 철산2동
+  - 철산4동
+  budget:
+    total_cost_won: 493976790
+    revenue_won: 0
+    net_cost_won: 493976790
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 페스티벌 광명
+  date_source: https://www.asiae.co.kr/en/article/2025090108463003269
+  note: 영문 사전 보도
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-복사골예술제-2022
+  city: 부천
+  name: 복사골예술제
+  year: 2022
+  start: '2022-09-16'
+  end: '2022-09-18'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 부천시청 잔디광장 · 중앙공원 · 부천아트센터 · 복사골문화센터
+  lon: 126.76602942027812
+  lat: 37.50350635538343
+  main_dong: '41192630'
+  main_dong_name: 중1동
+  dongs_500m:
+  - '41192630'
+  - '41192650'
+  - '41192660'
+  - '41192620'
+  - '41192640'
+  - '41192680'
+  - '41192670'
+  - '41192690'
+  dongs_500m_names:
+  - 중1동
+  - 중3동
+  - 중4동
+  - 중동
+  - 중2동
+  - 상1동
+  - 상동
+  - 상2동
+  budget:
+    total_cost_won: 354574180
+    revenue_won: 0
+    net_cost_won: 354574180
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 복사골예술제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-복사골예술제-2023
+  city: 부천
+  name: 복사골예술제
+  year: 2023
+  start: '2023-05-05'
+  end: '2023-05-07'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 어린이날
+  venue: 부천시청 잔디광장 · 중앙공원 · 부천아트센터 · 복사골문화센터
+  lon: 126.76602942027812
+  lat: 37.50350635538343
+  main_dong: '41192630'
+  main_dong_name: 중1동
+  dongs_500m:
+  - '41192630'
+  - '41192650'
+  - '41192660'
+  - '41192620'
+  - '41192640'
+  - '41192680'
+  - '41192670'
+  - '41192690'
+  dongs_500m_names:
+  - 중1동
+  - 중3동
+  - 중4동
+  - 중동
+  - 중2동
+  - 상1동
+  - 상동
+  - 상2동
+  budget:
+    total_cost_won: 360000000
+    revenue_won: 0
+    net_cost_won: 360000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 복사골예술제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천세계비보이대회-2022
+  city: 부천
+  name: 부천 세계비보이대회
+  year: 2022
+  start: '2022-09-30'
+  end: '2022-10-02'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 부천역 북부광장
+  lon: 126.782781176409
+  lat: 37.4847055335107
+  main_dong: '41192520'
+  main_dong_name: 심곡2동
+  dongs_500m:
+  - '41192520'
+  - '41192510'
+  - '41194510'
+  - '41194520'
+  dongs_500m_names:
+  - 심곡2동
+  - 심곡1동
+  - 심곡본1동
+  - 심곡본동
+  budget:
+    total_cost_won: 473700000
+    revenue_won: 93000000
+    net_cost_won: 380700000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천 세계비보이 대회
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천세계비보이대회-2023
+  city: 부천
+  name: 부천 세계비보이대회
+  year: 2023
+  start: '2023-07-22'
+  end: '2023-07-23'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 부천체육관
+  lon: 126.7632385988074
+  lat: 37.513420835860586
+  main_dong: '41192660'
+  main_dong_name: 중4동
+  dongs_500m:
+  - '41192660'
+  - '41192610'
+  - '41192700'
+  - '41192650'
+  dongs_500m_names:
+  - 중4동
+  - 약대동
+  - 상3동
+  - 중3동
+  budget:
+    total_cost_won: 462260000
+    revenue_won: 83348000
+    net_cost_won: 378912000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천 세계비보이 대회
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천세계비보이대회-2024
+  city: 부천
+  name: 부천 세계비보이대회
+  year: 2024
+  start: '2024-09-28'
+  end: '2024-09-29'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 부천시청
+  lon: 126.76602942027812
+  lat: 37.50350635538343
+  main_dong: '41192630'
+  main_dong_name: 중1동
+  dongs_500m:
+  - '41192630'
+  - '41192650'
+  - '41192660'
+  dongs_500m_names:
+  - 중1동
+  - 중3동
+  - 중4동
+  budget:
+    total_cost_won: 390767670
+    revenue_won: 118000000
+    net_cost_won: 272767670
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천 세계비보이 대회
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천국제만화축제-2022
+  city: 부천
+  name: 부천국제만화축제
+  year: 2022
+  start: '2022-09-30'
+  end: '2022-10-03'
+  days: 4
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  venue: 한국만화박물관
+  lon: 126.742139781118
+  lat: 37.5086301809277
+  main_dong: '41192700'
+  main_dong_name: 상3동
+  dongs_500m:
+  - '41192700'
+  - '41192690'
+  dongs_500m_names:
+  - 상3동
+  - 상2동
+  budget:
+    total_cost_won: 494486717
+    revenue_won: 80000000
+    net_cost_won: 414486717
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천국제만화축제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천국제만화축제-2023
+  city: 부천
+  name: 부천국제만화축제
+  year: 2023
+  start: '2023-09-14'
+  end: '2023-09-17'
+  days: 4
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap: []
+  venue: 한국만화박물관
+  lon: 126.742139781118
+  lat: 37.5086301809277
+  main_dong: '41192700'
+  main_dong_name: 상3동
+  dongs_500m:
+  - '41192700'
+  - '41192690'
+  dongs_500m_names:
+  - 상3동
+  - 상2동
+  budget:
+    total_cost_won: 680039619
+    revenue_won: 100000000
+    net_cost_won: 580039619
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천국제만화축제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천국제만화축제-2024
+  city: 부천
+  name: 부천국제만화축제
+  year: 2024
+  start: '2024-10-03'
+  end: '2024-10-06'
+  days: 4
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  venue: 한국만화박물관
+  lon: 126.742139781118
+  lat: 37.5086301809277
+  main_dong: '41192700'
+  main_dong_name: 상3동
+  dongs_500m:
+  - '41192700'
+  - '41192690'
+  dongs_500m_names:
+  - 상3동
+  - 상2동
+  budget:
+    total_cost_won: 514738121
+    revenue_won: 100000000
+    net_cost_won: 414738121
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천국제만화축제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천국제애니메이션페스티벌-2022
+  city: 부천
+  name: 부천국제애니메이션페스티벌
+  year: 2022
+  start: '2022-10-21'
+  end: '2022-10-25'
+  days: 5
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap: []
+  venue: 한국만화박물관
+  lon: 126.742139781118
+  lat: 37.5086301809277
+  main_dong: '41192700'
+  main_dong_name: 상3동
+  dongs_500m:
+  - '41192700'
+  - '41192690'
+  dongs_500m_names:
+  - 상3동
+  - 상2동
+  budget:
+    total_cost_won: 1217671552
+    revenue_won: 0
+    net_cost_won: 1217671552
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천국제애니메이션페스티벌
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천국제애니메이션페스티벌-2023
+  city: 부천
+  name: 부천국제애니메이션페스티벌
+  year: 2023
+  start: '2023-10-20'
+  end: '2023-10-24'
+  days: 5
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap: []
+  venue: 한국만화박물관
+  lon: 126.742139781118
+  lat: 37.5086301809277
+  main_dong: '41192700'
+  main_dong_name: 상3동
+  dongs_500m:
+  - '41192700'
+  - '41192690'
+  dongs_500m_names:
+  - 상3동
+  - 상2동
+  budget:
+    total_cost_won: 1426950771
+    revenue_won: 0
+    net_cost_won: 1426950771
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천국제애니메이션페스티벌
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-부천국제판타스틱영화제-2022
+  city: 부천
+  name: 부천국제판타스틱영화제
+  year: 2022
+  start: '2022-07-07'
+  end: '2022-07-17'
+  days: 11
+  type: 장기
+  weekend: true
+  holiday_overlap: []
+  budget:
+    total_cost_won: 3299999397
+    revenue_won: 0
+    net_cost_won: 3299999397
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천국제판타스틱영화제
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+  exclude_reason:
+  - 장소 미확정
+- event_id: 부천-부천국제판타스틱영화제-2023
+  city: 부천
+  name: 부천국제판타스틱영화제
+  year: 2023
+  start: '2023-06-29'
+  end: '2023-07-09'
+  days: 11
+  type: 장기
+  weekend: true
+  holiday_overlap: []
+  budget:
+    total_cost_won: 3300000000
+    revenue_won: 0
+    net_cost_won: 3300000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천국제판타스틱영화제
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+  exclude_reason:
+  - 장소 미확정
+- event_id: 부천-부천국제판타스틱영화제-2024
+  city: 부천
+  name: 부천국제판타스틱영화제
+  year: 2024
+  start: '2024-07-04'
+  end: '2024-07-14'
+  days: 11
+  type: 장기
+  weekend: true
+  holiday_overlap: []
+  budget:
+    total_cost_won: 2880000000
+    revenue_won: 0
+    net_cost_won: 2880000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 부천국제판타스틱영화제
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+  exclude_reason:
+  - 장소 미확정
+- event_id: 부천-원미산진달래축제-2023
+  city: 부천
+  name: 원미산 진달래축제
+  year: 2023
+  start: '2023-04-01'
+  end: '2023-04-02'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 진달래동산
+  lon: 126.79907423818851
+  lat: 37.49982801524191
+  main_dong: '41192590'
+  main_dong_name: 춘의동
+  dongs_500m:
+  - '41192590'
+  - '41192540'
+  dongs_500m_names:
+  - 춘의동
+  - 원미1동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 뉴스 기사
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 부천-원미산진달래축제-2024
+  city: 부천
+  name: 원미산 진달래축제
+  year: 2024
+  start: '2024-03-30'
+  end: '2024-03-31'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 진달래동산
+  lon: 126.79907423818851
+  lat: 37.49982801524191
+  main_dong: '41192590'
+  main_dong_name: 춘의동
+  dongs_500m:
+  - '41192590'
+  - '41192540'
+  dongs_500m_names:
+  - 춘의동
+  - 원미1동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 뉴스 기사
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원문화재야행-2022
+  city: 수원
+  name: 수원 문화재 야행
+  year: 2022
+  start: '2022-08-12'
+  end: '2022-08-14'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 화성행궁
+  lon: 127.014041185109
+  lat: 37.2819144990562
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 화서1동
+  budget:
+    total_cost_won: 565392130
+    revenue_won: 233480920
+    net_cost_won: 331911210
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원 문화재 야행
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원문화재야행-2023
+  city: 수원
+  name: 수원 문화재 야행
+  year: 2023
+  start: '2023-08-11'
+  end: '2023-08-13'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 화성행궁
+  lon: 127.014041185109
+  lat: 37.2819144990562
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 화서1동
+  budget:
+    total_cost_won: 410776800
+    revenue_won: 170165670
+    net_cost_won: 240611130
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원 문화재 야행
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원문화재야행-2024
+  city: 수원
+  name: 수원 문화재 야행
+  year: 2024
+  start: '2024-05-31'
+  end: '2024-06-01'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 화성행궁
+  lon: 127.014041185109
+  lat: 37.2819144990562
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 화서1동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 뉴스 기사
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원문화재야행-2025
+  city: 수원
+  name: 수원 문화재 야행
+  year: 2025
+  start: '2025-06-13'
+  end: '2025-06-15'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 화성행궁
+  lon: 127.014041185109
+  lat: 37.2819144990562
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 화서1동
+  budget:
+    total_cost_won: 436871820
+    revenue_won: 738400
+    net_cost_won: 436133420
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원 문화재 야행
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원연극축제-2022
+  city: 수원
+  name: 수원연극축제
+  year: 2022
+  start: '2022-05-20'
+  end: '2022-05-22'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 경기상상캠퍼스
+  lon: 126.98407213168088
+  lat: 37.26665063256984
+  main_dong: '41113560'
+  main_dong_name: 서둔동
+  dongs_500m:
+  - '41113560'
+  dongs_500m_names:
+  - 서둔동
+  budget:
+    total_cost_won: 525611070
+    revenue_won: 97000000
+    net_cost_won: 428611070
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원연극축제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원연극축제-2023
+  city: 수원
+  name: 수원연극축제
+  year: 2023
+  start: '2023-05-20'
+  end: '2023-05-21'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 경기상상캠퍼스
+  lon: 126.98407213168088
+  lat: 37.26665063256984
+  main_dong: '41113560'
+  main_dong_name: 서둔동
+  dongs_500m:
+  - '41113560'
+  dongs_500m_names:
+  - 서둔동
+  budget:
+    total_cost_won: 551208210
+    revenue_won: 57208210
+    net_cost_won: 494000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원연극축제
+  date_source: http://www.newsworks.co.kr/news/articleView.html?idxno=737242
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원연극축제-2024
+  city: 수원
+  name: 수원연극축제
+  year: 2024
+  start: '2024-05-18'
+  end: '2024-05-19'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 경기상상캠퍼스
+  lon: 126.98407213168088
+  lat: 37.26665063256984
+  main_dong: '41113560'
+  main_dong_name: 서둔동
+  dongs_500m:
+  - '41113560'
+  dongs_500m_names:
+  - 서둔동
+  budget:
+    total_cost_won: 515350000
+    revenue_won: 63000000
+    net_cost_won: 452350000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원연극축제
+  date_source: https://www.metroseoul.co.kr/article/20240507500115
+  note: 사전 보도
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원연극축제-2025
+  city: 수원
+  name: 수원연극축제
+  year: 2025
+  start: '2025-05-17'
+  end: '2025-05-18'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 경기상상캠퍼스
+  lon: 126.98407213168088
+  lat: 37.26665063256984
+  main_dong: '41113560'
+  main_dong_name: 서둔동
+  dongs_500m:
+  - '41113560'
+  dongs_500m_names:
+  - 서둔동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289254078977
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 수원-수원화성미디어아트-2022
+  city: 수원
+  name: 수원화성 미디어아트
+  year: 2022
+  start: '2022-09-23'
+  end: '2022-10-23'
+  days: 31
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  - 한글날
+  - 한글날 대체 휴일
+  venue: 수원화성 화서문
+  lon: 127.00968676672653
+  lat: 37.285573154446205
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41111580'
+  - '41115690'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 영화동
+  - 화서2동
+  - 화서1동
+  budget:
+    total_cost_won: 2005296120
+    revenue_won: 1040409060
+    net_cost_won: 964887060
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원화성 미디어아트쇼
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 수원-수원화성미디어아트-2023
+  city: 수원
+  name: 수원화성 미디어아트
+  year: 2023
+  start: '2023-10-06'
+  end: '2023-11-04'
+  days: 30
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 한글날
+  venue: 수원화성 화서문
+  lon: 127.00968676672653
+  lat: 37.285573154446205
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41111580'
+  - '41115690'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 영화동
+  - 화서2동
+  - 화서1동
+  budget:
+    total_cost_won: 1713217460
+    revenue_won: 864805730
+    net_cost_won: 848411730
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원화성 미디어아트쇼
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 수원-수원화성미디어아트-2024
+  city: 수원
+  name: 수원화성 미디어아트
+  year: 2024
+  start: '2024-09-28'
+  end: '2024-10-20'
+  days: 23
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  - 국군의 날
+  - 한글날
+  venue: 수원화성 화서문
+  lon: 127.00968676672653
+  lat: 37.285573154446205
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41111580'
+  - '41115690'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 영화동
+  - 화서2동
+  - 화서1동
+  budget:
+    total_cost_won: 1592021426
+    revenue_won: 838716203
+    net_cost_won: 753305223
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원화성 미디어아트쇼
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 수원-수원화성미디어아트-2025
+  city: 수원
+  name: 수원화성 미디어아트
+  year: 2025
+  start: '2025-09-27'
+  end: '2025-10-12'
+  days: 16
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  - 추석
+  - 추석 다음날
+  - 추석 대체 휴일
+  - 추석 전날
+  - 한글날
+  venue: 수원화성 화서문
+  lon: 127.00968676672653
+  lat: 37.285573154446205
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41111580'
+  - '41115690'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 영화동
+  - 화서2동
+  - 화서1동
+  budget:
+    total_cost_won: 1199322880
+    revenue_won: 2848980
+    net_cost_won: 1196473900
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원화성 미디어아트쇼
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 수원-수원화성문화제-2022
+  city: 수원
+  name: 수원화성문화제
+  year: 2022
+  start: '2022-10-07'
+  end: '2022-10-09'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 한글날
+  venue: 화성행궁
+  lon: 127.014041185109
+  lat: 37.2819144990562
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 화서1동
+  budget:
+    total_cost_won: 1429100306
+    revenue_won: 49245980
+    net_cost_won: 1379854326
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원화성문화제
+  date_source: http://www.thereport.co.kr/news/articleView.html?idxno=24709
+  status: 분석 대상
+  long_event_overlap:
+  - 수원-수원화성미디어아트-2022
+- event_id: 수원-수원화성문화제-2023
+  city: 수원
+  name: 수원화성문화제
+  year: 2023
+  start: '2023-10-07'
+  end: '2023-10-09'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 한글날
+  venue: 화성행궁
+  lon: 127.014041185109
+  lat: 37.2819144990562
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 화서1동
+  budget:
+    total_cost_won: 1429100306
+    revenue_won: 48259670
+    net_cost_won: 1380840636
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원화성문화제
+  date_source: http://www.newsworks.co.kr/news/articleView.html?idxno=737694
+  status: 분석 대상
+  long_event_overlap:
+  - 수원-수원화성미디어아트-2023
+- event_id: 수원-수원화성문화제-2024
+  city: 수원
+  name: 수원화성문화제
+  year: 2024
+  start: '2024-10-04'
+  end: '2024-10-06'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 화성행궁
+  lon: 127.014041185109
+  lat: 37.2819144990562
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 화서1동
+  budget:
+    total_cost_won: 2224446769
+    revenue_won: 741742000
+    net_cost_won: 1482704769
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원화성문화제
+  date_source: https://www.newspim.com/news/view/20241224000558
+  status: 분석 대상
+  long_event_overlap:
+  - 수원-수원화성미디어아트-2024
+- event_id: 수원-수원화성문화제-2025
+  city: 수원
+  name: 수원화성문화제
+  year: 2025
+  start: '2025-09-27'
+  end: '2025-10-04'
+  days: 8
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  venue: 화성행궁
+  lon: 127.014041185109
+  lat: 37.2819144990562
+  main_dong: '41115740'
+  main_dong_name: 행궁동
+  dongs_500m:
+  - '41115740'
+  - '41115680'
+  dongs_500m_names:
+  - 행궁동
+  - 화서1동
+  budget:
+    total_cost_won: 2507467000
+    revenue_won: 873444000
+    net_cost_won: 1634023000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 수원화성문화제
+  date_source: https://www.kgnews.co.kr/news/article.html?no=862102
+  status: 분석 대상
+  long_event_overlap:
+  - 수원-수원화성미디어아트-2025
+- event_id: 시흥-시흥갯골축제-2022
+  city: 시흥
+  name: 시흥갯골축제
+  year: 2022
+  start: '2022-09-23'
+  end: '2022-09-25'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 시흥갯골생태공원
+  lon: 126.780983949421
+  lat: 37.3906904238162
+  main_dong: '41390631'
+  main_dong_name: 장곡동
+  dongs_500m:
+  - '41390631'
+  - '41390531'
+  dongs_500m_names:
+  - 장곡동
+  - 신현동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: http://www.fnnews.com/news/202206060854284499
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 시흥-시흥갯골축제-2023
+  city: 시흥
+  name: 시흥갯골축제
+  year: 2023
+  start: '2023-09-22'
+  end: '2023-09-24'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 시흥갯골생태공원
+  lon: 126.780983949421
+  lat: 37.3906904238162
+  main_dong: '41390631'
+  main_dong_name: 장곡동
+  dongs_500m:
+  - '41390631'
+  - '41390531'
+  dongs_500m_names:
+  - 장곡동
+  - 신현동
+  budget:
+    total_cost_won: 859799150
+    revenue_won: 0
+    net_cost_won: 859799150
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 갯골축제
+  date_source: http://www.paxetv.com/news/articleView.html?idxno=184599
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 시흥-시흥갯골축제-2024
+  city: 시흥
+  name: 시흥갯골축제
+  year: 2024
+  start: '2024-09-27'
+  end: '2024-09-29'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 시흥갯골생태공원
+  lon: 126.780983949421
+  lat: 37.3906904238162
+  main_dong: '41390631'
+  main_dong_name: 장곡동
+  dongs_500m:
+  - '41390631'
+  - '41390531'
+  dongs_500m_names:
+  - 장곡동
+  - 신현동
+  budget:
+    total_cost_won: 972000000
+    revenue_won: 0
+    net_cost_won: 972000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 갯골축제
+  date_source: https://www.kmaeil.com/news/articleView.html?idxno=449946
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 시흥-시흥갯골축제-2025
+  city: 시흥
+  name: 시흥갯골축제
+  year: 2025
+  start: '2025-09-26'
+  end: '2025-09-28'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 시흥갯골생태공원
+  lon: 126.780983949421
+  lat: 37.3906904238162
+  main_dong: '41390631'
+  main_dong_name: 장곡동
+  dongs_500m:
+  - '41390631'
+  - '41390531'
+  dongs_500m_names:
+  - 장곡동
+  - 신현동
+  budget:
+    total_cost_won: 885993746
+    revenue_won: 0
+    net_cost_won: 885993746
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 갯골축제
+  date_source: http://www.incheonin.com/news/articleView.html?idxno=112423
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 시흥-시흥월곶포구축제-2025
+  city: 시흥
+  name: 시흥월곶포구축제
+  year: 2025
+  start: '2025-10-17'
+  end: '2025-10-19'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 월곶포구
+  lon: 126.738493592692
+  lat: 37.3877893051189
+  main_dong: '41390582'
+  main_dong_name: 월곶동
+  dongs_500m:
+  - '41390582'
+  - '41390596'
+  dongs_500m_names:
+  - 월곶동
+  - 배곧1동
+  budget:
+    total_cost_won: 400000000
+    revenue_won: 0
+    net_cost_won: 400000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 시흥월곶포구축제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 시흥-연성문화제-2025
+  city: 시흥
+  name: 연성문화제
+  year: 2025
+  start: '2025-10-18'
+  end: '2025-10-19'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 관곡지
+  lon: 126.80442846135023
+  lat: 37.40236820180856
+  main_dong: '41390630'
+  main_dong_name: 연성동
+  dongs_500m:
+  - '41390630'
+  dongs_500m_names:
+  - 연성동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: http://www.globalepic.co.kr/view.php?ud=20251016075703299247f28d89cf_29
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 시흥-전국해양스포츠제전-2025
+  city: 시흥
+  name: 전국해양스포츠제전
+  year: 2025
+  start: '2025-08-30'
+  end: '2025-09-02'
+  days: 4
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap: []
+  venue: 시흥거북섬 해양레저아카데미
+  lon: 126.676380584637
+  lat: 37.3220554724431
+  main_dong: '41390650'
+  main_dong_name: 거북섬동
+  dongs_500m:
+  - '41390650'
+  dongs_500m_names:
+  - 거북섬동
+  budget:
+    total_cost_won: 1804922839
+    revenue_won: 1206588975
+    net_cost_won: 598333864
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 제17회 전국해양스포츠제전
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-김홍도축제-2022
+  city: 안산
+  name: 김홍도축제
+  year: 2022
+  start: '2022-10-14'
+  end: '2022-10-16'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 화랑유원지
+  lon: 126.81434298233499
+  lat: 37.3265962208742
+  main_dong: '41273570'
+  main_dong_name: 초지동
+  dongs_500m:
+  - '41273570'
+  - '41273525'
+  - '41273580'
+  dongs_500m_names:
+  - 초지동
+  - 고잔동
+  - 선부1동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://newsseoul.co.kr/news/view/179589047474620
+  note: 사후 보도
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-김홍도축제-2023
+  city: 안산
+  name: 김홍도축제
+  year: 2023
+  start: '2023-10-06'
+  end: '2023-10-08'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 화랑유원지
+  lon: 126.81434298233499
+  lat: 37.3265962208742
+  main_dong: '41273570'
+  main_dong_name: 초지동
+  dongs_500m:
+  - '41273570'
+  - '41273525'
+  - '41273580'
+  dongs_500m_names:
+  - 초지동
+  - 고잔동
+  - 선부1동
+  budget:
+    total_cost_won: 399250000
+    revenue_won: 0
+    net_cost_won: 399250000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안산 김홍도축제
+  date_source: https://kyeonggi.com/article/20231004580261
+  note: 개최 기간 중 기사 "10월6~8일". 4월 기사 10/13~15는 계획치
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-김홍도축제-2024
+  city: 안산
+  name: 김홍도축제
+  year: 2024
+  start: '2024-10-04'
+  end: '2024-10-08'
+  days: 5
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap: []
+  venue: 안산와스타디움
+  lon: 126.81864453861768
+  lat: 37.31934057443121
+  main_dong: '41273570'
+  main_dong_name: 초지동
+  dongs_500m:
+  - '41273570'
+  - '41273525'
+  - '41273535'
+  dongs_500m_names:
+  - 초지동
+  - 고잔동
+  - 호수동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.kmaeil.com/news/articleView.html?idxno=473009
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-김홍도축제-2025
+  city: 안산
+  name: 김홍도축제
+  year: 2025
+  start: '2025-10-24'
+  end: '2025-10-26'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 화랑유원지
+  lon: 126.81434298233499
+  lat: 37.3265962208742
+  main_dong: '41273570'
+  main_dong_name: 초지동
+  dongs_500m:
+  - '41273570'
+  - '41273525'
+  - '41273580'
+  dongs_500m_names:
+  - 초지동
+  - 고잔동
+  - 선부1동
+  budget:
+    total_cost_won: 385797630
+    revenue_won: 0
+    net_cost_won: 385797630
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안산 김홍도축제
+  date_source: https://www.thereport.co.kr/news/articleView.html?idxno=70789
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-대부포도축제-2023
+  city: 안산
+  name: 대부포도축제
+  year: 2023
+  start: '2023-09-15'
+  end: '2023-09-17'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 대부바다향기테마파크
+  lon: 126.57455520145314
+  lat: 37.286275865499185
+  main_dong: '41273610'
+  main_dong_name: 대부동
+  dongs_500m:
+  - '41273610'
+  dongs_500m_names:
+  - 대부동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.viva100.com/main/view.php?key=20230908010002218
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-대부포도축제-2024
+  city: 안산
+  name: 대부포도축제
+  year: 2024
+  start: '2024-09-28'
+  end: '2024-09-29'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 대부바다향기테마파크
+  lon: 126.57455520145314
+  lat: 37.286275865499185
+  main_dong: '41273610'
+  main_dong_name: 대부동
+  dongs_500m:
+  - '41273610'
+  dongs_500m_names:
+  - 대부동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.metroseoul.co.kr/article/20240930500014
+  note: 사후 보도
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-대부포도축제-2025
+  city: 안산
+  name: 대부포도축제
+  year: 2025
+  start: '2025-09-19'
+  end: '2025-09-21'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 대부바다향기테마파크
+  lon: 126.57455520145314
+  lat: 37.286275865499185
+  main_dong: '41273610'
+  main_dong_name: 대부동
+  dongs_500m:
+  - '41273610'
+  dongs_500m_names:
+  - 대부동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.joongboo.com/news/articleView.html?idxno=363702898
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-안산국제거리극축제-2022
+  city: 안산
+  name: 안산국제거리극축제
+  year: 2022
+  start: '2022-05-05'
+  end: '2022-05-08'
+  days: 4
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap:
+  - 부처님오신날
+  - 어린이날
+  venue: 안산문화광장
+  lon: 126.8298250119347
+  lat: 37.31075051113481
+  main_dong: '41273535'
+  main_dong_name: 호수동
+  dongs_500m:
+  - '41273535'
+  dongs_500m_names:
+  - 호수동
+  budget:
+    total_cost_won: 555285660
+    revenue_won: 60000000
+    net_cost_won: 495285660
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안산국제거리극
+  date_source: http://www.joongboo.com/news/articleView.html?idxno=363528232
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-안산국제거리극축제-2023
+  city: 안산
+  name: 안산국제거리극축제
+  year: 2023
+  start: '2023-05-05'
+  end: '2023-05-07'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 어린이날
+  venue: 안산문화광장
+  lon: 126.8298250119347
+  lat: 37.31075051113481
+  main_dong: '41273535'
+  main_dong_name: 호수동
+  dongs_500m:
+  - '41273535'
+  dongs_500m_names:
+  - 호수동
+  budget:
+    total_cost_won: 1070008000
+    revenue_won: 70008000
+    net_cost_won: 1000000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안산국제거리극
+  date_source: https://www.kmaeil.com/news/articleView.html?idxno=393639
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-안산국제거리극축제-2024
+  city: 안산
+  name: 안산국제거리극축제
+  year: 2024
+  start: '2024-05-04'
+  end: '2024-05-06'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 어린이날
+  - 어린이날 대체 휴일
+  venue: 안산문화광장
+  lon: 126.8298250119347
+  lat: 37.31075051113481
+  main_dong: '41273535'
+  main_dong_name: 호수동
+  dongs_500m:
+  - '41273535'
+  dongs_500m_names:
+  - 호수동
+  budget:
+    total_cost_won: 1424741256
+    revenue_won: 127500000
+    net_cost_won: 1297241256
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안산국제거리극
+  date_source: https://www.ekn.kr/web/view.php?key=20240421029360458
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안산-안산국제거리극축제-2025
+  city: 안산
+  name: 안산국제거리극축제
+  year: 2025
+  start: '2025-05-03'
+  end: '2025-05-05'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 부처님오신날; 어린이날
+  venue: 안산문화광장
+  lon: 126.8298250119347
+  lat: 37.31075051113481
+  main_dong: '41273535'
+  main_dong_name: 호수동
+  dongs_500m:
+  - '41273535'
+  dongs_500m_names:
+  - 호수동
+  budget:
+    total_cost_won: 1199135660
+    revenue_won: 3000000
+    net_cost_won: 1196135660
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안산국제거리극
+  date_source: http://www.shinailbo.co.kr/news/articleView.html?idxno=2047668
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안양-안양춤축제-2022
+  city: 안양
+  name: 안양춤축제
+  year: 2022
+  start: '2022-09-23'
+  end: '2022-09-25'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 평촌중앙공원
+  lon: 126.959189201489
+  lat: 37.3900031992797
+  main_dong: '41173576'
+  main_dong_name: 평안동
+  dongs_500m:
+  - '41173576'
+  - '41173566'
+  - '41173610'
+  dongs_500m_names:
+  - 평안동
+  - 부림동
+  - 범계동
+  budget:
+    total_cost_won: 671170000
+    revenue_won: 0
+    net_cost_won: 671170000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안양시민축제
+  date_source: https://newsseoul.co.kr/news/view/179588320485303
+  note: '명칭: 2022 우선멈춤 안양시민축제, 사전 보도'
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안양-안양춤축제-2023
+  city: 안양
+  name: 안양춤축제
+  year: 2023
+  start: '2023-09-20'
+  end: '2023-09-24'
+  days: 5
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap: []
+  venue: 평촌중앙공원
+  lon: 126.959189201489
+  lat: 37.3900031992797
+  main_dong: '41173576'
+  main_dong_name: 평안동
+  dongs_500m:
+  - '41173576'
+  - '41173566'
+  - '41173610'
+  dongs_500m_names:
+  - 평안동
+  - 부림동
+  - 범계동
+  budget:
+    total_cost_won: 848301000
+    revenue_won: 0
+    net_cost_won: 848301000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안양시민축제
+  date_source: http://www.kihoilbo.co.kr/news/articleView.html?idxno=1053019
+  note: '"9월 20일부터 5일간" = 9/20~24'
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안양-안양춤축제-2024
+  city: 안양
+  name: 안양춤축제
+  year: 2024
+  start: '2024-09-27'
+  end: '2024-09-29'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 평촌중앙공원
+  lon: 126.959189201489
+  lat: 37.3900031992797
+  main_dong: '41173576'
+  main_dong_name: 평안동
+  dongs_500m:
+  - '41173576'
+  - '41173566'
+  - '41173610'
+  dongs_500m_names:
+  - 평안동
+  - 부림동
+  - 범계동
+  budget:
+    total_cost_won: 818992000
+    revenue_won: 0
+    net_cost_won: 818992000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안양춤축제
+  date_source: http://www.breaknews.com/1060141
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안양-안양춤축제-2025
+  city: 안양
+  name: 안양춤축제
+  year: 2025
+  start: '2025-09-26'
+  end: '2025-09-28'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 평촌중앙공원
+  lon: 126.959189201489
+  lat: 37.3900031992797
+  main_dong: '41173576'
+  main_dong_name: 평안동
+  dongs_500m:
+  - '41173576'
+  - '41173566'
+  - '41173610'
+  dongs_500m_names:
+  - 평안동
+  - 부림동
+  - 범계동
+  budget:
+    total_cost_won: 883337000
+    revenue_won: 0
+    net_cost_won: 883337000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 안양춤축제
+  date_source: https://www.dailian.co.kr/news/view/1555400/
+  note: 사후 보도
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안양-안양충훈벚꽃축제-2023
+  city: 안양
+  name: 안양충훈벚꽃축제
+  year: 2023
+  start: '2023-04-08'
+  end: '2023-04-09'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 충훈벚꽃길
+  lon: 126.896705631643
+  lat: 37.4042661404048
+  main_dong: '41171611'
+  main_dong_name: 충훈동
+  dongs_500m:
+  - '41171611'
+  dongs_500m_names:
+  - 충훈동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: http://www.breaknews.com/959137
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안양-안양충훈벚꽃축제-2024
+  city: 안양
+  name: 안양충훈벚꽃축제
+  year: 2024
+  start: '2024-03-30'
+  end: '2024-03-31'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 충훈벚꽃길
+  lon: 126.896705631643
+  lat: 37.4042661404048
+  main_dong: '41171611'
+  main_dong_name: 충훈동
+  dongs_500m:
+  - '41171611'
+  dongs_500m_names:
+  - 충훈동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: http://www.edaily.co.kr/news/newspath.asp?newsid=02683046638825616
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 안양-안양충훈벚꽃축제-2025
+  city: 안양
+  name: 안양충훈벚꽃축제
+  year: 2025
+  start: '2025-04-05'
+  end: '2025-04-02'
+  days: -2
+  type: 주말 단발형
+  weekend: false
+  holiday_overlap: []
+  venue: 충훈벚꽃길
+  lon: 126.896705631643
+  lat: 37.4042661404048
+  main_dong: '41171611'
+  main_dong_name: 충훈동
+  dongs_500m:
+  - '41171611'
+  dongs_500m_names:
+  - 충훈동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.onews.tv/news/articleView.html?idxno=238826
+  note: '"4월 5일부터 2일간" = 4/5~6'
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 용인-용인사이버과학축제-2025
+  city: 용인
+  name: 용인사이버과학축제
+  year: 2025
+  start: '2025-09-27'
+  end: '2025-09-28'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 용인미르스타디움
+  lon: 127.16532948766518
+  lat: 37.24968677953305
+  main_dong: '41461526'
+  main_dong_name: 삼가동
+  dongs_500m:
+  - '41461526'
+  dongs_500m_names:
+  - 삼가동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.topstarnews.net/news/articleView.html?idxno=15821152
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 용인-처인성문화제-2023
+  city: 용인
+  name: 처인성 문화제
+  year: 2023
+  start: '2023-06-03'
+  end: '2023-06-04'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 처인성
+  lon: 127.168601085402
+  lat: 37.1476615594733
+  main_dong: '41461259'
+  main_dong_name: 남사읍
+  dongs_500m:
+  - '41461259'
+  dongs_500m_names:
+  - 남사읍
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://newsseoul.co.kr/news/view/1065602415851551
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 용인-처인성문화제-2025
+  city: 용인
+  name: 처인성 문화제
+  year: 2025
+  start: '2025-06-07'
+  end: '2025-06-07'
+  days: 1
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 처인성
+  lon: 127.168601085402
+  lat: 37.1476615594733
+  main_dong: '41461259'
+  main_dong_name: 남사읍
+  dongs_500m:
+  - '41461259'
+  dongs_500m_names:
+  - 남사읍
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.kyeonggi.com/article/20250609580066
+  note: 하루 행사(6/7). 후보의 6/8은 근거 없음
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 이천-설봉산별빛축제-2025
+  city: 이천
+  name: 설봉산별빛축제
+  year: 2025
+  start: '2025-08-02'
+  end: '2025-08-30'
+  days: 29
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 광복절
+  budget:
+    total_cost_won: 502250000
+    revenue_won: 0
+    net_cost_won: 502250000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 설봉산별빛축제
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+  exclude_reason:
+  - 장소 미확정
+- event_id: 이천-이천도자기축제-2025
+  city: 이천
+  name: 이천도자기축제
+  year: 2025
+  start: '2025-04-25'
+  end: '2025-05-06'
+  days: 12
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 부처님오신날 대체 휴일; 어린이날 대체 휴일
+  - 부처님오신날; 어린이날
+  venue: 예스파크 이천도자예술마을
+  lon: 127.38063332603059
+  lat: 37.291275104017664
+  main_dong: '41500310'
+  main_dong_name: 신둔면
+  dongs_500m:
+  - '41500310'
+  dongs_500m_names:
+  - 신둔면
+  budget:
+    total_cost_won: 549378290
+    revenue_won: 200000000
+    net_cost_won: 349378290
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 이천도자기축제
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 이천-이천쌀문화축제-2025
+  city: 이천
+  name: 이천쌀문화축제
+  year: 2025
+  start: '2025-10-22'
+  end: '2025-10-26'
+  days: 5
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap: []
+  venue: 이천농업테마공원
+  lon: 127.4446839237599
+  lat: 37.1793616786439
+  main_dong: '41500360'
+  main_dong_name: 모가면
+  dongs_500m:
+  - '41500360'
+  dongs_500m_names:
+  - 모가면
+  budget:
+    total_cost_won: 1582782950
+    revenue_won: 200000000
+    net_cost_won: 1382782950
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 이천쌀문화축제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 이천-장호원복숭아축제-2025
+  city: 이천
+  name: 장호원복숭아축제
+  year: 2025
+  start: '2025-09-19'
+  end: '2025-09-21'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 햇사레 장호원 복숭아축제
+  lon: 127.61321586563014
+  lat: 37.11896461020779
+  main_dong: '41500250'
+  main_dong_name: 장호원읍
+  dongs_500m:
+  - '41500250'
+  dongs_500m_names:
+  - 장호원읍
+  budget:
+    total_cost_won: 306900000
+    revenue_won: 0
+    net_cost_won: 306900000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 이천시햇사레장호원복숭아축제
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 포천-백운계곡동장군축제-2022
+  city: 포천
+  name: 백운계곡 동장군축제
+  year: 2022
+  start: '2022-12-23'
+  end: '2023-02-05'
+  days: 45
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 기독탄신일
+  - 설날
+  - 설날 다음날
+  - 설날 대체 휴일
+  - 설날 전날
+  - 신정연휴
+  venue: 백운계곡
+  lon: 127.416301362076
+  lat: 38.0677221936096
+  main_dong: '41650380'
+  main_dong_name: 이동면
+  dongs_500m:
+  - '41650380'
+  dongs_500m_names:
+  - 이동면
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 포천-백운계곡동장군축제-2023
+  city: 포천
+  name: 백운계곡 동장군축제
+  year: 2023
+  start: '2023-12-22'
+  end: '2024-02-12'
+  days: 53
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 기독탄신일
+  - 설날
+  - 설날 다음날
+  - 설날 대체 휴일
+  - 설날 전날
+  - 신정연휴
+  venue: 백운계곡
+  lon: 127.416301362076
+  lat: 38.0677221936096
+  main_dong: '41650380'
+  main_dong_name: 이동면
+  dongs_500m:
+  - '41650380'
+  dongs_500m_names:
+  - 이동면
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 포천-백운계곡동장군축제-2024
+  city: 포천
+  name: 백운계곡 동장군축제
+  year: 2024
+  start: '2024-12-21'
+  end: '2025-02-02'
+  days: 44
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 기독탄신일
+  - 설날
+  - 설날 다음날
+  - 설날 전날
+  - 신정연휴
+  - 임시공휴일
+  venue: 백운계곡
+  lon: 127.416301362076
+  lat: 38.0677221936096
+  main_dong: '41650380'
+  main_dong_name: 이동면
+  dongs_500m:
+  - '41650380'
+  dongs_500m_names:
+  - 이동면
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 포천-산정호수명성산억새꽃축제-2022
+  city: 포천
+  name: 산정호수 명성산 억새꽃축제
+  year: 2022
+  start: '2022-10-09'
+  end: '2022-10-31'
+  days: 23
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 한글날
+  - 한글날 대체 휴일
+  venue: 산정호수
+  lon: 127.32086792273978
+  lat: 38.07116115225556
+  main_dong: '41650390'
+  main_dong_name: 영북면
+  dongs_500m:
+  - '41650390'
+  dongs_500m_names:
+  - 영북면
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 포천-산정호수명성산억새꽃축제-2023
+  city: 포천
+  name: 산정호수 명성산 억새꽃축제
+  year: 2023
+  start: '2023-10-13'
+  end: '2023-10-29'
+  days: 17
+  type: 장기
+  weekend: true
+  holiday_overlap: []
+  venue: 산정호수
+  lon: 127.32086792273978
+  lat: 38.07116115225556
+  main_dong: '41650390'
+  main_dong_name: 영북면
+  dongs_500m:
+  - '41650390'
+  dongs_500m_names:
+  - 영북면
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 포천-산정호수명성산억새꽃축제-2024
+  city: 포천
+  name: 산정호수 명성산 억새꽃축제
+  year: 2024
+  start: '2024-10-11'
+  end: '2024-10-27'
+  days: 17
+  type: 장기
+  weekend: true
+  holiday_overlap: []
+  venue: 산정호수
+  lon: 127.32086792273978
+  lat: 38.07116115225556
+  main_dong: '41650390'
+  main_dong_name: 영북면
+  dongs_500m:
+  - '41650390'
+  dongs_500m_names:
+  - 영북면
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 포천-산정호수명성산억새꽃축제-2025
+  city: 포천
+  name: 산정호수 명성산 억새꽃축제
+  year: 2025
+  start: '2025-10-17'
+  end: '2025-10-19'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 산정호수
+  lon: 127.32086792273978
+  lat: 38.07116115225556
+  main_dong: '41650390'
+  main_dong_name: 영북면
+  dongs_500m:
+  - '41650390'
+  dongs_500m_names:
+  - 영북면
+  budget:
+    total_cost_won: 468800000
+    revenue_won: 0
+    net_cost_won: 468800000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 산정호수 명성산 억새꽃 축제
+  date_source: https://www.newspim.com/news/view/20250916000955
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 포천-포천축산그랜드페스티벌-2024
+  city: 포천
+  name: 포천 축산 그랜드 페스티벌
+  year: 2024
+  start: '2024-09-06'
+  end: '2024-09-08'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 포천종합운동장
+  lon: 127.200641403371
+  lat: 37.8880225997173
+  main_dong: '41650310'
+  main_dong_name: 군내면
+  dongs_500m:
+  - '41650310'
+  - '41650510'
+  dongs_500m_names:
+  - 군내면
+  - 포천동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: http://www.m-i.kr/news/articleView.html?idxno=1154921
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 포천-한탄강가든페스타-2024
+  city: 포천
+  name: 한탄강 가든페스타
+  year: 2024
+  start: '2024-09-13'
+  end: '2024-10-31'
+  days: 49
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  - 국군의 날
+  - 추석
+  - 추석 다음날
+  - 추석 전날
+  - 한글날
+  venue: 한탄강생태경관단지
+  lon: 127.20917913388021
+  lat: 38.0830050820979
+  main_dong: '41650400'
+  main_dong_name: 관인면
+  dongs_500m:
+  - '41650400'
+  dongs_500m_names:
+  - 관인면
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 포천-한탄강가든페스타-2025
+  city: 포천
+  name: 한탄강 가든페스타
+  year: 2025
+  start: '2025-05-03'
+  end: '2025-11-02'
+  days: 184
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  - 광복절
+  - 대통령 선거일
+  - 부처님오신날 대체 휴일; 어린이날 대체 휴일
+  - 부처님오신날; 어린이날
+  - 추석
+  - 추석 다음날
+  - 추석 대체 휴일
+  - 추석 전날
+  - 한글날
+  - 현충일
+  venue: 한탄강생태경관단지
+  lon: 127.20917913388021
+  lat: 38.0830050820979
+  main_dong: '41650400'
+  main_dong_name: 관인면
+  dongs_500m:
+  - '41650400'
+  dongs_500m_names:
+  - 관인면
+  budget:
+    total_cost_won: 372320550
+    revenue_won: 0
+    net_cost_won: 372320550
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 포천 한탄강 가든페스타
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+  exclude_reason:
+  - 데이터 기간 밖
+- event_id: 포천-한탄강세계드론제전-2025
+  city: 포천
+  name: 한탄강 세계드론제전
+  year: 2025
+  start: '2025-10-09'
+  end: '2025-10-12'
+  days: 4
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap:
+  - 한글날
+  venue: 한탄강생태경관단지
+  lon: 127.20917913388021
+  lat: 38.0830050820979
+  main_dong: '41650400'
+  main_dong_name: 관인면
+  dongs_500m:
+  - '41650400'
+  dongs_500m_names:
+  - 관인면
+  budget:
+    total_cost_won: 1796793770
+    revenue_won: 0
+    net_cost_won: 1796793770
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 포천 한탄강 세계 드론 제전
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap:
+  - 포천-한탄강가든페스타-2025
+- event_id: 하남-이성산성문화제-2022
+  city: 하남
+  name: 이성산성문화제
+  year: 2022
+  start: '2022-09-17'
+  end: '2022-10-10'
+  days: 24
+  type: 장기
+  weekend: true
+  holiday_overlap:
+  - 개천절
+  - 한글날
+  - 한글날 대체 휴일
+  venue: 하남이성산성
+  lon: 127.185208008459
+  lat: 37.5252115310341
+  main_dong: '41450590'
+  main_dong_name: 춘궁동
+  dongs_500m:
+  - '41450590'
+  - '41450600'
+  dongs_500m_names:
+  - 춘궁동
+  - 초이동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: 지방재정365 결산 또는 뉴스
+  note: 장기 축제
+  status: 장기(배경 변수)
+- event_id: 하남-이성산성문화제-2023
+  city: 하남
+  name: 이성산성문화제
+  year: 2023
+  start: '2023-09-16'
+  end: '2023-09-24'
+  days: 9
+  type: 연휴·주간형
+  weekend: true
+  holiday_overlap: []
+  venue: 광주향교
+  lon: 127.198321660141
+  lat: 37.5217592263317
+  main_dong: '41450590'
+  main_dong_name: 춘궁동
+  dongs_500m:
+  - '41450590'
+  - '41450510'
+  dongs_500m_names:
+  - 춘궁동
+  - 천현동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.gukjenews.com/news/articleView.html?idxno=2812148
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 하남-이성산성문화제-2024
+  city: 하남
+  name: 이성산성문화제
+  year: 2024
+  start: '2024-09-28'
+  end: '2024-09-29'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 하남이성산성
+  lon: 127.185208008459
+  lat: 37.5252115310341
+  main_dong: '41450590'
+  main_dong_name: 춘궁동
+  dongs_500m:
+  - '41450590'
+  - '41450600'
+  dongs_500m_names:
+  - 춘궁동
+  - 초이동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://news.heraldcorp.com/view.php?ud=20240924050626
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 하남-이성산성문화제-2025
+  city: 하남
+  name: 이성산성문화제
+  year: 2025
+  start: '2025-09-26'
+  end: '2025-09-28'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 하남종합운동장 주경기장
+  lon: 127.19413826605965
+  lat: 37.56665389811037
+  main_dong: '41450610'
+  main_dong_name: 미사1동
+  dongs_500m:
+  - '41450610'
+  - '41450620'
+  dongs_500m_names:
+  - 미사1동
+  - 미사2동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.discoverynews.kr/news/articleView.html?idxno=1073927
+  note: 공식 9/26~28, 28일 우천 조기 종료 보도 있음
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 하남-하남뮤직페스티벌-2023
+  city: 하남
+  name: 하남뮤직페스티벌
+  year: 2023
+  start: '2023-09-09'
+  end: '2023-09-09'
+  days: 1
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 미사경정공원
+  lon: 127.207022766767
+  lat: 37.5593159285618
+  main_dong: '41450560'
+  main_dong_name: 덕풍3동
+  dongs_500m:
+  - '41450560'
+  - '41450610'
+  dongs_500m_names:
+  - 덕풍3동
+  - 미사1동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://sports.donga.com/article/all/20230816/120719147/2
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 하남-하남뮤직페스티벌-2024
+  city: 하남
+  name: 하남뮤직페스티벌
+  year: 2024
+  start: '2024-09-07'
+  end: '2024-09-07'
+  days: 1
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 하남종합운동장 주경기장
+  lon: 127.19413826605965
+  lat: 37.56665389811037
+  main_dong: '41450610'
+  main_dong_name: 미사1동
+  dongs_500m:
+  - '41450610'
+  - '41450620'
+  dongs_500m_names:
+  - 미사1동
+  - 미사2동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.xportsnews.com/article/1902330
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 하남-하남뮤직페스티벌-2025
+  city: 하남
+  name: 하남뮤직페스티벌
+  year: 2025
+  start: '2025-05-23'
+  end: '2025-05-24'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 하남종합운동장 주경기장
+  lon: 127.19413826605965
+  lat: 37.56665389811037
+  main_dong: '41450610'
+  main_dong_name: 미사1동
+  dongs_500m:
+  - '41450610'
+  - '41450620'
+  dongs_500m_names:
+  - 미사1동
+  - 미사2동
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.gukjenews.com/news/articleView.html?idxno=3263590
+  note: 5/23~24 이틀 행사
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-경기인디뮤직페스티벌-2025
+  city: 화성
+  name: 경기인디뮤직페스티벌
+  year: 2025
+  start: '2025-09-20'
+  end: '2025-09-21'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 정조효공원
+  lon: 126.996507856783
+  lat: 37.2062274825447
+  main_dong: '41590570'
+  main_dong_name: 화산동
+  dongs_500m:
+  - '41590570'
+  dongs_500m_names:
+  - 화산동
+  budget:
+    total_cost_won: 500000000
+    revenue_won: 0
+    net_cost_won: 500000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 2025 경기인디뮤직페스티벌
+  date_source: 지방재정365 행사축제원가회계정보(결산)
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-정조효문화제-2022
+  city: 화성
+  name: 정조효문화제
+  year: 2022
+  start: '2022-10-08'
+  end: '2022-10-09'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap:
+  - 한글날
+  venue: 정조효공원
+  lon: 126.996507856783
+  lat: 37.2062274825447
+  main_dong: '41590570'
+  main_dong_name: 화산동
+  dongs_500m:
+  - '41590570'
+  dongs_500m_names:
+  - 화산동
+  budget:
+    total_cost_won: 909950000
+    revenue_won: 0
+    net_cost_won: 909950000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 정조효문화제
+  date_source: http://www.breaknews.com/924550
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-정조효문화제-2023
+  city: 화성
+  name: 정조효문화제
+  year: 2023
+  start: '2023-10-07'
+  end: '2023-10-07'
+  days: 1
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 정조효공원
+  lon: 126.996507856783
+  lat: 37.2062274825447
+  main_dong: '41590570'
+  main_dong_name: 화산동
+  dongs_500m:
+  - '41590570'
+  dongs_500m_names:
+  - 화산동
+  budget:
+    total_cost_won: 900000000
+    revenue_won: 0
+    net_cost_won: 900000000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 정조효문화제
+  date_source: https://www.kmaeil.com/news/articleView.html?idxno=419051
+  note: 개막일 10/7 기사 확인, 이틀 행사
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-정조효문화제-2024
+  city: 화성
+  name: 정조효문화제
+  year: 2024
+  start: '2024-10-05'
+  end: '2024-10-06'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 정조효공원
+  lon: 126.996507856783
+  lat: 37.2062274825447
+  main_dong: '41590570'
+  main_dong_name: 화산동
+  dongs_500m:
+  - '41590570'
+  dongs_500m_names:
+  - 화산동
+  budget:
+    total_cost_won: 1017970000
+    revenue_won: 0
+    net_cost_won: 1017970000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 정조효문화제
+  date_source: https://www.thereport.co.kr/news/articleView.html?idxno=54320
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-정조효문화제-2025
+  city: 화성
+  name: 정조효문화제
+  year: 2025
+  start: '2025-09-27'
+  end: '2025-09-28'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 정조효공원
+  lon: 126.996507856783
+  lat: 37.2062274825447
+  main_dong: '41590570'
+  main_dong_name: 화산동
+  dongs_500m:
+  - '41590570'
+  dongs_500m_names:
+  - 화산동
+  budget:
+    total_cost_won: 1041440000
+    revenue_won: 0
+    net_cost_won: 1041440000
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 정조효문화제
+  date_source: http://www.kdpress.co.kr/news/articleView.html?idxno=141486
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-화성뱃놀이축제-2022
+  city: 화성
+  name: 화성 뱃놀이축제
+  year: 2022
+  start: '2022-09-16'
+  end: '2022-09-18'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 전곡항
+  lon: 126.650439485742
+  lat: 37.1876223428699
+  main_dong: '41590350'
+  main_dong_name: 서신면
+  dongs_500m:
+  - '41590350'
+  - '41273610'
+  dongs_500m_names:
+  - 서신면
+  - 대부동
+  budget:
+    total_cost_won: 1585820939
+    revenue_won: 0
+    net_cost_won: 1585820939
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 화성뱃놀이축제
+  date_source: http://www.weeklytoday.com/news/articleView.html?idxno=542470
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-화성뱃놀이축제-2023
+  city: 화성
+  name: 화성 뱃놀이축제
+  year: 2023
+  start: '2023-06-09'
+  end: '2023-06-11'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 전곡항
+  lon: 126.650439485742
+  lat: 37.1876223428699
+  main_dong: '41590350'
+  main_dong_name: 서신면
+  dongs_500m:
+  - '41590350'
+  - '41273610'
+  dongs_500m_names:
+  - 서신면
+  - 대부동
+  budget:
+    total_cost_won: 1878619940
+    revenue_won: 0
+    net_cost_won: 1878619940
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 제13회 화성 뱃놀이 축제
+  date_source: https://www.cnbnews.com/news/article.html?no=603249
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-화성뱃놀이축제-2024
+  city: 화성
+  name: 화성 뱃놀이축제
+  year: 2024
+  start: '2024-05-31'
+  end: '2024-06-02'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 전곡항
+  lon: 126.650439485742
+  lat: 37.1876223428699
+  main_dong: '41590350'
+  main_dong_name: 서신면
+  dongs_500m:
+  - '41590350'
+  - '41273610'
+  dongs_500m_names:
+  - 서신면
+  - 대부동
+  budget:
+    total_cost_won: 1520887770
+    revenue_won: 0
+    net_cost_won: 1520887770
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 제14회 화성 뱃놀이 축제
+  date_source: https://www.ajunews.com/view/20240519111448787
+  note: 사전 보도
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-화성뱃놀이축제-2025
+  city: 화성
+  name: 화성 뱃놀이축제
+  year: 2025
+  start: '2025-05-30'
+  end: '2025-06-01'
+  days: 3
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 전곡항
+  lon: 126.650439485742
+  lat: 37.1876223428699
+  main_dong: '41590350'
+  main_dong_name: 서신면
+  dongs_500m:
+  - '41590350'
+  - '41273610'
+  dongs_500m_names:
+  - 서신면
+  - 대부동
+  budget:
+    total_cost_won: 1443567100
+    revenue_won: 0
+    net_cost_won: 1443567100
+    source: 지방재정365 행사축제원가회계정보(결산)
+    official_name: 제15회 화성 뱃놀이 축제
+  date_source: http://www.hansbiz.co.kr/news/articleView.html?idxno=751927
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-화성송산포도축제-2022
+  city: 화성
+  name: 화성송산포도축제
+  year: 2022
+  start: '2022-09-03'
+  end: '2022-09-04'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 궁평항
+  lon: 126.68072309442562
+  lat: 37.11541343485016
+  main_dong: '41590350'
+  main_dong_name: 서신면
+  dongs_500m:
+  - '41590350'
+  - '41590256'
+  dongs_500m_names:
+  - 서신면
+  - 우정읍
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: http://www.paxetv.com/news/articleView.html?idxno=152657
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-화성송산포도축제-2023
+  city: 화성
+  name: 화성송산포도축제
+  year: 2023
+  start: '2023-09-02'
+  end: '2023-09-03'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 궁평항
+  lon: 126.68072309442562
+  lat: 37.11541343485016
+  main_dong: '41590350'
+  main_dong_name: 서신면
+  dongs_500m:
+  - '41590350'
+  - '41590256'
+  dongs_500m_names:
+  - 서신면
+  - 우정읍
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: http://www.enewstoday.co.kr/news/articleView.html?idxno=2032451
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-화성송산포도축제-2024
+  city: 화성
+  name: 화성송산포도축제
+  year: 2024
+  start: '2024-09-07'
+  end: '2024-09-08'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 궁평항
+  lon: 126.68072309442562
+  lat: 37.11541343485016
+  main_dong: '41590350'
+  main_dong_name: 서신면
+  dongs_500m:
+  - '41590350'
+  - '41590256'
+  dongs_500m_names:
+  - 서신면
+  - 우정읍
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.kpinews.kr/newsView/1065597554290966
+  note: 사전 보도, 종료일은 "이틀간"에서 계산
+  status: 분석 대상
+  long_event_overlap: []
+- event_id: 화성-화성송산포도축제-2025
+  city: 화성
+  name: 화성송산포도축제
+  year: 2025
+  start: '2025-09-06'
+  end: '2025-09-07'
+  days: 2
+  type: 주말 단발형
+  weekend: true
+  holiday_overlap: []
+  venue: 궁평항
+  lon: 126.68072309442562
+  lat: 37.11541343485016
+  main_dong: '41590350'
+  main_dong_name: 서신면
+  dongs_500m:
+  - '41590350'
+  - '41590256'
+  dongs_500m_names:
+  - 서신면
+  - 우정읍
+  budget:
+    note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
+  date_source: https://www.heraldk.com/article/2025090119594008464
+  note: 사전 보도
+  status: 분석 대상
+  long_event_overlap: []
