@@ -1860,10 +1860,10 @@
   name: 안양충훈벚꽃축제
   year: 2025
   start: '2025-04-05'
-  end: '2025-04-02'
-  days: -2
+  end: '2025-04-06'
+  days: 2
   type: 주말 단발형
-  weekend: false
+  weekend: true
   holiday_overlap: []
   venue: 충훈벚꽃길
   lon: 126.896705631643
@@ -1876,8 +1876,8 @@
   - 충훈동
   budget:
     note: 결산 공시 없음(3억 미만 추정) 또는 미매칭
-  date_source: https://www.onews.tv/news/articleView.html?idxno=238826
-  note: '"4월 5일부터 2일간" = 4/5~6'
+  date_source: https://ayac.or.kr/base/board/read?boardManagementNo=8&boardNo=5330&menuLevel=2&menuNo=19
+  note: 산불 피해를 고려해 프로그램을 축소했으며, 공식 안내의 개최 기간은 4월 5~6일
   status: 분석 대상
   long_event_overlap: []
 - event_id: 용인-용인사이버과학축제-2025
@@ -2629,8 +2629,8 @@
   name: 정조효문화제
   year: 2023
   start: '2023-10-07'
-  end: '2023-10-07'
-  days: 1
+  end: '2023-10-08'
+  days: 2
   type: 주말 단발형
   weekend: true
   holiday_overlap: []
@@ -2649,8 +2649,8 @@
     net_cost_won: 900000000
     source: 지방재정365 행사축제원가회계정보(결산)
     official_name: 정조효문화제
-  date_source: https://www.kmaeil.com/news/articleView.html?idxno=419051
-  note: 개막일 10/7 기사 확인, 이틀 행사
+  date_source: https://www.hscity.go.kr/www/user/eventCldr/BD_selectEventCldr.do?q_sn=331
+  note: 화성시 행사 달력 기준 10월 7~8일. 화성 구간 정조대왕 능행차는 10월 8일
   status: 분석 대상
   long_event_overlap: []
 - event_id: 화성-정조효문화제-2024
