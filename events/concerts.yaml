@@ -1,0 +1,6420 @@
+- start: "2022-01-08"
+  end: "2022-01-08"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "윤종신 콘서트: BIRDMAN [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF184400"
+  source: "KOPIS 대중음악"
+- start: "2022-01-16"
+  end: "2022-01-16"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "정동하X소향 THE GREATEST: 전율 [안양]"
+  schedule: "일요일(17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF184544"
+  source: "KOPIS 대중음악"
+- start: "2022-02-12"
+  end: "2022-02-12"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "노을 연말 투어 콘서트: 노을이 내린 밤 [수원]"
+  schedule: "토요일(14:00,19:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF184963"
+  source: "KOPIS 대중음악"
+- start: "2022-02-26"
+  end: "2022-02-26"
+  city: "용인"
+  venue: "마이너스윙 스튜디오 (구. 글로리어겐 스튜디오) (마이너스윙 스튜디오 (구. 본회퍼홀))"
+  address: "경기도 용인시 수지구 신수로 767 (동천동)"
+  dong: "동천동"
+  dong_code: "41465560"
+  lat: 37.3383158
+  lon: 127.1017203
+  name: "온스타인웨이 Vol.15, 최낙타"
+  schedule: "토요일(19:00)"
+  venue_seats: 40
+  status: "공연완료"
+  id: "PF186186"
+  source: "KOPIS 대중음악"
+- start: "2022-03-12"
+  end: "2022-03-12"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "백지영 전국투어 콘서트: BAEK HUG [수원]"
+  schedule: "토요일(14:00,19:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF185631"
+  source: "KOPIS 대중음악"
+- start: "2022-03-12"
+  end: "2022-03-12"
+  city: "안양"
+  venue: "평촌아트홀 (평촌아트홀)"
+  address: "경기도 안양시 동안구 평촌대로 76 (호계동)"
+  dong: "갈산동"
+  dong_code: "41173630"
+  lat: 37.3801134
+  lon: 126.96406060000004
+  name: "화이트데이 콘서트: 스탠딩에그 [안양]"
+  schedule: "토요일(16:00)"
+  venue_seats: 638
+  status: "공연완료"
+  id: "PF186399"
+  source: "KOPIS 대중음악"
+- start: "2022-03-26"
+  end: "2022-03-26"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "정동하X소향 THE GREATEST: 전율 [안산]"
+  schedule: "토요일(19:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF186798"
+  source: "KOPIS 대중음악"
+- start: "2022-03-27"
+  end: "2022-03-27"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "뮤직 on stage, 이진아X빌리어코스티: 이 봄, 우리는"
+  schedule: "일요일(15:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF187461"
+  source: "KOPIS 대중음악"
+- start: "2022-03-30"
+  end: "2022-03-30"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "브라보 마이 라이프 [용인]"
+  schedule: "수요일(11:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF187827"
+  source: "KOPIS 대중음악"
+- start: "2022-04-09"
+  end: "2022-04-09"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "골든핑거 기타페스티벌 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF188208"
+  source: "KOPIS 대중음악"
+- start: "2022-04-16"
+  end: "2022-04-16"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "케미콘서트 시즌6, 국카스텐x딕펑스"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF188696"
+  source: "KOPIS 대중음악"
+- start: "2022-04-22"
+  end: "2022-04-23"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "씨어터 이문세 [수원]"
+  schedule: "금요일(19:30), 토요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF186049"
+  source: "KOPIS 대중음악"
+- start: "2022-05-07"
+  end: "2022-05-07"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "뮤직스테이 인디 #scene1, 녹두 & 유키카: 뉴트로 시티팝 [화성]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF189119"
+  source: "KOPIS 대중음악"
+- start: "2022-05-12"
+  end: "2022-05-12"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "스승의날 기념 힐링콘서트 [용인]"
+  schedule: "목요일 ~ 수요일(19:30)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF189189"
+  source: "KOPIS 대중음악"
+- start: "2022-05-14"
+  end: "2022-05-14"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "조항조&진성 앙상블콘서트 [수원]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF189712"
+  source: "KOPIS 대중음악"
+- start: "2022-05-14"
+  end: "2022-05-14"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "김연자 라이브 콘서트 [수원]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF188650"
+  source: "KOPIS 대중음악"
+- start: "2022-05-14"
+  end: "2022-05-14"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "뮤직 on stage 2, 죠지X스텔라장: 너에게 들려주고 싶은 노래"
+  schedule: "토요일(17:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF189576"
+  source: "KOPIS 대중음악"
+- start: "2022-05-21"
+  end: "2022-05-21"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "뮤직스테이 인디 #scene2, 데이브레이크: 쎄-러데이 브레이크 [화성]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF189929"
+  source: "KOPIS 대중음악"
+- start: "2022-05-25"
+  end: "2022-05-25"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "김종진의 브라보 마이 라이프 with 거미 [용인]"
+  schedule: "수요일(11:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF188823"
+  source: "KOPIS 대중음악"
+- start: "2022-05-29"
+  end: "2022-05-29"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "이승환 콘서트: 당신이 원하는 바로 그 콘서트 [수원]"
+  schedule: "일요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF189130"
+  source: "KOPIS 대중음악"
+- start: "2022-06-11"
+  end: "2022-06-11"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "장윤정 라이브 콘서트 [부천]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF190694"
+  source: "KOPIS 대중음악"
+- start: "2022-06-11"
+  end: "2022-06-11"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "싱어게인2 TOP10 전국투어 콘서트 [수원]"
+  schedule: "토요일(14:00,19:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF189654"
+  source: "KOPIS 대중음악"
+- start: "2022-06-11"
+  end: "2022-06-11"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "뮤직스테이 인디 #scene3, 김목경밴드 X 최항석과 부기몬스터: 난 블루스 음악을 하지"
+  schedule: "토요일(19:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF190892"
+  source: "KOPIS 대중음악"
+- start: "2022-06-18"
+  end: "2022-06-18"
+  city: "광명"
+  venue: "라까사호텔 [광명] (라까사호텔 [광명])"
+  address: "경기도 광명시 일직로12번길 22(일직동)"
+  dong: "일직동"
+  dong_code: "41210655"
+  lat: 37.4212333
+  lon: 126.8819771
+  name: "제3회 광명 랄랄라 페스티벌"
+  schedule: "토요일(14:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF191743"
+  source: "KOPIS 대중음악"
+- start: "2022-06-18"
+  end: "2022-06-18"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "정동하X소향 THE GREATEST: 전율 [수원]"
+  schedule: "토요일(13:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF190820"
+  source: "KOPIS 대중음악"
+- start: "2022-06-18"
+  end: "2022-06-19"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "이승환 콘서트: 당신이 원하는 바로 그 콘서트 [용인]"
+  schedule: "토요일(17:00), 일요일(16:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF190652"
+  source: "KOPIS 대중음악"
+- start: "2022-06-25"
+  end: "2022-06-25"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "정엽X유채훈 콘서트: Re:feel [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF192266"
+  source: "KOPIS 대중음악"
+- start: "2022-06-25"
+  end: "2022-06-25"
+  city: "안양"
+  venue: "안양종합운동장 (실내체육관(정관장 아레나))"
+  address: "경기도 안양시 동안구 평촌대로 389 (비산동)"
+  dong: "비산3동"
+  dong_code: "41173530"
+  lat: 37.405515
+  lon: 126.94769
+  name: "임창정 전국투어콘서트: Multiverse [안양]"
+  schedule: "토요일(16:00)"
+  venue_seats: 6690
+  status: "공연완료"
+  id: "PF190270"
+  source: "KOPIS 대중음악"
+- start: "2022-06-29"
+  end: "2022-06-29"
+  city: "광명"
+  venue: "광명시민회관 (대공연장)"
+  address: "경기도 광명시 시청로 20 (철산동)"
+  dong: "철산3동"
+  dong_code: "41210610"
+  lat: 37.4770159
+  lon: 126.86367769999993
+  name: "재즈의 맛, 선우정아 콘서트"
+  schedule: "수요일(19:30)"
+  venue_seats: 822
+  status: "공연완료"
+  id: "PF191027"
+  source: "KOPIS 대중음악"
+- start: "2022-07-07"
+  end: "2022-07-07"
+  city: "안산"
+  venue: "안산문화예술의전당 (달맞이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "희망콘서트 [안산]"
+  schedule: "목요일(19:30)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF193580"
+  source: "KOPIS 대중음악"
+- start: "2022-07-10"
+  end: "2022-07-10"
+  city: "안양"
+  venue: "안양종합운동장 (실내체육관(정관장 아레나))"
+  address: "경기도 안양시 동안구 평촌대로 389 (비산동)"
+  dong: "비산3동"
+  dong_code: "41173530"
+  lat: 37.405515
+  lon: 126.94769
+  name: "장민호 & 이찬원 콘서트: 민원만족 [안양]"
+  schedule: "일요일(13:00,19:00)"
+  venue_seats: 6690
+  status: "공연완료"
+  id: "PF192401"
+  source: "KOPIS 대중음악"
+- start: "2022-07-16"
+  end: "2022-07-16"
+  city: "용인"
+  venue: "용인대학교 (종합운동장)"
+  address: "경기도 용인시 처인구 용인대학로 134(삼가동)"
+  dong: "삼가동"
+  dong_code: "41461526"
+  lat: 37.2278789
+  lon: 127.1707243
+  name: "타임캡슐 슈퍼콘서트 [용인]"
+  schedule: "토요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF192869"
+  source: "KOPIS 대중음악"
+- start: "2022-07-23"
+  end: "2022-07-23"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "그림 읽어주는 여자, 희망 콘서트 [수원]"
+  schedule: "토요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF193100"
+  source: "KOPIS 대중음악"
+- start: "2022-07-23"
+  end: "2022-07-23"
+  city: "수원"
+  venue: "수원월드컵경기장 (보조경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "싸이 흠뻑쇼: SUMMER SWAG [수원]"
+  schedule: "토요일(18:42)"
+  venue_seats: 42861
+  status: "공연완료"
+  id: "PF192963"
+  source: "KOPIS 대중음악"
+- start: "2022-07-23"
+  end: "2022-07-23"
+  city: "포천"
+  venue: "한탄임진강지질공원 (한탄임진강지질공원)"
+  address: "경기도 포천시 영북면 비둘기낭길 161"
+  dong: "영북면"
+  dong_code: "41650390"
+  lat: 38.0798574
+  lon: 127.2178162
+  name: "한탄강 지오 페스티벌 EDM Party"
+  schedule: "토요일(15:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF194360"
+  source: "KOPIS 대중음악"
+- start: "2022-07-27"
+  end: "2022-07-27"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "김종진의 브라보 마이 라이프 with 정홍일 [용인]"
+  schedule: "수요일(11:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF191796"
+  source: "KOPIS 대중음악"
+- start: "2022-07-29"
+  end: "2022-07-29"
+  city: "부천"
+  venue: "부천시민회관 (소공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "뮤직바캉스 한여름밤의 재즈, 조윤성 & 대니 구 [부천]"
+  schedule: "금요일(20:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF194973"
+  source: "KOPIS 대중음악"
+- start: "2022-07-30"
+  end: "2022-07-30"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "송가인 전국투어 콘서트 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF193548"
+  source: "KOPIS 대중음악"
+- start: "2022-08-06"
+  end: "2022-08-07"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "포레스텔라 전국투어"
+  schedule: null
+  venue_seats: 1834
+  status: "개최 미확인(예매·일정 페이지 기준)"
+  id: "ADD01"
+  source: "GPT 수집: https://www.stagepick.co.kr/venues/detail/qJGRUUIIzhzukyZB"
+- start: "2022-08-12"
+  end: "2022-08-12"
+  city: "부천"
+  venue: "부천시민회관 (소공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "뮤직바캉스 한여름밤의 재즈, 조윤성 & 함춘호 [부천]"
+  schedule: "금요일(20:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF193130"
+  source: "KOPIS 대중음악"
+- start: "2022-08-13"
+  end: "2022-08-13"
+  city: "수원"
+  venue: "수원월드컵경기장 (보조경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "워터밤 수원"
+  schedule: null
+  venue_seats: 42861
+  status: "개최 미확인(예매·일정 페이지 기준)"
+  id: "ADD02"
+  source: "GPT 수집: https://www.stagepick.co.kr/venues/detail/1kuTgpQTUgKddbJh"
+- start: "2022-08-19"
+  end: "2022-08-19"
+  city: "안산"
+  venue: "안산문화예술의전당 (달맞이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "플레이리스트, #죠지 #김뜻돌 [안산]"
+  schedule: "금요일(19:30)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF193314"
+  source: "KOPIS 대중음악"
+- start: "2022-08-20"
+  end: "2022-08-20"
+  city: "수원"
+  venue: "수원월드컵경기장 (보조경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "SMTOWN LIVE: SMCU EXPRESS [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 42861
+  status: "공연완료"
+  id: "PF195312"
+  source: "KOPIS 대중음악"
+- start: "2022-08-20"
+  end: "2022-08-20"
+  city: "안산"
+  venue: "안산문화예술의전당 (달맞이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "플레이리스트, #김창완밴드 [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF193427"
+  source: "KOPIS 대중음악"
+- start: "2022-08-27"
+  end: "2022-08-27"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "정동하X소향 THE GREATEST: 전율 [부천]"
+  schedule: "토요일(18:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF193504"
+  source: "KOPIS 대중음악"
+- start: "2022-08-27"
+  end: "2022-08-27"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "남진 콘서트 [용인]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF194610"
+  source: "KOPIS 대중음악"
+- start: "2022-08-27"
+  end: "2022-08-27"
+  city: "화성"
+  venue: "민들레연극마을 (사랑채극장)"
+  address: "경기도 화성시 우정읍 이화뱅곳길 22"
+  dong: "우정읍"
+  dong_code: "41590256"
+  lat: 37.0378517
+  lon: 126.79807219999998
+  name: "제14회 품앗이공연예술축제, 판소리아리아 오늘"
+  schedule: "토요일(17:00)"
+  venue_seats: 300
+  status: "공연완료"
+  id: "PF196322"
+  source: "KOPIS 대중음악"
+- start: "2022-08-28"
+  end: "2022-08-28"
+  city: "안양"
+  venue: "안양종합운동장 (실내체육관(정관장 아레나))"
+  address: "경기도 안양시 동안구 평촌대로 389 (비산동)"
+  dong: "비산3동"
+  dong_code: "41173530"
+  lat: 37.405515
+  lon: 126.94769
+  name: "장윤정 라이브 콘서트 [안양]"
+  schedule: "일요일(14:00,18:00)"
+  venue_seats: 6690
+  status: "공연완료"
+  id: "PF194088"
+  source: "KOPIS 대중음악"
+- start: "2022-09-17"
+  end: "2022-09-17"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "스탠딩에그 콘서트, 우리의 로맨틱 Night [화성]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF196646"
+  source: "KOPIS 대중음악"
+- start: "2022-09-18"
+  end: "2022-09-18"
+  city: "안양"
+  venue: "평촌아트홀 (평촌아트홀)"
+  address: "경기도 안양시 동안구 평촌대로 76 (호계동)"
+  dong: "갈산동"
+  dong_code: "41173630"
+  lat: 37.3801134
+  lon: 126.96406060000004
+  name: "Orchestral Jazz: Tschuss Jazz Era [안양]"
+  schedule: "일요일(17:00)"
+  venue_seats: 638
+  status: "공연완료"
+  id: "PF194834"
+  source: "KOPIS 대중음악"
+- start: "2022-09-24"
+  end: "2022-09-24"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "장윤정 라이브 콘서트 [수원]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF195058"
+  source: "KOPIS 대중음악"
+- start: "2022-09-25"
+  end: "2022-09-25"
+  city: "안산"
+  venue: "안산문화예술의전당 (달맞이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "제36회 별망성 예술제 뮤직페스티벌"
+  schedule: "일요일(15:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF198741"
+  source: "KOPIS 대중음악"
+- start: "2022-09-28"
+  end: "2022-09-28"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "김종진의 브라보 마이 라이프 with 장필순 [용인]"
+  schedule: "수요일(11:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF195383"
+  source: "KOPIS 대중음악"
+- start: "2022-09-28"
+  end: "2022-09-28"
+  city: "포천"
+  venue: "포천반월아트홀 (대극장)"
+  address: "경기도 포천시 군내면 청성로 111"
+  dong: "군내면"
+  dong_code: "41650310"
+  lat: 37.8958535
+  lon: 127.21221459999992
+  name: "나는 나는 음악 [포천]"
+  schedule: "수요일(19:30)"
+  venue_seats: 1162
+  status: "공연완료"
+  id: "PF197636"
+  source: "KOPIS 대중음악"
+- start: "2022-10-01"
+  end: "2022-10-01"
+  city: "수원"
+  venue: "마그앤그래 (마그앤그래)"
+  address: "경기도 수원시 권선구 세권로316번길 49(권선동, 현대아파트)"
+  dong: "곡선동"
+  dong_code: "41113690"
+  lat: 37.249361
+  lon: 127.0374412
+  name: "김목인의 전국책방투어, 수원편"
+  schedule: "토요일(18:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF196252"
+  source: "KOPIS 대중음악"
+- start: "2022-10-03"
+  end: "2022-10-03"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "임창정 전국투어 콘서트: Multiverse [수원]"
+  schedule: "월요일(17:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF195295"
+  source: "KOPIS 대중음악"
+- start: "2022-10-06"
+  end: "2022-10-06"
+  city: "부천"
+  venue: "부천아트센터 (콘서트홀)"
+  address: "경기도 부천시 소향로 165(중동)"
+  dong: "중1동"
+  dong_code: "41192630"
+  lat: 37.5021641
+  lon: 126.7663981
+  name: "부천아트센터, 준공식 및 축하공연"
+  schedule: "목요일(15:00)"
+  venue_seats: 1749
+  status: "공연완료"
+  id: "PF198602"
+  source: "KOPIS 대중음악"
+- start: "2022-10-08"
+  end: "2022-10-08"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "피트정 유럽풍의 산들바람 [하남]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF197393"
+  source: "KOPIS 대중음악"
+- start: "2022-10-14"
+  end: "2022-10-14"
+  city: "수원"
+  venue: "수원SK아트리움 (소공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "하우스콘서트, SJ X Andre: The Saxophonist [수원] (10월)"
+  schedule: "금요일(19:30)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF199092"
+  source: "KOPIS 대중음악"
+- start: "2022-10-15"
+  end: "2022-10-15"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "변진섭 전국투어 콘서트 : 변천사 [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF197529"
+  source: "KOPIS 대중음악"
+- start: "2022-10-21"
+  end: "2022-10-21"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "이승환 콘서트: 우리 그때 [하남]"
+  schedule: "금요일(20:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF198670"
+  source: "KOPIS 대중음악"
+- start: "2022-10-23"
+  end: "2022-10-23"
+  city: "화성"
+  venue: "누림아트홀 (누림아트홀)"
+  address: "경기도 화성시 남양읍 시청로 155"
+  dong: "남양읍"
+  dong_code: "41590262"
+  lat: 37.1987619
+  lon: 126.82857749999994
+  name: "화성시민을 위한 가을 음악산책 콘서트"
+  schedule: "일요일(13:00,17:00)"
+  venue_seats: 360
+  status: "공연완료"
+  id: "PF199477"
+  source: "KOPIS 대중음악"
+- start: "2022-10-26"
+  end: "2022-10-26"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "공연산책#6, 싱어송라이터 안녕하신가영의 좋아하는 마음"
+  schedule: "수요일(20:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF196927"
+  source: "KOPIS 대중음악"
+- start: "2022-10-29"
+  end: "2022-10-29"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "ATTENTION-MZ Live, 기리보이X릴보이 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF198990"
+  source: "KOPIS 대중음악"
+- start: "2022-11-05"
+  end: "2022-11-06"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "폴킴 전국투어 콘서트: STAR [수원]"
+  schedule: "토요일(18:00), 일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF198544"
+  source: "KOPIS 대중음악"
+- start: "2022-11-09"
+  end: "2022-11-09"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "제5회 안산상공회의소 음악회"
+  schedule: "수요일(19:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF201453"
+  source: "KOPIS 대중음악"
+- start: "2022-11-12"
+  end: "2022-11-13"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "송가인 전국투어 콘서트 [부천]"
+  schedule: "토요일 ~ 일요일(17:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF198028"
+  source: "KOPIS 대중음악"
+- start: "2022-11-12"
+  end: "2022-11-13"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "씨어터 이문세 [안양]"
+  schedule: "토요일(19:00), 일요일(17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF193769"
+  source: "KOPIS 대중음악"
+- start: "2022-11-18"
+  end: "2022-11-18"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "워너 아티스트 갈라 콘서트: 프렌즈(FRIENDS) [안양]"
+  schedule: "금요일(19:30)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF198761"
+  source: "KOPIS 대중음악"
+- start: "2022-11-19"
+  end: "2022-11-19"
+  city: "안양"
+  venue: "안양종합운동장 (실내체육관(정관장 아레나))"
+  address: "경기도 안양시 동안구 평촌대로 389 (비산동)"
+  dong: "비산3동"
+  dong_code: "41173530"
+  lat: 37.405515
+  lon: 126.94769
+  name: "조항조 & 진성 앙상블콘서트 [안양]"
+  schedule: "토요일(14:00)"
+  venue_seats: 6690
+  status: "공연완료"
+  id: "PF198734"
+  source: "KOPIS 대중음악"
+- start: "2022-11-19"
+  end: "2022-11-19"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "노을 20주년 전국투어 콘서트: 스물 [용인]"
+  schedule: "토요일(18:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF198354"
+  source: "KOPIS 대중음악"
+- start: "2022-11-19"
+  end: "2022-11-19"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "가을낭만 화성인 콘서트"
+  schedule: "토요일(17:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF200973"
+  source: "KOPIS 대중음악"
+- start: "2022-11-20"
+  end: "2022-11-20"
+  city: "안양"
+  venue: "안양종합운동장 (실내체육관(정관장 아레나))"
+  address: "경기도 안양시 동안구 평촌대로 389 (비산동)"
+  dong: "비산3동"
+  dong_code: "41173530"
+  lat: 37.405515
+  lon: 126.94769
+  name: "에일리 전국투어 콘서트, 한 걸음 더 [안양]"
+  schedule: "일요일(15:00)"
+  venue_seats: 6690
+  status: "공연완료"
+  id: "PF198242"
+  source: "KOPIS 대중음악"
+- start: "2022-11-20"
+  end: "2022-11-20"
+  city: "용인"
+  venue: "용인시평생학습관 (여성회관) (큰어울마당)"
+  address: "경기도 용인시 수지구 문정로7번길 15 (풍덕천동)"
+  dong: "풍덕천2동"
+  dong_code: "41465520"
+  lat: 37.3202647
+  lon: 127.0953462
+  name: "시민참여 콘서트 Ⅰ, With you:  미노이 x 소란"
+  schedule: "일요일(16:00)"
+  venue_seats: 761
+  status: "공연완료"
+  id: "PF200773"
+  source: "KOPIS 대중음악"
+- start: "2022-11-24"
+  end: "2022-11-24"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "My REAL BOOK"
+  schedule: "목요일(19:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF199863"
+  source: "KOPIS 대중음악"
+- start: "2022-11-26"
+  end: "2022-11-26"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "ATTENTION MZ Live: 커피소년x제이레빗 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF200458"
+  source: "KOPIS 대중음악"
+- start: "2022-11-26"
+  end: "2022-11-26"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "드라뮤지션 콘서트: Life, emotion & Drama [하남]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF200692"
+  source: "KOPIS 대중음악"
+- start: "2022-11-28"
+  end: "2022-11-28"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "가을밤 힐링 콘서트"
+  schedule: "월요일(19:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF201795"
+  source: "KOPIS 대중음악"
+- start: "2022-11-30"
+  end: "2022-11-30"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "김종진의 브라보 마이 라이프 with 김현철 [용인]"
+  schedule: "수요일(11:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF199145"
+  source: "KOPIS 대중음악"
+- start: "2022-12-03"
+  end: "2022-12-03"
+  city: "안산"
+  venue: "보노마루 (보노마루)"
+  address: "경기도 안산시 상록구 본오로 182 (본오동)"
+  dong: "본오3동"
+  dong_code: "41271560"
+  lat: 37.3012795
+  lon: 126.8673218
+  name: "아이러브 어쿠스틱 연주회 [안산]"
+  schedule: "토요일(19:00)"
+  venue_seats: 151
+  status: "공연완료"
+  id: "PF203713"
+  source: "KOPIS 대중음악"
+- start: "2022-12-03"
+  end: "2022-12-03"
+  city: "안산"
+  venue: "안산문화예술의전당 (별무리극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "리듬카니발"
+  schedule: "토요일(15:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF202213"
+  source: "KOPIS 대중음악"
+- start: "2022-12-03"
+  end: "2022-12-04"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "YB TOUR: LIGHTS [안산]"
+  schedule: "토요일 ~ 금요일(18:00), 일요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF198683"
+  source: "KOPIS 대중음악"
+- start: "2022-12-04"
+  end: "2022-12-04"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "변진섭 전국투어 콘서트: 변천사 [수원]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF200055"
+  source: "KOPIS 대중음악"
+- start: "2022-12-07"
+  end: "2022-12-07"
+  city: "안산"
+  venue: "안산문화예술의전당 (달맞이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "그룹홈 청소년 지원을 위한 자선공연"
+  schedule: "수요일(19:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF203865"
+  source: "KOPIS 대중음악"
+- start: "2022-12-10"
+  end: "2022-12-11"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "거미 20주년 전국투어 콘서트: BE ORIGIN [수원]"
+  schedule: "토요일(18:00), 일요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF199020"
+  source: "KOPIS 대중음악"
+- start: "2022-12-10"
+  end: "2022-12-10"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "장윤정 라이브 콘서트 [용인]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF200142"
+  source: "KOPIS 대중음악"
+- start: "2022-12-15"
+  end: "2022-12-15"
+  city: "수원"
+  venue: "IAM센터 (IAM센터)"
+  address: "경기도 수원시 영통구 월드컵로 76(원천동)"
+  dong: "원천동"
+  dong_code: "41117550"
+  lat: 37.2743643
+  lon: 127.0557142
+  name: "Merry Christmas [수원]"
+  schedule: "목요일(20:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF201234"
+  source: "KOPIS 대중음악"
+- start: "2022-12-16"
+  end: "2022-12-16"
+  city: "부천"
+  venue: "오정아트홀 (오정아트홀)"
+  address: "경기도 부천시 성오로 172 (오정동)"
+  dong: "오정동"
+  dong_code: "41196560"
+  lat: 37.527703
+  lon: 126.79657169999996
+  name: "투네임드 송년나눔콘서트"
+  schedule: "금요일(18:30)"
+  venue_seats: 404
+  status: "공연완료"
+  id: "PF203972"
+  source: "KOPIS 대중음악"
+- start: "2022-12-17"
+  end: "2022-12-18"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "잔나비 전국투어: 판타스틱 올드 패션드 송년회 [수원]"
+  schedule: "토요일 ~ 일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF201107"
+  source: "KOPIS 대중음악"
+- start: "2022-12-17"
+  end: "2022-12-17"
+  city: "용인"
+  venue: "강남대학교 (목양관)"
+  address: "경기도 용인시 기흥구 강남로 40(구갈동)"
+  dong: "구갈동"
+  dong_code: "41463520"
+  lat: 37.2741254
+  lon: 127.1320999
+  name: "WELOVE TOUR: 다시 일어나, Back to the Garden [용인]"
+  schedule: "토요일(18:00)"
+  venue_seats: 1020
+  status: "공연완료"
+  id: "PF202716"
+  source: "KOPIS 대중음악"
+- start: "2022-12-17"
+  end: "2022-12-17"
+  city: "용인"
+  venue: "용인시평생학습관 (여성회관) (큰어울마당)"
+  address: "경기도 용인시 수지구 문정로7번길 15 (풍덕천동)"
+  dong: "풍덕천2동"
+  dong_code: "41465520"
+  lat: 37.3202647
+  lon: 127.0953462
+  name: "시민참여 콘서트 Ⅱ, With you: 샘김 x 이진아"
+  schedule: "토요일(19:00)"
+  venue_seats: 761
+  status: "공연완료"
+  id: "PF202137"
+  source: "KOPIS 대중음악"
+- start: "2022-12-23"
+  end: "2022-12-23"
+  city: "안양"
+  venue: "안양아트센터 (수리홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "애쉬 빅밴드 재즈 단독 콘서트"
+  schedule: "금요일(19:30)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF202522"
+  source: "KOPIS 대중음악"
+- start: "2022-12-24"
+  end: "2022-12-25"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "THE CRY X-MAS"
+  schedule: "토요일 ~ 일요일(13:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF202938"
+  source: "KOPIS 대중음악"
+- start: "2022-12-24"
+  end: "2022-12-24"
+  city: "수원"
+  venue: "수원SK아트리움 (대공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "수원SK아트리움 크리스마스 그랜드 콘서트: 스토리 오브 더 뮤직 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF202134"
+  source: "KOPIS 대중음악"
+- start: "2022-12-24"
+  end: "2022-12-24"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "론 브랜튼의 재즈 크리스마스! [안양]"
+  schedule: "토요일(17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF198825"
+  source: "KOPIS 대중음악"
+- start: "2022-12-25"
+  end: "2022-12-25"
+  city: "안양"
+  venue: "평촌아트홀 (평촌아트홀)"
+  address: "경기도 안양시 동안구 평촌대로 76 (호계동)"
+  dong: "갈산동"
+  dong_code: "41173630"
+  lat: 37.3801134
+  lon: 126.96406060000004
+  name: "브로콜리너마저 크리스마스 콘서트 [안양]"
+  schedule: "일요일(16:00)"
+  venue_seats: 638
+  status: "공연완료"
+  id: "PF201677"
+  source: "KOPIS 대중음악"
+- start: "2022-12-28"
+  end: "2022-12-28"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "송년음악회 [안산]"
+  schedule: "수요일(19:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF204588"
+  source: "KOPIS 대중음악"
+- start: "2022-12-31"
+  end: "2022-12-31"
+  city: "수원"
+  venue: "수원SK아트리움 (대공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "수원시립예술단 송년음악회"
+  schedule: "토요일(19:30)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF204362"
+  source: "KOPIS 대중음악"
+- start: "2022-12-31"
+  end: "2022-12-31"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "스트릿 맨 파이터 전국투어"
+  schedule: null
+  venue_seats: 7000
+  status: "개최 미확인(예매·일정 페이지 기준)"
+  id: "ADD03"
+  source: "GPT 수집: https://www.stagepick.co.kr/venues/detail/Iyh6FQh3HFFUQI6F"
+- start: "2022-12-31"
+  end: "2022-12-31"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "박창근 전국투어 콘서트 [수원(앵콜)]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF203497"
+  source: "KOPIS 대중음악"
+- start: "2023-01-07"
+  end: "2023-01-08"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "멜로망스 전국투어 콘서트: Festival [수원]"
+  schedule: "토요일(17:00), 일요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF201983"
+  source: "KOPIS 대중음악"
+- start: "2023-01-07"
+  end: "2023-01-07"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "장윤정 라이브 콘서트 [안산]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF202292"
+  source: "KOPIS 대중음악"
+- start: "2023-01-07"
+  end: "2023-01-07"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "정동하X소향 THE GREATEST: 전율 [용인]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF203377"
+  source: "KOPIS 대중음악"
+- start: "2023-01-14"
+  end: "2023-01-14"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "이미자 노래인생 60년 기념 음악회 [수원]"
+  schedule: "토요일(15:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF202290"
+  source: "KOPIS 대중음악"
+- start: "2023-01-14"
+  end: "2023-01-14"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "임재범 전국투어 콘서트: 집으로 돌아가는 길… [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF201721"
+  source: "KOPIS 대중음악"
+- start: "2023-01-14"
+  end: "2023-01-14"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "에일리 전국투어 콘서트: 한 걸음 더 [용인]"
+  schedule: "토요일(18:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF201701"
+  source: "KOPIS 대중음악"
+- start: "2023-01-29"
+  end: "2023-01-29"
+  city: "부천"
+  venue: "부천시민회관 (대공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "변진섭 전국투어 콘서트: 변천사 [부천]"
+  schedule: "일요일(18:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF204605"
+  source: "KOPIS 대중음악"
+- start: "2023-02-04"
+  end: "2023-02-04"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "YB TOUR: LIGHTS [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF204787"
+  source: "KOPIS 대중음악"
+- start: "2023-02-11"
+  end: "2023-02-11"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "백지영 전국투어 콘서트: GO BAEK [안산]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF204140"
+  source: "KOPIS 대중음악"
+- start: "2023-02-11"
+  end: "2023-02-11"
+  city: "안양"
+  venue: "평촌아트홀 (평촌아트홀)"
+  address: "경기도 안양시 동안구 평촌대로 76 (호계동)"
+  dong: "갈산동"
+  dong_code: "41173630"
+  lat: 37.3801134
+  lon: 126.96406060000004
+  name: "데이 데이 콘서트 Ⅰ, 페퍼톤스X나상현씨밴드 [안양]"
+  schedule: "토요일(16:00)"
+  venue_seats: 638
+  status: "공연완료"
+  id: "PF209560"
+  source: "KOPIS 대중음악"
+- start: "2023-02-18"
+  end: "2023-02-19"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "정동원 콘서트 2nd: 음학회 (音學會) 전국투어 [수원]"
+  schedule: "토요일(18:00), 일요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF204948"
+  source: "KOPIS 대중음악"
+- start: "2023-02-25"
+  end: "2023-02-25"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "백지영 전국투어 콘서트: GO BAEK [수원]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF204602"
+  source: "KOPIS 대중음악"
+- start: "2023-02-25"
+  end: "2023-02-25"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "소란 x 이한철밴드: Chocolate Candy [화성]"
+  schedule: "토요일(15:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF209547"
+  source: "KOPIS 대중음악"
+- start: "2023-03-11"
+  end: "2023-03-11"
+  city: "안양"
+  venue: "평촌아트홀 (평촌아트홀)"
+  address: "경기도 안양시 동안구 평촌대로 76 (호계동)"
+  dong: "갈산동"
+  dong_code: "41173630"
+  lat: 37.3801134
+  lon: 126.96406060000004
+  name: "데이 데이 콘서트 Ⅱ, 옥상달빛 x 윤딴딴 [안양]"
+  schedule: "토요일(16:00)"
+  venue_seats: 638
+  status: "공연완료"
+  id: "PF213075"
+  source: "KOPIS 대중음악"
+- start: "2023-03-11"
+  end: "2023-03-11"
+  city: "하남"
+  venue: "라이브카페 록시 (라이브카페 록시)"
+  address: "경기도 하남시 미사대로 676(신장동)"
+  dong: "신장2동"
+  dong_code: "41450530"
+  lat: 37.5490859
+  lon: 127.2168385
+  name: "목비 20주년 콘서트: BORN AGAIN"
+  schedule: "토요일(17:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF213622"
+  source: "KOPIS 대중음악"
+- start: "2023-03-11"
+  end: "2023-03-11"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "케미콘서트 시즌7, 원슈타인X수란"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF211461"
+  source: "KOPIS 대중음악"
+- start: "2023-03-25"
+  end: "2023-03-25"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "이승윤 전국투어 콘서트: DOCKING [용인]"
+  schedule: "토요일(18:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF212647"
+  source: "KOPIS 대중음악"
+- start: "2023-04-16"
+  end: "2023-04-16"
+  city: "수원"
+  venue: "수원시민회관 (대강당)"
+  address: "경기도 수원시 팔달구 팔달산로 28"
+  dong: "매산동"
+  dong_code: "41115660"
+  lat: 37.273443
+  lon: 127.0112226
+  name: "너의 메아리"
+  schedule: "일요일(18:00)"
+  venue_seats: 376
+  status: "공연완료"
+  id: "PF215409"
+  source: "KOPIS 대중음악"
+- start: "2023-05-06"
+  end: "2023-05-06"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "양지원 20주년 콘서트: 금의환향"
+  schedule: "토요일(14:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF213365"
+  source: "KOPIS 대중음악"
+- start: "2023-05-06"
+  end: "2023-05-06"
+  city: "수원"
+  venue: "수원SK아트리움 (대공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "장혜진 콘서트: 4 Seasons Story [수원]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF215950"
+  source: "KOPIS 대중음악"
+- start: "2023-05-07"
+  end: "2023-05-07"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "어버이날 기념 트로트 콘서트: 황금빛 내 인생 [화성]"
+  schedule: "일요일(14:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF215298"
+  source: "KOPIS 대중음악"
+- start: "2023-05-13"
+  end: "2023-05-13"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "반석산 피크닉: 김현철 & ADOY  [화성]"
+  schedule: "토요일(18:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF216392"
+  source: "KOPIS 대중음악"
+- start: "2023-05-14"
+  end: "2023-05-14"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "빅3: 행복한 만남 콘서트 [안양]"
+  schedule: "일요일(13:00,17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF215524"
+  source: "KOPIS 대중음악"
+- start: "2023-05-20"
+  end: "2023-05-20"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "김범룡 & 최성수 맞짱콘서트"
+  schedule: "토요일(19:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF216389"
+  source: "KOPIS 대중음악"
+- start: "2023-05-20"
+  end: "2023-05-20"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "무비 OST 콘서트 with 첼로댁 [안산]"
+  schedule: "토요일(14:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF216028"
+  source: "KOPIS 대중음악"
+- start: "2023-05-27"
+  end: "2023-05-27"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "이미자 노래인생 60년 기념 음악회 [안산]"
+  schedule: "토요일(15:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF215385"
+  source: "KOPIS 대중음악"
+- start: "2023-06-03"
+  end: "2023-06-03"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "빅3 행복한 만남: 강진, 김용임, 진성 콘서트 [수원]"
+  schedule: "토요일(13:00,17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF216000"
+  source: "KOPIS 대중음악"
+- start: "2023-06-04"
+  end: "2023-06-04"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "디즈니 인 재즈 [경기]"
+  schedule: "일요일(19:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF216470"
+  source: "KOPIS 대중음악"
+- start: "2023-06-08"
+  end: "2023-06-08"
+  city: "광명"
+  venue: "광명시민회관 (대공연장)"
+  address: "경기도 광명시 시청로 20 (철산동)"
+  dong: "철산3동"
+  dong_code: "41210610"
+  lat: 37.4770159
+  lon: 126.86367769999993
+  name: "6.10 민주항쟁 36주년 기념, 꽃다지 콘서트"
+  schedule: "목요일(19:30)"
+  venue_seats: 822
+  status: "공연완료"
+  id: "PF218563"
+  source: "KOPIS 대중음악"
+- start: "2023-06-10"
+  end: "2023-06-10"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "비오 X 오반, Run the Beat [화성]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF216395"
+  source: "KOPIS 대중음악"
+- start: "2023-06-11"
+  end: "2023-06-11"
+  city: "안산"
+  venue: "보노마루 (보노마루)"
+  address: "경기도 안산시 상록구 본오로 182 (본오동)"
+  dong: "본오3동"
+  dong_code: "41271560"
+  lat: 37.3012795
+  lon: 126.8673218
+  name: "오혜빈 콘서트, 우리들의 작은불씨"
+  schedule: "일요일(14:00)"
+  venue_seats: 151
+  status: "공연완료"
+  id: "PF219589"
+  source: "KOPIS 대중음악"
+- start: "2023-06-16"
+  end: "2023-06-17"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "Music Stay,  무손실합주 Night & Day [화성]"
+  schedule: "금요일(19:30), 토요일(17:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF217194"
+  source: "KOPIS 대중음악"
+- start: "2023-06-24"
+  end: "2023-06-24"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "블렌딩페스타, 국카스텐X소란 콘서트 [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF218332"
+  source: "KOPIS 대중음악"
+- start: "2023-06-25"
+  end: "2023-06-25"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "김기태 전국투어 콘서트, 위로 [수원]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF217435"
+  source: "KOPIS 대중음악"
+- start: "2023-06-25"
+  end: "2023-07-30"
+  city: "안산"
+  venue: "안산올림픽기념관 (중극장)"
+  address: "경기도 안산시 단원구 적금로 202 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.32597510000001
+  lon: 126.82781009999997
+  name: "안산시민과 함께 하는 K트롯 콘서트"
+  schedule: "토요일 ~ 일요일(15:00,19:00)"
+  venue_seats: 840
+  status: "공연완료"
+  id: "PF219758"
+  source: "KOPIS 대중음악"
+- start: "2023-07-01"
+  end: "2023-07-01"
+  city: "화성"
+  venue: "화성종합경기타운 (실내체육관)"
+  address: "경기도 화성시 향남읍 향남로 470"
+  dong: "향남읍"
+  dong_code: "41590259"
+  lat: 37.1375438
+  lon: 126.9242565
+  name: "정동하 X 소향 THE GREATEST: 전율 [화성]"
+  schedule: "토요일(15:00)"
+  venue_seats: 40423
+  status: "공연완료"
+  id: "PF218458"
+  source: "KOPIS 대중음악"
+- start: "2023-07-08"
+  end: "2023-07-08"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "비밀의정원, 청춘의 노래, 음악 여행 [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF218239"
+  source: "KOPIS 대중음악"
+- start: "2023-07-15"
+  end: "2023-07-16"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "박창근 콘서트: 우리들 꿈에 관한 이야기 [수원]"
+  schedule: "토요일 ~ 일요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF220259"
+  source: "KOPIS 대중음악"
+- start: "2023-07-21"
+  end: "2023-07-21"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "ASAC 콘서트, 플레이리스트 1: LUCY & 런치 [안산]"
+  schedule: "금요일(19:30)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF218744"
+  source: "KOPIS 대중음악"
+- start: "2023-07-22"
+  end: "2023-07-22"
+  city: "광명"
+  venue: "IVEX STUDIO (하이퍼홀(5F))"
+  address: "경기도 광명시 양지로 17 (일직동)"
+  dong: "일직동"
+  dong_code: "41210655"
+  lat: 37.4186807
+  lon: 126.8828897
+  name: "스카 슈퍼스웩 페스티벌 시즌 6 [광명]"
+  schedule: "토요일(17:00)"
+  venue_seats: 450
+  status: "공연완료"
+  id: "PF219465"
+  source: "KOPIS 대중음악"
+- start: "2023-07-22"
+  end: "2023-07-23"
+  city: "수원"
+  venue: "수원월드컵경기장 (보조경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "싸이 흠뻑쇼: SUMMER SWAG [수원]"
+  schedule: "토요일 ~ 일요일(18:42)"
+  venue_seats: 42861
+  status: "공연완료"
+  id: "PF219756"
+  source: "KOPIS 대중음악"
+- start: "2023-07-22"
+  end: "2023-07-22"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "ASAC 콘서트, 플레이리스트 2:최백호 [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF218746"
+  source: "KOPIS 대중음악"
+- start: "2023-07-29"
+  end: "2023-07-29"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "ATTENTION MZ - Live : 영지, 키코 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF219354"
+  source: "KOPIS 대중음악"
+- start: "2023-08-05"
+  end: "2023-08-06"
+  city: "수원"
+  venue: "수원종합운동장 (실내체육관)"
+  address: "경기도 수원시 장안구 경수대로 893 (조원동)"
+  dong: "조원1동"
+  dong_code: "41111597"
+  lat: 37.298395
+  lon: 127.008986
+  name: "미스터트롯2 전국투어 콘서트 [수원]"
+  schedule: "토요일 ~ 일요일(13:00,18:00)"
+  venue_seats: 5145
+  status: "공연완료"
+  id: "PF218491"
+  source: "KOPIS 대중음악"
+- start: "2023-08-05"
+  end: "2023-08-06"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "불타는 트롯맨 전국투어 콘서트 [수원]"
+  schedule: "토요일(14:00,19:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF215232"
+  source: "KOPIS 대중음악"
+- start: "2023-08-12"
+  end: "2023-08-12"
+  city: "수원"
+  venue: "수원월드컵경기장 (보조경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "워터밤 [수원]"
+  schedule: "토요일(12:00)"
+  venue_seats: 42861
+  status: "공연완료"
+  id: "PF229595"
+  source: "KOPIS 대중음악"
+- start: "2023-08-19"
+  end: "2023-08-20"
+  city: "안양"
+  venue: "안양종합운동장 (실내체육관(정관장 아레나))"
+  address: "경기도 안양시 동안구 평촌대로 389 (비산동)"
+  dong: "비산3동"
+  dong_code: "41173530"
+  lat: 37.405515
+  lon: 126.94769
+  name: "미스터트롯2 전국투어 콘서트 [안양]"
+  schedule: "토요일(13:00,18:00), 일요일(13:00)"
+  venue_seats: 6690
+  status: "공연완료"
+  id: "PF216318"
+  source: "KOPIS 대중음악"
+- start: "2023-08-19"
+  end: "2023-08-19"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "페퍼톤스 x 글렌체크, Summer Break [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF221121"
+  source: "KOPIS 대중음악"
+- start: "2023-08-26"
+  end: "2023-08-27"
+  city: "포천"
+  venue: "한탄임진강지질공원 (한탄임진강지질공원)"
+  address: "경기도 포천시 영북면 비둘기낭길 161"
+  dong: "영북면"
+  dong_code: "41650390"
+  lat: 38.0798574
+  lon: 127.2178162
+  name: "한탄강 지오 페스티벌"
+  schedule: "토요일 ~ 일요일(16:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF223042"
+  source: "KOPIS 대중음악"
+- start: "2023-08-31"
+  end: "2023-08-31"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "함께 떠나는 세계음악여행 [수원]"
+  schedule: "목요일(19:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF224627"
+  source: "KOPIS 대중음악"
+- start: "2023-09-01"
+  end: "2023-09-02"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "트롯투나잇 콘서트 [부천]"
+  schedule: "금요일 ~ 토요일(19:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF224338"
+  source: "KOPIS 대중음악"
+- start: "2023-09-02"
+  end: "2023-09-02"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "오늘, 발라드 콘서트 in 수원"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF221426"
+  source: "KOPIS 대중음악"
+- start: "2023-09-09"
+  end: "2023-09-09"
+  city: "부천"
+  venue: "아트벙커 B39 (아트벙커 B39)"
+  address: "경기도 부천시 삼작로 53(삼정동)"
+  dong: "신흥동"
+  dong_code: "41196570"
+  lat: 37.5218998
+  lon: 126.7676609
+  name: "다이얼 스테이지"
+  schedule: "토요일(18:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF224675"
+  source: "KOPIS 대중음악"
+- start: "2023-09-13"
+  end: "2023-09-13"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (반석아트홀)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "얼스비트 Earth Beat"
+  schedule: "수요일(19:30)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF225120"
+  source: "KOPIS 대중음악"
+- start: "2023-09-16"
+  end: "2023-09-16"
+  city: "수원"
+  venue: "수원월드컵경기장 (보조경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "입크페스티벌"
+  schedule: null
+  venue_seats: 42861
+  status: "개최 미확인(예매·일정 페이지 기준)"
+  id: "ADD04"
+  source: "GPT 수집: https://www.stagepick.co.kr/venues/detail/1kuTgpQTUgKddbJh"
+- start: "2023-09-23"
+  end: "2023-09-23"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "ATTENTION MZ - Live : 윤딴딴, 초승 with 주긍정 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF222785"
+  source: "KOPIS 대중음악"
+- start: "2023-10-06"
+  end: "2023-10-06"
+  city: "수원"
+  venue: "수원SK아트리움 (소공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "짙은 콘서트, 여운 [수원]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF225536"
+  source: "KOPIS 대중음악"
+- start: "2023-10-06"
+  end: "2023-10-07"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "쏜애플 전국투어, 동물 [하남]"
+  schedule: "금요일(20:00), 토요일(19:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF223396"
+  source: "KOPIS 대중음악"
+- start: "2023-10-07"
+  end: "2023-10-07"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "이승철 전국투어 콘서트, RETRO Night [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF223100"
+  source: "KOPIS 대중음악"
+- start: "2023-10-07"
+  end: "2023-10-08"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "반석산 피크닉 [화성]"
+  schedule: "토요일 ~ 일요일(17:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF223774"
+  source: "KOPIS 대중음악"
+- start: "2023-10-08"
+  end: "2023-10-08"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "마이 뮤직 & 마이 매직"
+  schedule: "일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF225998"
+  source: "KOPIS 대중음악"
+- start: "2023-10-11"
+  end: "2023-10-11"
+  city: "부천"
+  venue: "부천아트센터 (콘서트홀)"
+  address: "경기도 부천시 소향로 165(중동)"
+  dong: "중1동"
+  dong_code: "41192630"
+  lat: 37.5021641
+  lon: 126.7663981
+  name: "BAC 특별기획, MODA 탱고 트리오: Histoire du Tango"
+  schedule: "수요일(19:30)"
+  venue_seats: 1749
+  status: "공연완료"
+  id: "PF226840"
+  source: "KOPIS 대중음악"
+- start: "2023-10-13"
+  end: "2023-10-15"
+  city: "안산"
+  venue: "와~스타디움 [안산] (와~스타디움 [안산])"
+  address: "경기도 안산시 단원구 화랑로 260 (초지동)"
+  dong: "초지동"
+  dong_code: "41273570"
+  lat: 37.3194775
+  lon: 126.8164923
+  name: "인디뮤직페스티벌 [경기]"
+  schedule: "금요일(14:00), 토요일(13:00), 일요일(14:00)"
+  venue_seats: 35000
+  status: "공연완료"
+  id: "PF224287"
+  source: "KOPIS 대중음악"
+- start: "2023-10-14"
+  end: "2023-10-15"
+  city: "광명"
+  venue: "IVEX STUDIO (하이퍼홀(5F))"
+  address: "경기도 광명시 양지로 17 (일직동)"
+  dong: "일직동"
+  dong_code: "41210655"
+  lat: 37.4186807
+  lon: 126.8828897
+  name: "IITERNITI BEGINS: The First Journey [광명]"
+  schedule: "토요일 ~ 일요일(15:00,19:00)"
+  venue_seats: 450
+  status: "공연완료"
+  id: "PF226258"
+  source: "KOPIS 대중음악"
+- start: "2023-10-14"
+  end: "2023-10-14"
+  city: "용인"
+  venue: "마이너스윙 스튜디오 (구. 글로리어겐 스튜디오) (마이너스윙 스튜디오 (구. 본회퍼홀))"
+  address: "경기도 용인시 수지구 신수로 767 (동천동)"
+  dong: "동천동"
+  dong_code: "41465560"
+  lat: 37.3383158
+  lon: 127.1017203
+  name: "온스타인웨이 Vol.16, 위수"
+  schedule: "토요일(19:00)"
+  venue_seats: 40
+  status: "공연완료"
+  id: "PF226144"
+  source: "KOPIS 대중음악"
+- start: "2023-10-21"
+  end: "2023-10-21"
+  city: "부천"
+  venue: "복사골문화센터 (아트홀)"
+  address: "경기도 부천시 장말로 107 (상동)"
+  dong: "상1동"
+  dong_code: "41192680"
+  lat: 37.49479
+  lon: 126.75404900000001
+  name: "정태춘 박은옥 영화 토크 콘서트: 아치의 노래, 정태춘 [부천]"
+  schedule: "토요일(15:00)"
+  venue_seats: 712
+  status: "공연완료"
+  id: "PF224640"
+  source: "KOPIS 대중음악"
+- start: "2023-10-25"
+  end: "2023-10-25"
+  city: "수원"
+  venue: "수원SK아트리움 (소공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "당신 곁에 파리 [수원]"
+  schedule: "수요일(19:30)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF224678"
+  source: "KOPIS 대중음악"
+- start: "2023-10-28"
+  end: "2023-10-28"
+  city: "수원"
+  venue: "수원SK아트리움 (대공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "시네마틱 재즈 나잇 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF224667"
+  source: "KOPIS 대중음악"
+- start: "2023-10-28"
+  end: "2023-10-28"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "장윤정 라이브 콘서트 [수원]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF224478"
+  source: "KOPIS 대중음악"
+- start: "2023-10-28"
+  end: "2023-10-28"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "김창완밴드 콘서트 [안양]"
+  schedule: "토요일(18:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF223766"
+  source: "KOPIS 대중음악"
+- start: "2023-11-04"
+  end: "2023-11-04"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "이은미 전국투어 콘서트, NOCTURN [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF224009"
+  source: "KOPIS 대중음악"
+- start: "2023-11-04"
+  end: "2023-11-04"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "이승환 콘서트, 이상한 이승환 [안산]"
+  schedule: "토요일(18:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF225709"
+  source: "KOPIS 대중음악"
+- start: "2023-11-11"
+  end: "2023-11-11"
+  city: "수원"
+  venue: "남문로데오아트홀 (남문로데오아트홀)"
+  address: "경기도 수원시 팔달구 행궁로 88 (교동)"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2745955
+  lon: 127.015446
+  name: "MY STORY: 우리들의 이야기"
+  schedule: "토요일(19:00)"
+  venue_seats: 180
+  status: "공연완료"
+  id: "PF227554"
+  source: "KOPIS 대중음악"
+- start: "2023-11-11"
+  end: "2023-11-12"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "엠씨더맥스 이수 콘서트: 기행문 [수원]"
+  schedule: "토요일(19:00), 일요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF227547"
+  source: "KOPIS 대중음악"
+- start: "2023-11-11"
+  end: "2023-11-11"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "브로콜리너마저 콘서트 [하남]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF226454"
+  source: "KOPIS 대중음악"
+- start: "2023-11-14"
+  end: "2023-11-14"
+  city: "용인"
+  venue: "용인시평생학습관 (여성회관) (큰어울마당)"
+  address: "경기도 용인시 수지구 문정로7번길 15 (풍덕천동)"
+  dong: "풍덕천2동"
+  dong_code: "41465520"
+  lat: 37.3202647
+  lon: 127.0953462
+  name: "카즈미 타테이시 트리오 내한공연: 지브리, 재즈를 만나다 [용인]"
+  schedule: "화요일(19:30)"
+  venue_seats: 761
+  status: "공연완료"
+  id: "PF223106"
+  source: "KOPIS 대중음악"
+- start: "2023-11-16"
+  end: "2023-11-16"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "토크 콘서트, 11월의 랑데북 [수원]"
+  schedule: "목요일(20:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF227905"
+  source: "KOPIS 대중음악"
+- start: "2023-11-18"
+  end: "2023-11-18"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "이승환 콘서트, 이상한 이승환 [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF225934"
+  source: "KOPIS 대중음악"
+- start: "2023-11-19"
+  end: "2023-11-19"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "카즈미 타테이시 트리오 내한공연: 지브리, 재즈를 만나다 [수원]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF223163"
+  source: "KOPIS 대중음악"
+- start: "2023-11-19"
+  end: "2023-11-19"
+  city: "안산"
+  venue: "보노마루 (보노마루)"
+  address: "경기도 안산시 상록구 본오로 182 (본오동)"
+  dong: "본오3동"
+  dong_code: "41271560"
+  lat: 37.3012795
+  lon: 126.8673218
+  name: "장인영의 색소폰 오픈 콘서트 #5"
+  schedule: "일요일(17:00)"
+  venue_seats: 151
+  status: "공연완료"
+  id: "PF229161"
+  source: "KOPIS 대중음악"
+- start: "2023-11-22"
+  end: "2023-11-22"
+  city: "하남"
+  venue: "하남문화예술회관 (아랑홀(소극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "명가의 품격 [하남]"
+  schedule: "수요일(19:30)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF228671"
+  source: "KOPIS 대중음악"
+- start: "2023-11-26"
+  end: "2023-11-26"
+  city: "하남"
+  venue: "하남문화예술회관 (아랑홀(소극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "권용욱의 희망 콘서트 [하남]"
+  schedule: "일요일(16:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF227038"
+  source: "KOPIS 대중음악"
+- start: "2023-12-01"
+  end: "2023-12-30"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "토요재즈클럽"
+  schedule: "금요일(20:00), 토요일(20:00), HOL(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF231798"
+  source: "KOPIS 대중음악"
+- start: "2023-12-02"
+  end: "2023-12-02"
+  city: "수원"
+  venue: "IAM센터 (IAM센터)"
+  address: "경기도 수원시 영통구 월드컵로 76(원천동)"
+  dong: "원천동"
+  dong_code: "41117550"
+  lat: 37.2743643
+  lon: 127.0557142
+  name: "이층버스의 겨울음악여행"
+  schedule: "토요일(18:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF229703"
+  source: "KOPIS 대중음악"
+- start: "2023-12-09"
+  end: "2023-12-10"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "장민호 전국투어 콘서트, 호시절(好時節): 민호랜드 MIN-HO LAND [수원]"
+  schedule: "토요일(17:00), 일요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF228706"
+  source: "KOPIS 대중음악"
+- start: "2023-12-09"
+  end: "2023-12-09"
+  city: "안산"
+  venue: "보노마루 (보노마루)"
+  address: "경기도 안산시 상록구 본오로 182 (본오동)"
+  dong: "본오3동"
+  dong_code: "41271560"
+  lat: 37.3012795
+  lon: 126.8673218
+  name: "금소연의 겨울이야기"
+  schedule: "토요일(15:00)"
+  venue_seats: 151
+  status: "공연완료"
+  id: "PF232157"
+  source: "KOPIS 대중음악"
+- start: "2023-12-09"
+  end: "2023-12-09"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "이승철 전국투어 콘서트: RETRO Night [안양]"
+  schedule: "토요일(17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF228627"
+  source: "KOPIS 대중음악"
+- start: "2023-12-09"
+  end: "2023-12-09"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "웅산 All That Jazz [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF227456"
+  source: "KOPIS 대중음악"
+- start: "2023-12-18"
+  end: "2023-12-18"
+  city: "부천"
+  venue: "디라이트 아트 홀 (디라이트 아트 홀)"
+  address: "경기도 부천시 경인옛로 130 (괴안동)"
+  dong: "괴안동"
+  dong_code: "41194570"
+  lat: 37.4812077
+  lon: 126.8058455
+  name: "Merry Jazz Chirstmas, 김부민 퀸텟 with 윤조"
+  schedule: "월요일(19:30)"
+  venue_seats: 120
+  status: "공연완료"
+  id: "PF228803"
+  source: "KOPIS 대중음악"
+- start: "2023-12-21"
+  end: "2023-12-21"
+  city: "안양"
+  venue: "안양아트센터 (수리홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "What a Wonderful World: 재즈 음악과 함께 듣는 기후 변화 이야기 [안양]"
+  schedule: "목요일(19:30)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF230488"
+  source: "KOPIS 대중음악"
+- start: "2023-12-23"
+  end: "2023-12-23"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "백지영 전국투어 콘서트: BAEK SPACE [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF229020"
+  source: "KOPIS 대중음악"
+- start: "2023-12-25"
+  end: "2023-12-25"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "변진섭 전국투어 콘서트: 변천사 [수원]"
+  schedule: "HOL(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF229700"
+  source: "KOPIS 대중음악"
+- start: "2023-12-25"
+  end: "2023-12-25"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "스트릿 우먼 파이터2 전국투어"
+  schedule: null
+  venue_seats: 7000
+  status: "개최 미확인(예매·일정 페이지 기준)"
+  id: "ADD05"
+  source: "GPT 수집: https://www.stagepick.co.kr/venues/detail/Iyh6FQh3HFFUQI6F"
+- start: "2023-12-29"
+  end: "2023-12-29"
+  city: "수원"
+  venue: "AK플라자 [수원] (아트홀 )"
+  address: "경기도 수원시 팔달구 덕영대로 924 (매산로1가)"
+  dong: "매산동"
+  dong_code: "41115660"
+  lat: 37.2656769
+  lon: 127.0000961
+  name: "이상우콘서트, Lee Play: 이상우와 함께하는 연말 뮤직 파티 [수원]"
+  schedule: "금요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF230703"
+  source: "KOPIS 대중음악"
+- start: "2023-12-30"
+  end: "2023-12-30"
+  city: "수원"
+  venue: "롯데문화홀 [수원] (롯데문화홀 [수원])"
+  address: "경기도 수원시 권선구 세화로 134 (서둔동) 5층"
+  dong: "서둔동"
+  dong_code: "41113560"
+  lat: 37.2641684
+  lon: 126.9971185
+  name: "Lee - start"
+  schedule: "토요일(13:00,17:00)"
+  venue_seats: 356
+  status: "공연완료"
+  id: "PF232205"
+  source: "KOPIS 대중음악"
+- start: "2023-12-30"
+  end: "2023-12-30"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "팬텀싱어4 콘서트"
+  schedule: null
+  venue_seats: 7000
+  status: "개최 미확인(예매·일정 페이지 기준)"
+  id: "ADD06"
+  source: "GPT 수집: https://www.stagepick.co.kr/venues/detail/Iyh6FQh3HFFUQI6F"
+- start: "2023-12-30"
+  end: "2023-12-31"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "이무진 전국투어 콘서트, 별책부록 [안양]"
+  schedule: "토요일(18:00), 일요일(17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF229585"
+  source: "KOPIS 대중음악"
+- start: "2023-12-31"
+  end: "2023-12-31"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "변진섭 전국투어 콘서트: 변천사 [안산]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF226345"
+  source: "KOPIS 대중음악"
+- start: "2024-01-01"
+  end: "2024-01-28"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "토요재즈클럽 (1월)"
+  schedule: "금요일 ~ 토요일(20:00), HOL(20:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF233281"
+  source: "KOPIS 대중음악"
+- start: "2024-01-05"
+  end: "2024-01-05"
+  city: "안산"
+  venue: "보노마루 (보노마루)"
+  address: "경기도 안산시 상록구 본오로 182 (본오동)"
+  dong: "본오3동"
+  dong_code: "41271560"
+  lat: 37.3012795
+  lon: 126.8673218
+  name: "나앤너 X 롱앤민아카데미 정기공연: 내일을 위해 함께하는 오늘"
+  schedule: "금요일(16:00,18:30)"
+  venue_seats: 151
+  status: "공연완료"
+  id: "PF233183"
+  source: "KOPIS 대중음악"
+- start: "2024-01-06"
+  end: "2024-01-06"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "에일리 전국투어, I AM: COLORFUL [부천]"
+  schedule: "토요일(18:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF229113"
+  source: "KOPIS 대중음악"
+- start: "2024-01-06"
+  end: "2024-01-07"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "멜로망스 전국투어 콘서트: Roman'ce Town [수원]"
+  schedule: "토요일(17:00), 일요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF231647"
+  source: "KOPIS 대중음악"
+- start: "2024-01-06"
+  end: "2024-01-07"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "AKMU CONCERT: AKMUTOPIA [수원]"
+  schedule: "토요일 ~ 일요일(17:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF229218"
+  source: "KOPIS 대중음악"
+- start: "2024-01-13"
+  end: "2024-01-13"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "메모리즈 자이언티 & 원슈타인 & 소코도모 [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF231722"
+  source: "KOPIS 대중음악"
+- start: "2024-01-13"
+  end: "2024-01-14"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "미스터트롯2 TOP7 콘서트 [수원]"
+  schedule: "토요일(13:00,18:00), 일요일(13:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF230652"
+  source: "KOPIS 대중음악"
+- start: "2024-01-20"
+  end: "2024-01-20"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "안양문화예술재단 신년음악회: 비상"
+  schedule: "토요일(16:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF232880"
+  source: "KOPIS 대중음악"
+- start: "2024-01-27"
+  end: "2024-01-27"
+  city: "용인"
+  venue: "책가옥 (책가옥)"
+  address: "경기도 용인시 수지구 고기로173번길 10-8 (동천동56)"
+  dong: "동천동"
+  dong_code: "41465560"
+  lat: 37.3503445
+  lon: 127.0849517
+  name: "이두헌 Sings, 김민기 [경기 용인]"
+  schedule: "토요일(16:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF232977"
+  source: "KOPIS 대중음악"
+- start: "2024-02-02"
+  end: "2024-02-29"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "금토재즈클럽 (2월)"
+  schedule: "금요일(20:00), 토요일(20:00), 목요일(20:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF234350"
+  source: "KOPIS 대중음악"
+- start: "2024-02-03"
+  end: "2024-02-03"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "토마스 스트로넨 TIABG 첫 내한공연 [수원]"
+  schedule: "토요일(19:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF233035"
+  source: "KOPIS 대중음악"
+- start: "2024-02-17"
+  end: "2024-02-17"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "어반 뮤직 스테이지 Vol.1, 밴드 소란 콘서트: 고백하기 직전 [하남]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF233757"
+  source: "KOPIS 대중음악"
+- start: "2024-02-23"
+  end: "2024-02-23"
+  city: "부천"
+  venue: "디라이트 아트 홀 (디라이트 아트 홀)"
+  address: "경기도 부천시 경인옛로 130 (괴안동)"
+  dong: "괴안동"
+  dong_code: "41194570"
+  lat: 37.4812077
+  lon: 126.8058455
+  name: "Delight Jazz Club: vol.1 집시의 아리아"
+  schedule: "금요일(19:30)"
+  venue_seats: 120
+  status: "공연완료"
+  id: "PF233229"
+  source: "KOPIS 대중음악"
+- start: "2024-03-01"
+  end: "2024-03-01"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "Remember 낭만드림 콘서트 [수원]"
+  schedule: "HOL(19:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF236231"
+  source: "KOPIS 대중음악"
+- start: "2024-03-01"
+  end: "2024-03-30"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "금토재즈클럽 (3월)"
+  schedule: "금요일(20:00), 토요일(20:00), HOL(20:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF235910"
+  source: "KOPIS 대중음악"
+- start: "2024-03-02"
+  end: "2024-03-02"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "조명섭, 달밤 음악회 시즌2 [안양]"
+  schedule: "토요일(13:00,18:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF234330"
+  source: "KOPIS 대중음악"
+- start: "2024-03-09"
+  end: "2024-03-09"
+  city: "부천"
+  venue: "부천시민회관 (대공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "김창완밴드 콘서트 [부천]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF233801"
+  source: "KOPIS 대중음악"
+- start: "2024-03-09"
+  end: "2024-03-09"
+  city: "안양"
+  venue: "평촌아트홀 (평촌아트홀)"
+  address: "경기도 안양시 동안구 평촌대로 76 (호계동)"
+  dong: "갈산동"
+  dong_code: "41173630"
+  lat: 37.3801134
+  lon: 126.96406060000004
+  name: "데이 데이 콘서트 Ⅰ,  HYNN(박혜원) X #안녕 [안양]"
+  schedule: "토요일(16:00)"
+  venue_seats: 638
+  status: "공연완료"
+  id: "PF236059"
+  source: "KOPIS 대중음악"
+- start: "2024-03-10"
+  end: "2024-03-10"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "김창완밴드 전국투어: 개구쟁이 [하남]"
+  schedule: "일요일(18:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF232583"
+  source: "KOPIS 대중음악"
+- start: "2024-03-16"
+  end: "2024-03-17"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "YB TOUR LIGHTS: INFINITY [수원]"
+  schedule: "금요일(18:00), 토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF234860"
+  source: "KOPIS 대중음악"
+- start: "2024-03-16"
+  end: "2024-03-16"
+  city: "용인"
+  venue: "책가옥 (책가옥)"
+  address: "경기도 용인시 수지구 고기로173번길 10-8 (동천동56)"
+  dong: "동천동"
+  dong_code: "41465560"
+  lat: 37.3503445
+  lon: 127.0849517
+  name: "이두헌, Sings [경기 용인]"
+  schedule: "토요일(16:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF235614"
+  source: "KOPIS 대중음악"
+- start: "2024-03-23"
+  end: "2024-03-24"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "YB TOUR LIGHTS: INFINITY [안산]"
+  schedule: "토요일(18:00), 일요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF234952"
+  source: "KOPIS 대중음악"
+- start: "2024-03-29"
+  end: "2024-03-29"
+  city: "부천"
+  venue: "디라이트 아트 홀 (디라이트 아트 홀)"
+  address: "경기도 부천시 경인옛로 130 (괴안동)"
+  dong: "괴안동"
+  dong_code: "41194570"
+  lat: 37.4812077
+  lon: 126.8058455
+  name: "Delight Jazz Club: vol.2 크라잉 엉클"
+  schedule: "금요일(19:30)"
+  venue_seats: 120
+  status: "공연완료"
+  id: "PF236555"
+  source: "KOPIS 대중음악"
+- start: "2024-03-30"
+  end: "2024-03-30"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "어쩌다 페스티벌, 데이브레이크 X 라쿠나 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF235538"
+  source: "KOPIS 대중음악"
+- start: "2024-03-30"
+  end: "2024-03-30"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "김광석 다시부르기 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF235868"
+  source: "KOPIS 대중음악"
+- start: "2024-03-31"
+  end: "2024-03-31"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "어쩌다 페스티벌, 너드커넥션 X D82 [수원]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF235523"
+  source: "KOPIS 대중음악"
+- start: "2024-04-05"
+  end: "2024-04-27"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "금토재즈클럽 (4월)"
+  schedule: "금요일(19:10), 토요일(19:10)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF238199"
+  source: "KOPIS 대중음악"
+- start: "2024-04-07"
+  end: "2024-04-07"
+  city: "부천"
+  venue: "부천시민회관 (대공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "김정민 전국투어 콘서트: LIVE STAR [부천]"
+  schedule: "일요일(17:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF234023"
+  source: "KOPIS 대중음악"
+- start: "2024-04-13"
+  end: "2024-04-13"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "송가인 전국투어 콘서트: 가인(佳人)의 선물 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF237347"
+  source: "KOPIS 대중음악"
+- start: "2024-04-13"
+  end: "2024-04-13"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "싱어게인3 TOP10 전국투어 [수원]"
+  schedule: "토요일(14:00,19:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF234964"
+  source: "KOPIS 대중음악"
+- start: "2024-04-20"
+  end: "2024-04-20"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "어텐션 라이브 #1 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF238123"
+  source: "KOPIS 대중음악"
+- start: "2024-04-21"
+  end: "2024-04-21"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "정동하X소향 THE GREATEST: 전율 [수원]"
+  schedule: "일요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF234295"
+  source: "KOPIS 대중음악"
+- start: "2024-04-27"
+  end: "2024-04-28"
+  city: "수원"
+  venue: "수원종합운동장 (실내체육관)"
+  address: "경기도 수원시 장안구 경수대로 893 (조원동)"
+  dong: "조원1동"
+  dong_code: "41111597"
+  lat: 37.298395
+  lon: 127.008986
+  name: "황영웅 수원콘서트, 봄날의 고백 [수원]"
+  schedule: "토요일 ~ 일요일(17:00)"
+  venue_seats: 5145
+  status: "공연완료"
+  id: "PF237291"
+  source: "KOPIS 대중음악"
+- start: "2024-04-27"
+  end: "2024-04-27"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "변진섭 전국투어 콘서트: 변천사 [안양]"
+  schedule: "토요일(18:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF237201"
+  source: "KOPIS 대중음악"
+- start: "2024-04-28"
+  end: "2024-04-28"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "김정민 전국투어 콘서트: LIVE STAR [안양]"
+  schedule: "일요일(15:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF237197"
+  source: "KOPIS 대중음악"
+- start: "2024-05-02"
+  end: "2024-05-02"
+  city: "부천"
+  venue: "디라이트 아트 홀 (디라이트 아트 홀)"
+  address: "경기도 부천시 경인옛로 130 (괴안동)"
+  dong: "괴안동"
+  dong_code: "41194570"
+  lat: 37.4812077
+  lon: 126.8058455
+  name: "Delight Jazz Club: vol.3 컨트리공방"
+  schedule: "목요일(19:30)"
+  venue_seats: 120
+  status: "공연완료"
+  id: "PF238677"
+  source: "KOPIS 대중음악"
+- start: "2024-05-03"
+  end: "2024-05-31"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "금토재즈클럽 (5월)"
+  schedule: "금요일(19:10), 토요일(19:10)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF239624"
+  source: "KOPIS 대중음악"
+- start: "2024-05-04"
+  end: "2024-05-04"
+  city: "안양"
+  venue: "안양종합운동장 (실내체육관(정관장 아레나))"
+  address: "경기도 안양시 동안구 평촌대로 389 (비산동)"
+  dong: "비산3동"
+  dong_code: "41173530"
+  lat: 37.405515
+  lon: 126.94769
+  name: "현역가왕 전국투어 콘서트 [안양]"
+  schedule: "토요일(13:00,19:00)"
+  venue_seats: 6690
+  status: "공연완료"
+  id: "PF235477"
+  source: "KOPIS 대중음악"
+- start: "2024-05-11"
+  end: "2024-05-12"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "YB TOUR LIGHTS: INFINITY [용인]"
+  schedule: "토요일(18:00), 일요일(17:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF236182"
+  source: "KOPIS 대중음악"
+- start: "2024-05-19"
+  end: "2024-05-19"
+  city: "광명"
+  venue: "IVEX STUDIO (하이퍼홀(5F))"
+  address: "경기도 광명시 양지로 17 (일직동)"
+  dong: "일직동"
+  dong_code: "41210655"
+  lat: 37.4186807
+  lon: 126.8828897
+  name: "SBS 희망TV 기부콘서트: 가족돌봄청소년을 위한 기부콘서트 (2부)"
+  schedule: "일요일(15:30)"
+  venue_seats: 450
+  status: "공연완료"
+  id: "PF256943"
+  source: "KOPIS 대중음악"
+- start: "2024-05-19"
+  end: "2024-05-19"
+  city: "광명"
+  venue: "IVEX STUDIO (하이퍼홀(5F))"
+  address: "경기도 광명시 양지로 17 (일직동)"
+  dong: "일직동"
+  dong_code: "41210655"
+  lat: 37.4186807
+  lon: 126.8828897
+  name: "SBS 희망TV 기부콘서트: 가족돌봄청소년을 위한 기부콘서트 (1부)"
+  schedule: "일요일(12:00)"
+  venue_seats: 450
+  status: "공연완료"
+  id: "PF256940"
+  source: "KOPIS 대중음악"
+- start: "2024-05-31"
+  end: "2024-06-01"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "Theatre 이문세 [안산]"
+  schedule: "금요일(19:30), 토요일(18:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF234788"
+  source: "KOPIS 대중음악"
+- start: "2024-06-01"
+  end: "2024-06-29"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "금토재즈클럽 (6월)"
+  schedule: "금요일 ~ 토요일(19:10), HOL(19:10)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF241576"
+  source: "KOPIS 대중음악"
+- start: "2024-06-01"
+  end: "2024-06-01"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "트로트 & 엔카 슈퍼콘서트 [하남]"
+  schedule: "토요일(15:00,19:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF239908"
+  source: "KOPIS 대중음악"
+- start: "2024-06-08"
+  end: "2024-06-08"
+  city: "수원"
+  venue: "수원월드컵경기장 (보조경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "입크페스티벌"
+  schedule: null
+  venue_seats: 42861
+  status: "개최 미확인(예매·일정 페이지 기준)"
+  id: "ADD07"
+  source: "GPT 수집: https://www.stagepick.co.kr/venues/detail/1kuTgpQTUgKddbJh"
+- start: "2024-06-08"
+  end: "2024-06-08"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "반석산 피크닉: Indie Night  [화성]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF238616"
+  source: "KOPIS 대중음악"
+- start: "2024-06-09"
+  end: "2024-06-09"
+  city: "안산"
+  venue: "안산올림픽기념관 (중극장)"
+  address: "경기도 안산시 단원구 적금로 202 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.32597510000001
+  lon: 126.82781009999997
+  name: "임다운 콘서트: 아름다운 동행, 날개를 펴다 [안산]"
+  schedule: "일요일(15:00)"
+  venue_seats: 840
+  status: "공연완료"
+  id: "PF240786"
+  source: "KOPIS 대중음악"
+- start: "2024-06-14"
+  end: "2024-06-14"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (반석아트홀)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "금요일N재즈: 아이비 & 조윤성밴드, ADDICTED JAZZ [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF236777"
+  source: "KOPIS 대중음악"
+- start: "2024-06-28"
+  end: "2024-06-28"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "히든사운드 1st: 포지티브 임팩트"
+  schedule: "금요일(19:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF242051"
+  source: "KOPIS 대중음악"
+- start: "2024-06-30"
+  end: "2024-06-30"
+  city: "안산"
+  venue: "마을상점생활관 (마을상점생활관)"
+  address: "경기도 안산시 상록구 이동공원로 35 (이동) 1층"
+  dong: "이동"
+  dong_code: "41271515"
+  lat: 37.3101969
+  lon: 126.8485639
+  name: "우드 톤 재즈 트리오, 일상 재즈 [안산]"
+  schedule: "일요일(17:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF242860"
+  source: "KOPIS 대중음악"
+- start: "2024-07-05"
+  end: "2024-07-27"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "금토재즈클럽 (7월)"
+  schedule: "금요일(19:10), 토요일(19:10), 일요일(18:10)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF243681"
+  source: "KOPIS 대중음악"
+- start: "2024-07-10"
+  end: "2024-07-10"
+  city: "부천"
+  venue: "부천시민회관 (소공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "뮤직바캉스, 한여름밤 재즈: 조윤성 & 고상지 [부천]"
+  schedule: "수요일(20:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF241130"
+  source: "KOPIS 대중음악"
+- start: "2024-07-12"
+  end: "2024-07-12"
+  city: "부천"
+  venue: "부천시민회관 (소공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "뮤직바캉스, 한여름밤 재즈: 조윤성 & 대니구 [부천]"
+  schedule: "금요일(20:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF241173"
+  source: "KOPIS 대중음악"
+- start: "2024-07-13"
+  end: "2024-07-13"
+  city: "안산"
+  venue: "보노마루 (보노마루)"
+  address: "경기도 안산시 상록구 본오로 182 (본오동)"
+  dong: "본오3동"
+  dong_code: "41271560"
+  lat: 37.3012795
+  lon: 126.8673218
+  name: "롱앤민보컬아카데미 성인반 공연: 내 이번 클라우드 [안산]"
+  schedule: "토요일(17:30)"
+  venue_seats: 151
+  status: "공연완료"
+  id: "PF244295"
+  source: "KOPIS 대중음악"
+- start: "2024-07-13"
+  end: "2024-07-13"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "디어재즈오케스트라 with 안신애 [하남]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF242056"
+  source: "KOPIS 대중음악"
+- start: "2024-07-14"
+  end: "2024-07-14"
+  city: "포천"
+  venue: "포천반월아트홀 (대극장)"
+  address: "경기도 포천시 군내면 청성로 111"
+  dong: "군내면"
+  dong_code: "41650310"
+  lat: 37.8958535
+  lon: 127.21221459999992
+  name: "윤수일밴드 라이브 콘서트 [포천]"
+  schedule: "일요일(16:00)"
+  venue_seats: 1162
+  status: "공연완료"
+  id: "PF243481"
+  source: "KOPIS 대중음악"
+- start: "2024-07-17"
+  end: "2024-07-17"
+  city: "부천"
+  venue: "부천시민회관 (소공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "뮤직바캉스, 한여름밤 재즈: 조윤성 & 다니엘 린데만 [부천]"
+  schedule: "수요일(20:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF241196"
+  source: "KOPIS 대중음악"
+- start: "2024-07-19"
+  end: "2024-07-19"
+  city: "부천"
+  venue: "부천시민회관 (소공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "뮤직바캉스, 한여름밤 재즈: 박혜상 & 조윤성 트리오 [부천]"
+  schedule: "금요일(20:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF241180"
+  source: "KOPIS 대중음악"
+- start: "2024-07-25"
+  end: "2024-07-25"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "히든사운드 두번째, 전용준 피아노 솔로: You Ask, I Play"
+  schedule: "목요일(11:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF244372"
+  source: "KOPIS 대중음악"
+- start: "2024-07-27"
+  end: "2024-07-27"
+  city: "수원"
+  venue: "수원SK아트리움 (대공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "이글루베이 X 무대기술 아카데미 space 콘서트 결과발표회"
+  schedule: "토요일(14:00)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF244521"
+  source: "KOPIS 대중음악"
+- start: "2024-07-27"
+  end: "2024-07-28"
+  city: "수원"
+  venue: "수원종합운동장 (실내체육관)"
+  address: "경기도 수원시 장안구 경수대로 893 (조원동)"
+  dong: "조원1동"
+  dong_code: "41111597"
+  lat: 37.298395
+  lon: 127.008986
+  name: "이찬원 콘서트: 찬가 (燦歌) [수원]"
+  schedule: "토요일 ~ 일요일(17:00)"
+  venue_seats: 5145
+  status: "공연완료"
+  id: "PF241688"
+  source: "KOPIS 대중음악"
+- start: "2024-07-27"
+  end: "2024-07-27"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "손태진 & 에녹 콘서트 [수원]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF239424"
+  source: "KOPIS 대중음악"
+- start: "2024-08-02"
+  end: "2024-08-31"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "금토재즈클럽 (8월)"
+  schedule: "금요일(20:00), 토요일(20:00), 일요일(19:00), HOL(20:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF245431"
+  source: "KOPIS 대중음악"
+- start: "2024-08-03"
+  end: "2024-08-03"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "현역가왕 전국투어 콘서트 [부천]"
+  schedule: "토요일(13:00,19:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF238495"
+  source: "KOPIS 대중음악"
+- start: "2024-08-10"
+  end: "2024-08-11"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "PITTA 강형호 콘서트: New Normal Life [수원]"
+  schedule: "토요일 ~ 일요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF242015"
+  source: "KOPIS 대중음악"
+- start: "2024-08-10"
+  end: "2024-12-07"
+  city: "용인"
+  venue: "용인문화예술원 (마루홀)"
+  address: "경기도 용인시 처인구 중부대로 1199 (삼가동)"
+  dong: "삼가동"
+  dong_code: "41461526"
+  lat: 37.2406893
+  lon: 127.17915360000006
+  name: "7080 낭만 극장쇼 [용인]"
+  schedule: "토요일(15:00)"
+  venue_seats: 470
+  status: "공연완료"
+  id: "PF246077"
+  source: "KOPIS 대중음악"
+- start: "2024-08-17"
+  end: "2024-08-17"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "LEGEND ROCK STAR 소찬휘 & 박완규 [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF243528"
+  source: "KOPIS 대중음악"
+- start: "2024-08-24"
+  end: "2024-08-25"
+  city: "수원"
+  venue: "수원월드컵경기장 (주경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "싸이 흠뻑쇼: SUMMER SWAG [수원]"
+  schedule: "토요일 ~ 일요일(18:00)"
+  venue_seats: 42861
+  status: "공연완료"
+  id: "PF242662"
+  source: "KOPIS 대중음악"
+- start: "2024-08-24"
+  end: "2024-08-24"
+  city: "화성"
+  venue: "수원대학교 (대운동장)"
+  address: "경기도 화성시 봉담읍 와우안길 17"
+  dong: "화산동"
+  dong_code: "41590570"
+  lat: 37.2101175
+  lon: 126.9794804
+  name: "워터밤 [수원]"
+  schedule: "토요일(11:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF242222"
+  source: "KOPIS 대중음악"
+- start: "2024-08-25"
+  end: "2024-08-25"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "핫 썸머 라틴 재즈 나이트 [화성]"
+  schedule: "일요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF246181"
+  source: "KOPIS 대중음악"
+- start: "2024-08-31"
+  end: "2024-08-31"
+  city: "하남"
+  venue: "하남문화예술회관 (아랑홀(소극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "밤하늘의 별들처럼 그 어떤 꿈들도 다 이뤄질 거야 [하남]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF243935"
+  source: "KOPIS 대중음악"
+- start: "2024-09-01"
+  end: "2024-09-28"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "주말재즈클럽 (9월)"
+  schedule: "금요일(20:00), 토요일(20:00), 일요일(19:00), HOL(20:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF247356"
+  source: "KOPIS 대중음악"
+- start: "2024-09-06"
+  end: "2024-09-06"
+  city: "수원"
+  venue: "수원SK아트리움 (소공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "마리아킴 콘서트, 재즈 in 뉴욕 [수원]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF246690"
+  source: "KOPIS 대중음악"
+- start: "2024-09-07"
+  end: "2024-09-07"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "김범수 콘서트: 여행, The Original [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF243661"
+  source: "KOPIS 대중음악"
+- start: "2024-09-07"
+  end: "2024-09-08"
+  city: "시흥"
+  venue: "시흥 웨이브파크 (시흥 웨이브파크)"
+  address: "경기도 시흥시 거북섬둘레길 42 (정왕동)"
+  dong: "거북섬동"
+  dong_code: "41390650"
+  lat: 37.3241008
+  lon: 126.6806876
+  name: "MEGA DJ FESTIVAL"
+  schedule: "토요일 ~ 일요일(14:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF245418"
+  source: "KOPIS 대중음악"
+- start: "2024-09-07"
+  end: "2024-09-07"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "반석산 피크닉, 디어재즈오케스트라 with 선우정아 [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF243604"
+  source: "KOPIS 대중음악"
+- start: "2024-09-12"
+  end: "2024-09-12"
+  city: "광명"
+  venue: "광명시민회관 (대공연장)"
+  address: "경기도 광명시 시청로 20 (철산동)"
+  dong: "철산3동"
+  dong_code: "41210610"
+  lat: 37.4770159
+  lon: 126.86367769999993
+  name: "팝스 콘서트 [광명]"
+  schedule: "목요일(19:30)"
+  venue_seats: 822
+  status: "공연완료"
+  id: "PF247416"
+  source: "KOPIS 대중음악"
+- start: "2024-09-20"
+  end: "2024-09-20"
+  city: "포천"
+  venue: "포천반월아트홀 (대극장)"
+  address: "경기도 포천시 군내면 청성로 111"
+  dong: "군내면"
+  dong_code: "41650310"
+  lat: 37.8958535
+  lon: 127.21221459999992
+  name: "최백호 & 정훈희, 낭만콘서트 [포천]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1162
+  status: "공연완료"
+  id: "PF247116"
+  source: "KOPIS 대중음악"
+- start: "2024-09-26"
+  end: "2024-09-26"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "재즈, 시를 담다 [화성]"
+  schedule: "목요일(20:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF248334"
+  source: "KOPIS 대중음악"
+- start: "2024-09-28"
+  end: "2024-09-28"
+  city: "부천"
+  venue: "디라이트 아트 홀 (디라이트 아트 홀)"
+  address: "경기도 부천시 경인옛로 130 (괴안동)"
+  dong: "괴안동"
+  dong_code: "41194570"
+  lat: 37.4812077
+  lon: 126.8058455
+  name: "Delight Jazz Club: vol.4 씨없는 수박 김대중"
+  schedule: "토요일(16:00)"
+  venue_seats: 120
+  status: "공연완료"
+  id: "PF248319"
+  source: "KOPIS 대중음악"
+- start: "2024-09-28"
+  end: "2024-09-28"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "가을마중: 올 가을 당신과 듣고싶은 그 노래 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF246637"
+  source: "KOPIS 대중음악"
+- start: "2024-09-28"
+  end: "2024-09-28"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "어텐션 라이브 #2 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF247877"
+  source: "KOPIS 대중음악"
+- start: "2024-10-02"
+  end: "2024-10-02"
+  city: "포천"
+  venue: "포천반월아트홀 (소극장)"
+  address: "경기도 포천시 군내면 청성로 111"
+  dong: "군내면"
+  dong_code: "41650310"
+  lat: 37.8958535
+  lon: 127.21221459999992
+  name: "경기팝스앙상블, 팝스 콘서트 [포천]"
+  schedule: "수요일(14:00)"
+  venue_seats: 1162
+  status: "공연완료"
+  id: "PF250347"
+  source: "KOPIS 대중음악"
+- start: "2024-10-03"
+  end: "2024-10-27"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "주말재즈클럽 (10월)"
+  schedule: "금요일(20:00), 토요일(20:00), 일요일(19:00), HOL(20:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF249955"
+  source: "KOPIS 대중음악"
+- start: "2024-10-05"
+  end: "2024-10-05"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "변진섭 전국투어 콘서트: 변천사 [부천]"
+  schedule: "토요일(18:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF246456"
+  source: "KOPIS 대중음악"
+- start: "2024-10-06"
+  end: "2024-10-06"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "심수봉 전국투어 콘서트: 꽃길 [부천]"
+  schedule: "일요일(17:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF246431"
+  source: "KOPIS 대중음악"
+- start: "2024-10-07"
+  end: "2024-10-07"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "재즈콘서트, The Autumn with Yun Hee Jung [수원]"
+  schedule: "월요일(19:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF249016"
+  source: "KOPIS 대중음악"
+- start: "2024-10-12"
+  end: "2024-10-12"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "케미콘서트 10주년 기념, 데이브레이크 x Kassy [하남]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF244434"
+  source: "KOPIS 대중음악"
+- start: "2024-10-13"
+  end: "2024-10-13"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "심수봉 전국투어 콘서트: 꽃길 [안산]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF247668"
+  source: "KOPIS 대중음악"
+- start: "2024-10-18"
+  end: "2024-10-18"
+  city: "포천"
+  venue: "포천반월아트홀 (대극장)"
+  address: "경기도 포천시 군내면 청성로 111"
+  dong: "군내면"
+  dong_code: "41650310"
+  lat: 37.8958535
+  lon: 127.21221459999992
+  name: "남진과 심수봉의 합동 트로트 콘서트 [포천]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1162
+  status: "공연완료"
+  id: "PF249724"
+  source: "KOPIS 대중음악"
+- start: "2024-10-19"
+  end: "2024-10-19"
+  city: "부천"
+  venue: "부천아트센터 (콘서트홀)"
+  address: "경기도 부천시 소향로 165(중동)"
+  dong: "중1동"
+  dong_code: "41192630"
+  lat: 37.5021641
+  lon: 126.7663981
+  name: "어쿠스틱 신드롬 [부천]"
+  schedule: "토요일(19:00)"
+  venue_seats: 1749
+  status: "공연완료"
+  id: "PF248927"
+  source: "KOPIS 대중음악"
+- start: "2024-10-19"
+  end: "2024-10-19"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "정동하X알리 THE GREATEST: 불후의 명곡 [안산]"
+  schedule: "토요일(18:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF246835"
+  source: "KOPIS 대중음악"
+- start: "2024-10-25"
+  end: "2024-10-25"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "히든사운드, 센티멘탈 시즌 Sentimental Season"
+  schedule: "금요일(19:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF250547"
+  source: "KOPIS 대중음악"
+- start: "2024-10-25"
+  end: "2024-10-25"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (반석아트홀)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "금요일N재즈: 선예 & 프렐류드밴드 [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF246624"
+  source: "KOPIS 대중음악"
+- start: "2024-10-26"
+  end: "2024-10-26"
+  city: "화성"
+  venue: "화성아트홀 (화성아트홀)"
+  address: "경기도 화성시 태안로 145 (병점동)"
+  dong: "병점1동"
+  dong_code: "41590530"
+  lat: 37.2031308
+  lon: 127.03323210000008
+  name: "Legend Blues Band 신촌블루스 [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 678
+  status: "공연완료"
+  id: "PF246685"
+  source: "KOPIS 대중음악"
+- start: "2024-10-31"
+  end: "2024-10-31"
+  city: "부천"
+  venue: "부천아트센터 (콘서트홀)"
+  address: "경기도 부천시 소향로 165(중동)"
+  dong: "중1동"
+  dong_code: "41192630"
+  lat: 37.5021641
+  lon: 126.7663981
+  name: "THE JAZZ, 더재즈앰버서더스오케스트라 with 정선아 [부천]"
+  schedule: "목요일(19:30)"
+  venue_seats: 1749
+  status: "공연완료"
+  id: "PF248924"
+  source: "KOPIS 대중음악"
+- start: "2024-11-01"
+  end: "2024-11-30"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "주말재즈클럽 (11월)"
+  schedule: "금요일(20:00), 토요일(20:00), 일요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF251915"
+  source: "KOPIS 대중음악"
+- start: "2024-11-01"
+  end: "2024-11-01"
+  city: "용인"
+  venue: "스프링사운즈 (스프링사운즈)"
+  address: "경기도 용인시 수지구 동천로 339 (동천동)"
+  dong: "동천동"
+  dong_code: "41465560"
+  lat: 37.3415341
+  lon: 127.0680589
+  name: "뽀식이 유랑단 콘서트"
+  schedule: "금요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF250928"
+  source: "KOPIS 대중음악"
+- start: "2024-11-02"
+  end: "2024-11-02"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "11월의 봄, 정훈희 Ⅹ 송창식 with 함춘호 [안산]"
+  schedule: "토요일(18:30)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF248974"
+  source: "KOPIS 대중음악"
+- start: "2024-11-03"
+  end: "2024-11-03"
+  city: "부천"
+  venue: "부천시민회관 (대공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "정동하X알리 THE GREATEST: 불후의 명곡 [부천]"
+  schedule: "일요일(17:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF246849"
+  source: "KOPIS 대중음악"
+- start: "2024-11-08"
+  end: "2024-11-08"
+  city: "부천"
+  venue: "부천아트센터 (소공연장)"
+  address: "경기도 부천시 소향로 165(중동)"
+  dong: "중1동"
+  dong_code: "41192630"
+  lat: 37.5021641
+  lon: 126.7663981
+  name: "카즈미 타테이시 트리오 내한공연: 지브리, 재즈를 만나다 [부천]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1749
+  status: "공연완료"
+  id: "PF245368"
+  source: "KOPIS 대중음악"
+- start: "2024-11-10"
+  end: "2024-11-10"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "V.O.S 20주년 전국투어 콘서트, 우리의 스무살 [수원]"
+  schedule: "일요일(18:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF248057"
+  source: "KOPIS 대중음악"
+- start: "2024-11-10"
+  end: "2024-11-10"
+  city: "안산"
+  venue: "보노마루 (보노마루)"
+  address: "경기도 안산시 상록구 본오로 182 (본오동)"
+  dong: "본오3동"
+  dong_code: "41271560"
+  lat: 37.3012795
+  lon: 126.8673218
+  name: "민중가요 콘서트 [안산]"
+  schedule: "일요일(14:00)"
+  venue_seats: 151
+  status: "공연완료"
+  id: "PF255763"
+  source: "KOPIS 대중음악"
+- start: "2024-11-15"
+  end: "2024-11-15"
+  city: "포천"
+  venue: "포천반월아트홀 (대극장)"
+  address: "경기도 포천시 군내면 청성로 111"
+  dong: "군내면"
+  dong_code: "41650310"
+  lat: 37.8958535
+  lon: 127.21221459999992
+  name: "힙합 프리덤 [포천]"
+  schedule: "금요일(17:00)"
+  venue_seats: 1162
+  status: "공연완료"
+  id: "PF251844"
+  source: "KOPIS 대중음악"
+- start: "2024-11-16"
+  end: "2024-11-16"
+  city: "용인"
+  venue: "용인시평생학습관 (여성회관) (큰어울마당)"
+  address: "경기도 용인시 수지구 문정로7번길 15 (풍덕천동)"
+  dong: "풍덕천2동"
+  dong_code: "41465520"
+  lat: 37.3202647
+  lon: 127.0953462
+  name: "어떤 하루: 나상현씨밴드 Ⅹ 유다빈밴드 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 761
+  status: "공연완료"
+  id: "PF250662"
+  source: "KOPIS 대중음악"
+- start: "2024-11-17"
+  end: "2024-11-17"
+  city: "화성"
+  venue: "아르코공연 연습센터@화성 (대연습실)"
+  address: "경기도 화성시 노작로 134 (반송동) 1층"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006876
+  lon: 127.0751221
+  name: "예술로 숨 쉬다, For-rest: 휴식이 필요할 땐 Jazz 한스푼"
+  schedule: "일요일(14:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF250277"
+  source: "KOPIS 대중음악"
+- start: "2024-11-21"
+  end: "2024-11-21"
+  city: "용인"
+  venue: "용인문화예술원 (마루홀)"
+  address: "경기도 용인시 처인구 중부대로 1199 (삼가동)"
+  dong: "삼가동"
+  dong_code: "41461526"
+  lat: 37.2406893
+  lon: 127.17915360000006
+  name: "재즈 and the 용인"
+  schedule: "목요일(19:30)"
+  venue_seats: 470
+  status: "공연완료"
+  id: "PF252664"
+  source: "KOPIS 대중음악"
+- start: "2024-11-22"
+  end: "2024-11-23"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "Theatre 이문세 [수원]"
+  schedule: "금요일(19:30), 토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF246634"
+  source: "KOPIS 대중음악"
+- start: "2024-11-23"
+  end: "2024-11-23"
+  city: "안산"
+  venue: "안산올림픽기념관 (중극장)"
+  address: "경기도 안산시 단원구 적금로 202 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.32597510000001
+  lon: 126.82781009999997
+  name: "장인영의 색소폰 오픈 콘서트 #6: 따뜻한 겨울을 위한 Saxophone Wind concert [안산]"
+  schedule: "토요일(15:00)"
+  venue_seats: 840
+  status: "공연완료"
+  id: "PF253338"
+  source: "KOPIS 대중음악"
+- start: "2024-11-24"
+  end: "2024-11-24"
+  city: "수원"
+  venue: "수원문화원 (빛누리아트홀) (수원문화원 (빛누리아트홀) )"
+  address: "경기도 수원시 권선구 호매실로 237 (호매실동)"
+  dong: "호매실동"
+  dong_code: "41113664"
+  lat: 37.2653772
+  lon: 126.9569357
+  name: "더 클래식 30주년 콘서트: 1994 [수원 (앵콜) ]"
+  schedule: "일요일(17:00)"
+  venue_seats: 499
+  status: "공연완료"
+  id: "PF250409"
+  source: "KOPIS 대중음악"
+- start: "2024-11-29"
+  end: "2024-11-29"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "더 프린스 오브 쿨, 쳇 베이커 (11시)"
+  schedule: "금요일(11:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF253253"
+  source: "KOPIS 대중음악"
+- start: "2024-11-29"
+  end: "2024-11-29"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "쿨 재즈의 대가, 쳇 베이커 [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF252187"
+  source: "KOPIS 대중음악"
+- start: "2024-11-30"
+  end: "2024-11-30"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "이승철 콘서트: 오케스트락2 [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF251537"
+  source: "KOPIS 대중음악"
+- start: "2024-12-01"
+  end: "2024-12-28"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "주말재즈클럽 (12월)"
+  schedule: "금요일(20:00), 토요일 ~ 금요일(20:00), 일요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF254372"
+  source: "KOPIS 대중음악"
+- start: "2024-12-01"
+  end: "2024-12-01"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "카즈미 타테이시 트리오 내한공연: 지브리, 재즈를 만나다 [수원]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF245819"
+  source: "KOPIS 대중음악"
+- start: "2024-12-14"
+  end: "2024-12-14"
+  city: "수원"
+  venue: "정조테마공연장 (정조테마공연장)"
+  address: "경기도 수원시 팔달구 정조로 817 (팔달로1가)"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2810212
+  lon: 127.0162158
+  name: "JTO Plays Duke Ellington [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 258
+  status: "공연완료"
+  id: "PF253958"
+  source: "KOPIS 대중음악"
+- start: "2024-12-14"
+  end: "2024-12-14"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "이승환 35주년 콘서트, HEAVEN [수원]"
+  schedule: "토요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF249676"
+  source: "KOPIS 대중음악"
+- start: "2024-12-15"
+  end: "2024-12-15"
+  city: "안산"
+  venue: "안산문화예술의전당 (달맞이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "카즈미 타테이시 트리오 내한공연: 지브리, 재즈를 만나다 [안산]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF246100"
+  source: "KOPIS 대중음악"
+- start: "2024-12-16"
+  end: "2024-12-16"
+  city: "부천"
+  venue: "디라이트 아트 홀 (디라이트 아트 홀)"
+  address: "경기도 부천시 경인옛로 130 (괴안동)"
+  dong: "괴안동"
+  dong_code: "41194570"
+  lat: 37.4812077
+  lon: 126.8058455
+  name: "Merry Jazz Chirstmas, 김부민 퀸텟 with 윤조"
+  schedule: "월요일(19:00)"
+  venue_seats: 120
+  status: "공연완료"
+  id: "PF253706"
+  source: "KOPIS 대중음악"
+- start: "2024-12-21"
+  end: "2024-12-22"
+  city: "부천"
+  venue: "부천시민회관 (대공연장)"
+  address: "경기도 부천시 원미구 부일로 365 (중동)"
+  dong: "중동"
+  dong_code: "41192620"
+  lat: 37.4886325
+  lon: 126.7706582
+  name: "이은미 라이브 투어: MOVE ON [부천]"
+  schedule: "토요일(19:00), 일요일(16:00)"
+  venue_seats: 1255
+  status: "공연완료"
+  id: "PF249575"
+  source: "KOPIS 대중음악"
+- start: "2024-12-21"
+  end: "2024-12-22"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "이무진 전국투어 콘서트: 별책부록 [수원]"
+  schedule: "토요일(18:00), 일요일(16:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF255018"
+  source: "KOPIS 대중음악"
+- start: "2024-12-21"
+  end: "2024-12-21"
+  city: "수원"
+  venue: "수원SK아트리움 (대공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "카이 & 소향: MUSIC ON MY WAY [수원]"
+  schedule: "금요일 ~ 토요일(17:00)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF254259"
+  source: "KOPIS 대중음악"
+- start: "2024-12-21"
+  end: "2024-12-21"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "Classic of My Playlist, Christmas Wish of Moon [수원]"
+  schedule: "토요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF252029"
+  source: "KOPIS 대중음악"
+- start: "2024-12-21"
+  end: "2024-12-21"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "ASAC 송년콘서트, 김연자 데뷔 50주년 콘서트: 블링블링 아모르파티 [안산]"
+  schedule: "토요일(15:00,19:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF248517"
+  source: "KOPIS 대중음악"
+- start: "2024-12-21"
+  end: "2024-12-21"
+  city: "안양"
+  venue: "평촌아트홀 (평촌아트홀)"
+  address: "경기도 안양시 동안구 평촌대로 76 (호계동)"
+  dong: "갈산동"
+  dong_code: "41173630"
+  lat: 37.3801134
+  lon: 126.96406060000004
+  name: "데이 데이 콘서트 Ⅱ, 양다일 X 디에이드 [안양]"
+  schedule: "토요일(16:00)"
+  venue_seats: 638
+  status: "공연완료"
+  id: "PF253491"
+  source: "KOPIS 대중음악"
+- start: "2024-12-21"
+  end: "2024-12-21"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "메리 재즈 크리스마스 [화성]"
+  schedule: "토요일(15:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF254665"
+  source: "KOPIS 대중음악"
+- start: "2024-12-24"
+  end: "2024-12-25"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "어반자카파 전국투어 콘서트, 열다섯 번째: 겨울 [수원]"
+  schedule: "화요일(19:00), HOL(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF249905"
+  source: "KOPIS 대중음악"
+- start: "2024-12-28"
+  end: "2024-12-29"
+  city: "수원"
+  venue: "수원종합운동장 (실내체육관)"
+  address: "경기도 수원시 장안구 경수대로 893 (조원동)"
+  dong: "조원1동"
+  dong_code: "41111597"
+  lat: 37.298395
+  lon: 127.008986
+  name: "이창섭 단독 콘서트: The Wayfarer [수원]"
+  schedule: "토요일(18:00), 일요일(17:00)"
+  venue_seats: 5145
+  status: "공연완료"
+  id: "PF252120"
+  source: "KOPIS 대중음악"
+- start: "2024-12-28"
+  end: "2024-12-28"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "현역가왕 전국투어 콘서트 [수원]"
+  schedule: "토요일(13:00,18:00)"
+  venue_seats: 7000
+  status: "공연완료"
+  id: "PF249814"
+  source: "KOPIS 대중음악"
+- start: "2024-12-29"
+  end: "2024-12-29"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "심수봉 전국투어 콘서트: 꽃길 [수원]"
+  schedule: "일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF249989"
+  source: "KOPIS 대중음악"
+- start: "2025-01-03"
+  end: "2026-05-30"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "파닥파닥재즈클럽"
+  schedule: "수요일 ~ 금요일(20:00), 토요일(20:00), 일요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF275498"
+  source: "KOPIS 대중음악"
+- start: "2025-01-25"
+  end: "2025-01-25"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "Urban Music Stage vol.2: New Tango Triangle [하남]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF255682"
+  source: "KOPIS 대중음악"
+- start: "2025-02-08"
+  end: "2025-02-08"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "정동하 Ⅹ 알리 THE GREATEST: 불후의 명곡 [안양]"
+  schedule: "토요일(18:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF255119"
+  source: "KOPIS 대중음악"
+- start: "2025-02-09"
+  end: "2025-02-09"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "변진섭 전국투어 콘서트: 변천사 [하남]"
+  schedule: "일요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF255730"
+  source: "KOPIS 대중음악"
+- start: "2025-02-14"
+  end: "2025-02-14"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "Classic of My Playlist, Valentine Dream [수원]"
+  schedule: "금요일(19:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF257563"
+  source: "KOPIS 대중음악"
+- start: "2025-02-22"
+  end: "2025-02-22"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "이승환 35주년 콘서트: HEAVEN [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF255643"
+  source: "KOPIS 대중음악"
+- start: "2025-02-28"
+  end: "2025-02-28"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "애니메이티드 재즈 [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF258080"
+  source: "KOPIS 대중음악"
+- start: "2025-03-06"
+  end: "2025-03-06"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "인그리드 루카스 듀오 내한공연 [수원]"
+  schedule: "목요일(19:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF259466"
+  source: "KOPIS 대중음악"
+- start: "2025-03-09"
+  end: "2025-03-09"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "변진섭 전국투어 콘서트: 변천사 [수원]"
+  schedule: "일요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF256355"
+  source: "KOPIS 대중음악"
+- start: "2025-03-14"
+  end: "2025-03-15"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "Theatre 이문세 [용인]"
+  schedule: "금요일(19:30), 토요일(18:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF256101"
+  source: "KOPIS 대중음악"
+- start: "2025-03-14"
+  end: "2025-03-14"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (반석아트홀)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "금요일N재즈, 윤석철트리오 & 마리아킴 [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF258349"
+  source: "KOPIS 대중음악"
+- start: "2025-03-15"
+  end: "2025-03-15"
+  city: "안양"
+  venue: "평촌아트홀 (평촌아트홀)"
+  address: "경기도 안양시 동안구 평촌대로 76 (호계동)"
+  dong: "갈산동"
+  dong_code: "41173630"
+  lat: 37.3801134
+  lon: 126.96406060000004
+  name: "데이 데이 콘서트 Ⅰ. 유다빈밴드 X 범진 [안양]"
+  schedule: "토요일(16:00)"
+  venue_seats: 638
+  status: "공연완료"
+  id: "PF259778"
+  source: "KOPIS 대중음악"
+- start: "2025-03-15"
+  end: "2025-03-15"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "빅3 시즌2: 행복한 만남 [안양]"
+  schedule: "토요일(13:00,17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF257831"
+  source: "KOPIS 대중음악"
+- start: "2025-03-15"
+  end: "2025-03-15"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "청춘고백 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF259275"
+  source: "KOPIS 대중음악"
+- start: "2025-03-15"
+  end: "2025-03-15"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "케미콘서트 시즌9, 선우정아 x 소수빈 [하남]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF257895"
+  source: "KOPIS 대중음악"
+- start: "2025-03-15"
+  end: "2025-03-15"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (반석아트홀)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "변진섭 전국투어 콘서트: 변천사 [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF257015"
+  source: "KOPIS 대중음악"
+- start: "2025-03-21"
+  end: "2025-03-21"
+  city: "화성"
+  venue: "누림아트홀 (누림아트홀)"
+  address: "경기도 화성시 남양읍 시청로 155"
+  dong: "남양읍"
+  dong_code: "41590262"
+  lat: 37.1987619
+  lon: 126.82857749999994
+  name: "주현미 with 트로티카: 트로트 완전정복1"
+  schedule: "금요일(19:30)"
+  venue_seats: 360
+  status: "공연완료"
+  id: "PF258386"
+  source: "KOPIS 대중음악"
+- start: "2025-03-22"
+  end: "2025-03-22"
+  city: "광명"
+  venue: "광명오픈아트홀 (광명오픈아트홀)"
+  address: "경기도 광명시 오리로 703 (하안동)"
+  dong: "하안1동"
+  dong_code: "41210631"
+  lat: 37.4632955
+  lon: 126.87067739999998
+  name: "데뷔 60주년 기념공연, 남진 전국투어 [광명]"
+  schedule: "토요일(17:00)"
+  venue_seats: 612
+  status: "공연완료"
+  id: "PF258011"
+  source: "KOPIS 대중음악"
+- start: "2025-03-22"
+  end: "2025-03-22"
+  city: "수원"
+  venue: "수원컨벤션센터 (전시홀)"
+  address: "경기도 수원시 영통구 광교중앙로 140 (하동)"
+  dong: "광교2동"
+  dong_code: "41117610"
+  lat: 37.2854538
+  lon: 127.0599925
+  name: "달콤 스토리 뮤직 페스티벌"
+  schedule: null
+  venue_seats: 7000
+  status: "개최 미확인(예매·일정 페이지 기준)"
+  id: "ADD08"
+  source: "GPT 수집: https://www.stagepick.co.kr/venues/detail/Iyh6FQh3HFFUQI6F"
+- start: "2025-03-22"
+  end: "2025-03-22"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "이승환 35주년 콘서트: HEAVEN [안양]"
+  schedule: "토요일(17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF257114"
+  source: "KOPIS 대중음악"
+- start: "2025-03-22"
+  end: "2025-03-23"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "장민호 전국투어 콘서트, 호시절: 시간여행 [용인]"
+  schedule: "토요일(17:00), 일요일(16:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF257436"
+  source: "KOPIS 대중음악"
+- start: "2025-03-28"
+  end: "2025-03-28"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "히든사운드 아티스트 시리즈, 수수 브라더스"
+  schedule: "금요일(19:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF260190"
+  source: "KOPIS 대중음악"
+- start: "2025-03-29"
+  end: "2025-03-30"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "박지현 첫번째 단독 콘서트: 쇼맨쉽 SHOWMANSHIP [수원]"
+  schedule: "토요일 ~ 일요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF258874"
+  source: "KOPIS 대중음악"
+- start: "2025-03-29"
+  end: "2025-03-29"
+  city: "안산"
+  venue: "보노마루 (보노마루)"
+  address: "경기도 안산시 상록구 본오로 182 (본오동)"
+  dong: "본오3동"
+  dong_code: "41271560"
+  lat: 37.3012795
+  lon: 126.8673218
+  name: "4CLOVER: LUCKY TOGETHER [안산]"
+  schedule: "토요일(16:30)"
+  venue_seats: 151
+  status: "공연완료"
+  id: "PF261736"
+  source: "KOPIS 대중음악"
+- start: "2025-03-29"
+  end: "2025-03-29"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "국카스텐 X 카디: SUDDENLY ROCK FESTA [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF257572"
+  source: "KOPIS 대중음악"
+- start: "2025-04-04"
+  end: "2025-04-26"
+  city: "수원"
+  venue: "파닥파닥클럽 (파닥파닥클럽)"
+  address: "경기도 수원시 팔달구 창룡대로 54 (남수동) 1층 좌측"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2835458
+  lon: 127.0216862
+  name: "주말재즈클럽 (4월)"
+  schedule: "금요일 ~ 토요일(20:00), 일요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF261622"
+  source: "KOPIS 대중음악"
+- start: "2025-04-05"
+  end: "2025-04-05"
+  city: "안산"
+  venue: "신안산대학교 (체육관)"
+  address: "경기도 안산시 단원구 신안산대학로 135 (초지동)"
+  dong: "초지동"
+  dong_code: "41273570"
+  lat: 37.3090168
+  lon: 126.8054165
+  name: "WELOVE, 애가 [경기 안산]"
+  schedule: "토요일(18:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF261190"
+  source: "KOPIS 대중음악"
+- start: "2025-04-12"
+  end: "2025-04-12"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "윤종신 전국 투어 콘서트: 그때 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF260210"
+  source: "KOPIS 대중음악"
+- start: "2025-04-14"
+  end: "2025-04-14"
+  city: "부천"
+  venue: "디라이트 아트 홀 (디라이트 아트 홀)"
+  address: "경기도 부천시 경인옛로 130 (괴안동)"
+  dong: "괴안동"
+  dong_code: "41194570"
+  lat: 37.4812077
+  lon: 126.8058455
+  name: "Delight Jazz Club: vol.5 탱고의 사계"
+  schedule: "월요일(19:00)"
+  venue_seats: 120
+  status: "공연완료"
+  id: "PF261445"
+  source: "KOPIS 대중음악"
+- start: "2025-04-19"
+  end: "2025-04-19"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "빅3 시즌2, 행복한만남: 김용임,진성,강진 [안산]"
+  schedule: "토요일(13:00,17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF259513"
+  source: "KOPIS 대중음악"
+- start: "2025-04-25"
+  end: "2025-04-25"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "에이프릴 레조넌스: 봄을 노래하다 [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF262605"
+  source: "KOPIS 대중음악"
+- start: "2025-04-26"
+  end: "2025-04-26"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "정다한 데뷔 10주년 기념 콘서트 [안산]"
+  schedule: "토요일(16:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF261488"
+  source: "KOPIS 대중음악"
+- start: "2025-05-10"
+  end: "2025-05-10"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "허용별 콘서트: 보컬 전쟁 시즌2 The War of Vocalists Ⅱ [수원]"
+  schedule: "토요일(14:00,18:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF261700"
+  source: "KOPIS 대중음악"
+- start: "2025-05-10"
+  end: "2025-05-10"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "주현미 콘서트: The Original [안산]"
+  schedule: "토요일(15:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF258714"
+  source: "KOPIS 대중음악"
+- start: "2025-05-10"
+  end: "2025-05-10"
+  city: "안양"
+  venue: "안양아트센터 (관악홀)"
+  address: "경기도 안양시 만안구 문예로36번길 16 (안양동)"
+  dong: "안양8동"
+  dong_code: "41171580"
+  lat: 37.3845562
+  lon: 126.93136809999999
+  name: "박혜신 전국투어 콘서트: 각인 [안양]"
+  schedule: "토요일(17:00)"
+  venue_seats: 2246
+  status: "공연완료"
+  id: "PF260230"
+  source: "KOPIS 대중음악"
+- start: "2025-05-10"
+  end: "2025-05-10"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "이재훈 전국투어 콘서트: THE 이재훈 31년 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF259526"
+  source: "KOPIS 대중음악"
+- start: "2025-05-17"
+  end: "2025-05-17"
+  city: "수원"
+  venue: "수원SK아트리움 (대공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "김창완밴드 콘서트 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF260266"
+  source: "KOPIS 대중음악"
+- start: "2025-05-17"
+  end: "2025-05-17"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "진성 30주년 기념 콘서트: 진성 빅쇼 [수원]"
+  schedule: "토요일(14:00,18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF259682"
+  source: "KOPIS 대중음악"
+- start: "2025-05-17"
+  end: "2025-11-15"
+  city: "용인"
+  venue: "용인문화예술원 (마루홀)"
+  address: "경기도 용인시 처인구 중부대로 1199 (삼가동)"
+  dong: "삼가동"
+  dong_code: "41461526"
+  lat: 37.2406893
+  lon: 127.17915360000006
+  name: "7080 낭만 극장쇼 [용인]"
+  schedule: "토요일(15:00)"
+  venue_seats: 470
+  status: "공연완료"
+  id: "PF263993"
+  source: "KOPIS 대중음악"
+- start: "2025-05-17"
+  end: "2025-05-17"
+  city: "포천"
+  venue: "포천반월아트홀 (대극장)"
+  address: "경기도 포천시 군내면 청성로 111"
+  dong: "군내면"
+  dong_code: "41650310"
+  lat: 37.8958535
+  lon: 127.21221459999992
+  name: "이승환 35주년 콘서트: HEAVEN [포천]"
+  schedule: "토요일(18:00)"
+  venue_seats: 1162
+  status: "공연완료"
+  id: "PF261704"
+  source: "KOPIS 대중음악"
+- start: "2025-05-24"
+  end: "2025-05-25"
+  city: "수원"
+  venue: "수원종합운동장 (실내체육관)"
+  address: "경기도 수원시 장안구 경수대로 893 (조원동)"
+  dong: "조원1동"
+  dong_code: "41111597"
+  lat: 37.298395
+  lon: 127.008986
+  name: "정동원棟동 이야기話화 3rd 전국투어 콘서트 [수원]"
+  schedule: "토요일 ~ 일요일(17:00)"
+  venue_seats: 5145
+  status: "공연완료"
+  id: "PF261702"
+  source: "KOPIS 대중음악"
+- start: "2025-05-24"
+  end: "2025-05-24"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "윤희정 Spring Jazz Date [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF261387"
+  source: "KOPIS 대중음악"
+- start: "2025-05-24"
+  end: "2025-05-24"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "어텐션 라이브, 원슈타인+소코도모: ONE fine Day [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF264248"
+  source: "KOPIS 대중음악"
+- start: "2025-05-25"
+  end: "2025-05-25"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "RETRO & NEWTRO MUSIC, 최재훈 Ⅹ 먼데이키즈 (이진성) #2 [성남]"
+  schedule: "일요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF262012"
+  source: "KOPIS 대중음악"
+- start: "2025-05-25"
+  end: "2025-05-25"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "데뷔 60주념 기념 공연, 남진 전국투어 [안산]"
+  schedule: "일요일(14:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF262509"
+  source: "KOPIS 대중음악"
+- start: "2025-05-25"
+  end: "2025-05-25"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "변진섭 전국투어 콘서트: 변천사 시즌2 [안산]"
+  schedule: "일요일(18:30)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF262444"
+  source: "KOPIS 대중음악"
+- start: "2025-05-30"
+  end: "2025-05-30"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "The Yellow Notes, Almost Bright [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF263921"
+  source: "KOPIS 대중음악"
+- start: "2025-05-31"
+  end: "2025-05-31"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "이재훈 전국투어 콘서트: THE 이재훈 31년 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF261612"
+  source: "KOPIS 대중음악"
+- start: "2025-05-31"
+  end: "2025-05-31"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "반석산 피크닉: 유다빈밴드X더픽스X블루디 [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF258383"
+  source: "KOPIS 대중음악"
+- start: "2025-06-01"
+  end: "2025-06-01"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "심수봉 전국투어 콘서트: 꽃길 [용인]"
+  schedule: "일요일(17:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF262805"
+  source: "KOPIS 대중음악"
+- start: "2025-06-07"
+  end: "2025-06-07"
+  city: "안양"
+  venue: "안양종합운동장 (실내체육관(정관장 아레나))"
+  address: "경기도 안양시 동안구 평촌대로 389 (비산동)"
+  dong: "비산3동"
+  dong_code: "41173530"
+  lat: 37.405515
+  lon: 126.94769
+  name: "현역가왕2 전국투어 콘서트 [안양]"
+  schedule: "토요일(13:00,18:00)"
+  venue_seats: 6690
+  status: "공연완료"
+  id: "PF261796"
+  source: "KOPIS 대중음악"
+- start: "2025-06-08"
+  end: "2025-06-08"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "주현미, 가요 백년을 노래하다 [하남]"
+  schedule: "일요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF265119"
+  source: "KOPIS 대중음악"
+- start: "2025-06-12"
+  end: "2025-06-12"
+  city: "화성"
+  venue: "누림아트홀 (누림아트홀)"
+  address: "경기도 화성시 남양읍 시청로 155"
+  dong: "남양읍"
+  dong_code: "41590262"
+  lat: 37.1987619
+  lon: 126.82857749999994
+  name: "주현미 with 트로티카: 트로트 완전정복2"
+  schedule: "목요일(19:30)"
+  venue_seats: 360
+  status: "공연완료"
+  id: "PF258388"
+  source: "KOPIS 대중음악"
+- start: "2025-06-13"
+  end: "2025-06-13"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (반석아트홀)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "금요일N재즈: 킹스턴루디스카 & 나희경 [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF258384"
+  source: "KOPIS 대중음악"
+- start: "2025-06-14"
+  end: "2025-06-14"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "빅3 시즌2, 행복한만남: 강진, 김용임, 진성 [부천]"
+  schedule: "토요일(13:00,18:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF263446"
+  source: "KOPIS 대중음악"
+- start: "2025-06-21"
+  end: "2025-06-22"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "멜로망스 전국투어 콘서트: Romance Station [수원]"
+  schedule: "토요일(17:00), 일요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF263569"
+  source: "KOPIS 대중음악"
+- start: "2025-06-24"
+  end: "2025-06-24"
+  city: "부천"
+  venue: "부천아트센터 (소공연장)"
+  address: "경기도 부천시 소향로 165(중동)"
+  dong: "중1동"
+  dong_code: "41192630"
+  lat: 37.5021641
+  lon: 126.7663981
+  name: "색소포니스트 신경숙 첫번째 콘서트: 신! 나는 재즈 夜 [부천]"
+  schedule: "화요일(19:30)"
+  venue_seats: 1749
+  status: "공연완료"
+  id: "PF266924"
+  source: "KOPIS 대중음악"
+- start: "2025-06-28"
+  end: "2025-06-28"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "이재훈 전국투어 콘서트: THE 이재훈 31년 [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF263434"
+  source: "KOPIS 대중음악"
+- start: "2025-06-28"
+  end: "2025-06-28"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (야외공연장)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "반석산 피크닉: 홍이삭X짙은X김제형 [화성]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF258367"
+  source: "KOPIS 대중음악"
+- start: "2025-07-05"
+  end: "2025-07-05"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "이승철 콘서트: 오케스트락2 [수원]"
+  schedule: "토요일(16:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF261528"
+  source: "KOPIS 대중음악"
+- start: "2025-07-05"
+  end: "2025-07-05"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "하남문화재단 기획공연, 임한별 & 치타"
+  schedule: "토요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF266746"
+  source: "KOPIS 대중음악"
+- start: "2025-07-06"
+  end: "2025-07-06"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "윤종신 전국투어 콘서트: 그때 [용인]"
+  schedule: "일요일(16:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF264974"
+  source: "KOPIS 대중음악"
+- start: "2025-07-13"
+  end: "2025-07-13"
+  city: "수원"
+  venue: "DOT [수원] (DOT [수원])"
+  address: "경기도 수원시 팔달구 화서문로 34-1 (신풍동)"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.284978
+  lon: 127.01184
+  name: "철조망: METAL SYNDICATE NETWORK [수원]"
+  schedule: "일요일(18:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF268789"
+  source: "KOPIS 대중음악"
+- start: "2025-07-19"
+  end: "2025-07-20"
+  city: "용인"
+  venue: "경희대학교 (선승관(종합체육관))"
+  address: "경기도 용인시 기흥구 덕영대로 1732 (서천동)"
+  dong: "서농동"
+  dong_code: "41463550"
+  lat: 37.2449102
+  lon: 127.0789628
+  name: "미스터트롯3 전국투어 콘서트 [수원]"
+  schedule: "토요일(13:00,18:00), 일요일(13:00)"
+  venue_seats: 1834
+  status: "공연완료"
+  id: "PF261070"
+  source: "KOPIS 대중음악"
+- start: "2025-07-19"
+  end: "2025-07-19"
+  city: "화성"
+  venue: "장안대학교 (일야아트홀)"
+  address: "경기도 화성시 봉담읍 삼천병마로 1182"
+  dong: "봉담읍"
+  dong_code: "41590253"
+  lat: 37.2132873
+  lon: 126.9444821
+  name: "조항조 전국투어 콘서트: 생각 [화성]"
+  schedule: "토요일(19:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF266758"
+  source: "KOPIS 대중음악"
+- start: "2025-07-19"
+  end: "2025-07-19"
+  city: "화성"
+  venue: "장안대학교 (일야아트홀)"
+  address: "경기도 화성시 봉담읍 삼천병마로 1182"
+  dong: "봉담읍"
+  dong_code: "41590253"
+  lat: 37.2132873
+  lon: 126.9444821
+  name: "데뷔 60주년 기념공연, 남진 전국투어 콘서트 [화성]"
+  schedule: "토요일(14:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF266679"
+  source: "KOPIS 대중음악"
+- start: "2025-07-20"
+  end: "2025-07-20"
+  city: "화성"
+  venue: "장안대학교 (일야아트홀)"
+  address: "경기도 화성시 봉담읍 삼천병마로 1182"
+  dong: "봉담읍"
+  dong_code: "41590253"
+  lat: 37.2132873
+  lon: 126.9444821
+  name: "김정민 전국투어 콘서트: LIVE STAR [화성]"
+  schedule: "일요일(13:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF267568"
+  source: "KOPIS 대중음악"
+- start: "2025-07-20"
+  end: "2025-07-20"
+  city: "화성"
+  venue: "장안대학교 (일야아트홀)"
+  address: "경기도 화성시 봉담읍 삼천병마로 1182"
+  dong: "봉담읍"
+  dong_code: "41590253"
+  lat: 37.2132873
+  lon: 126.9444821
+  name: "변진섭 전국투어 콘서트: 변천사 시즌2 [화성]"
+  schedule: "일요일(18:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF267359"
+  source: "KOPIS 대중음악"
+- start: "2025-07-26"
+  end: "2025-07-26"
+  city: "광명"
+  venue: "광명시민회관 (대공연장)"
+  address: "경기도 광명시 시청로 20 (철산동)"
+  dong: "철산3동"
+  dong_code: "41210610"
+  lat: 37.4770159
+  lon: 126.86367769999993
+  name: "Summer Beat (서머 비트)"
+  schedule: "토요일(15:00)"
+  venue_seats: 822
+  status: "공연완료"
+  id: "PF268212"
+  source: "KOPIS 대중음악"
+- start: "2025-07-26"
+  end: "2025-07-27"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "미스터트롯3 전국투어 콘서트 [부천]"
+  schedule: "토요일(13:00,18:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF263538"
+  source: "KOPIS 대중음악"
+- start: "2025-08-02"
+  end: "2025-08-02"
+  city: "수원"
+  venue: "씨드콘서트홀(SEED CONCERT HALL) (공연장)"
+  address: "경기도 수원시 팔달구 매산로 124 (교동)"
+  dong: "매교동"
+  dong_code: "41115650"
+  lat: 37.271307
+  lon: 127.014273
+  name: "다혜, 동진과 함께하는 이층버스의 여름여행: 밴드이층버스 27번째 소리선물"
+  schedule: "토요일(16:00)"
+  venue_seats: 150
+  status: "공연완료"
+  id: "PF268403"
+  source: "KOPIS 대중음악"
+- start: "2025-08-02"
+  end: "2025-08-03"
+  city: "수원"
+  venue: "수원월드컵경기장 (보조경기장)"
+  address: "경기도 수원시 팔달구 월드컵로 310 (우만동) 4층"
+  dong: "우만1동"
+  dong_code: "41115710"
+  lat: 37.2863374
+  lon: 127.03645630000005
+  name: "싸이흠뻑쇼: SUMMERSWAG [수원]"
+  schedule: "토요일 ~ 일요일(18:00)"
+  venue_seats: 42861
+  status: "공연완료"
+  id: "PF266807"
+  source: "KOPIS 대중음악"
+- start: "2025-08-12"
+  end: "2025-08-12"
+  city: "안산"
+  venue: "안산문화예술의전당 (별무리극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "서울예술대학교 예대음악연구회, SOUND VOYAGE: 소리의 돛을 올리며 [안산]"
+  schedule: "화요일(18:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF271958"
+  source: "KOPIS 대중음악"
+- start: "2025-08-17"
+  end: "2025-08-17"
+  city: "수원"
+  venue: "DOT [수원] (DOT [수원])"
+  address: "경기도 수원시 팔달구 화서문로 34-1 (신풍동)"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.284978
+  lon: 127.01184
+  name: "HYPERNOSIS [수원]"
+  schedule: "일요일(18:30)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF271798"
+  source: "KOPIS 대중음악"
+- start: "2025-08-17"
+  end: "2025-08-17"
+  city: "화성"
+  venue: "히든 사운드 (히든 사운드)"
+  address: "경기도 화성시 지산1길 22-4 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.2082325
+  lon: 127.1122574
+  name: "히든 사운드 시즌 콘서트, 윱 반 라인 라임"
+  schedule: "일요일(17:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF268270"
+  source: "KOPIS 대중음악"
+- start: "2025-08-23"
+  end: "2025-08-23"
+  city: "수원"
+  venue: "수원종합운동장 (실내체육관)"
+  address: "경기도 수원시 장안구 경수대로 893 (조원동)"
+  dong: "조원1동"
+  dong_code: "41111597"
+  lat: 37.298395
+  lon: 127.008986
+  name: "현역가왕2 전국투어 콘서트 [수원]"
+  schedule: "토요일(13:00,18:00)"
+  venue_seats: 5145
+  status: "공연완료"
+  id: "PF263744"
+  source: "KOPIS 대중음악"
+- start: "2025-08-24"
+  end: "2025-08-24"
+  city: "부천"
+  venue: "복사골문화센터 (아트홀)"
+  address: "경기도 부천시 장말로 107 (상동)"
+  dong: "상1동"
+  dong_code: "41192680"
+  lat: 37.49479
+  lon: 126.75404900000001
+  name: "김장훈 전국투어 콘서트: 위대한 쇼맨 [부천]"
+  schedule: "일요일(17:00)"
+  venue_seats: 712
+  status: "공연완료"
+  id: "PF269222"
+  source: "KOPIS 대중음악"
+- start: "2025-08-27"
+  end: "2025-08-27"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "Beyond the Jazz, 프렐류드 [하남]"
+  schedule: "수요일(20:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF268253"
+  source: "KOPIS 대중음악"
+- start: "2025-09-06"
+  end: "2025-09-06"
+  city: "부천"
+  venue: "부천실내체육관 (부천실내체육관)"
+  address: "경기도 부천시 석천로 293 (중동)"
+  dong: "중4동"
+  dong_code: "41192660"
+  lat: 37.513411
+  lon: 126.76326189999997
+  name: "현역가왕2 전국투어 콘서트 [부천]"
+  schedule: "토요일(13:00,18:00)"
+  venue_seats: 5403
+  status: "공연완료"
+  id: "PF268867"
+  source: "KOPIS 대중음악"
+- start: "2025-09-06"
+  end: "2025-09-06"
+  city: "안산"
+  venue: "안산문화예술의전당 (해돋이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "이승환 35주년 콘서트: HEAVEN [안산]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF269102"
+  source: "KOPIS 대중음악"
+- start: "2025-09-07"
+  end: "2025-09-07"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "정동하 X 알리 THE GREATEST: 불후의명곡 [수원]"
+  schedule: "일요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF268473"
+  source: "KOPIS 대중음악"
+- start: "2025-09-12"
+  end: "2025-09-12"
+  city: "포천"
+  venue: "포천반월아트홀 (대극장)"
+  address: "경기도 포천시 군내면 청성로 111"
+  dong: "군내면"
+  dong_code: "41650310"
+  lat: 37.8958535
+  lon: 127.21221459999992
+  name: "김광석과 친구들 [포천]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1162
+  status: "공연완료"
+  id: "PF272471"
+  source: "KOPIS 대중음악"
+- start: "2025-09-12"
+  end: "2025-09-12"
+  city: "화성"
+  venue: "누림아트홀 (누림아트홀)"
+  address: "경기도 화성시 남양읍 시청로 155"
+  dong: "남양읍"
+  dong_code: "41590262"
+  lat: 37.1987619
+  lon: 126.82857749999994
+  name: "주현미 with 트로티카: 트로트 완전정복3"
+  schedule: "금요일(19:30)"
+  venue_seats: 360
+  status: "공연완료"
+  id: "PF268729"
+  source: "KOPIS 대중음악"
+- start: "2025-09-13"
+  end: "2025-09-13"
+  city: "화성"
+  venue: "인스파이어 컬쳐홀 (인스파이어 컬쳐홀)"
+  address: "경기도 화성시 동탄첨단산업1로 27 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.211026
+  lon: 127.08947
+  name: "A-Fuzz Fuzion Jazz Band [화성]"
+  schedule: "토요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF273738"
+  source: "KOPIS 대중음악"
+- start: "2025-09-19"
+  end: "2025-09-19"
+  city: "화성"
+  venue: "동탄복합문화센터 반석아트홀 (반석아트홀)"
+  address: "경기도 화성시 노작로 134 (반송동)"
+  dong: "동탄1동"
+  dong_code: "41590585"
+  lat: 37.2006588
+  lon: 127.07391230000007
+  name: "금요일N재즈, 레미 파노시앙 트리오 & 카리나 네뷸라 [화성]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1155
+  status: "공연완료"
+  id: "PF268506"
+  source: "KOPIS 대중음악"
+- start: "2025-09-20"
+  end: "2025-09-20"
+  city: "수원"
+  venue: "정조테마공연장 (정조테마공연장)"
+  address: "경기도 수원시 팔달구 정조로 817 (팔달로1가)"
+  dong: "행궁동"
+  dong_code: "41115740"
+  lat: 37.2810212
+  lon: 127.0162158
+  name: "고상지 트리오와 함께 하는 탱고와 클래식 공연: 반도네온과 함께 떠나는 이 세계 여행 [수원]"
+  schedule: "토요일(16:00)"
+  venue_seats: 258
+  status: "공연완료"
+  id: "PF271023"
+  source: "KOPIS 대중음악"
+- start: "2025-09-20"
+  end: "2025-09-21"
+  city: "화성"
+  venue: "화성특례시 정조효공원 (화성특례시 정조효공원)"
+  address: "경기도 화성시 장조1로 34 (안녕동)"
+  dong: "화산동"
+  dong_code: "41590570"
+  lat: 37.2066116
+  lon: 126.99502
+  name: "경기인디뮤직페스티벌 [화성]"
+  schedule: "토요일(11:50), 일요일(12:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF268393"
+  source: "KOPIS 대중음악"
+- start: "2025-09-27"
+  end: "2025-09-27"
+  city: "용인"
+  venue: "용인시문화예술회관 (처인홀)"
+  address: "경기도 용인시 처인구 중부대로1392번길 15 (김량장동)"
+  dong: "중앙동"
+  dong_code: "41461510"
+  lat: 37.2317133
+  lon: 127.19885390000002
+  name: "어텐션 라이브, 홍이삭+공원: Amazing Moment [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 626
+  status: "공연완료"
+  id: "PF269519"
+  source: "KOPIS 대중음악"
+- start: "2025-09-28"
+  end: "2025-09-28"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "DMZ 재즈 오케스트라의 Swing & Funky [수원]"
+  schedule: "일요일(15:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF270972"
+  source: "KOPIS 대중음악"
+- start: "2025-09-28"
+  end: "2025-09-28"
+  city: "하남"
+  venue: "하남문화예술회관 (검단홀(대극장))"
+  address: "경기도 하남시 신평로 125 (덕풍동)"
+  dong: "덕풍3동"
+  dong_code: "41450560"
+  lat: 37.544736
+  lon: 127.20683669999994
+  name: "윤복희 콘서트: 삶 [하남]"
+  schedule: "일요일(17:00)"
+  venue_seats: 1291
+  status: "공연완료"
+  id: "PF269962"
+  source: "KOPIS 대중음악"
+- start: "2025-10-03"
+  end: "2025-10-03"
+  city: "화성"
+  venue: "인스파이어 컬쳐홀 (인스파이어 컬쳐홀)"
+  address: "경기도 화성시 동탄첨단산업1로 27 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.211026
+  lon: 127.08947
+  name: "플루티스트 고유진 Quartet Jazz [화성]"
+  schedule: "금요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF275347"
+  source: "KOPIS 대중음악"
+- start: "2025-10-11"
+  end: "2025-10-11"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "임창정 30주년 콘서트: 촌스러운 콘서트 [수원]"
+  schedule: "토요일(17:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF273134"
+  source: "KOPIS 대중음악"
+- start: "2025-10-11"
+  end: "2025-10-11"
+  city: "용인"
+  venue: "용인포은아트홀 (용인포은아트홀)"
+  address: "경기도 용인시 수지구 포은대로 499 (죽전동)"
+  dong: "죽전2동"
+  dong_code: "41465550"
+  lat: 37.3256631
+  lon: 127.10469480000006
+  name: "최백호 전국투어 콘서트: 낭만에 대하여 [용인]"
+  schedule: "토요일(17:00)"
+  venue_seats: 1259
+  status: "공연완료"
+  id: "PF269518"
+  source: "KOPIS 대중음악"
+- start: "2025-10-16"
+  end: "2025-10-16"
+  city: "화성"
+  venue: "인스파이어 컬쳐홀 (인스파이어 컬쳐홀)"
+  address: "경기도 화성시 동탄첨단산업1로 27 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.211026
+  lon: 127.08947
+  name: "손승연 CLUB TOUR [화성]"
+  schedule: "목요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF275410"
+  source: "KOPIS 대중음악"
+- start: "2025-10-19"
+  end: "2025-10-19"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (대극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "조항조 전국투어 콘서트: 생각 [수원]"
+  schedule: "일요일(18:00)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF272948"
+  source: "KOPIS 대중음악"
+- start: "2025-10-24"
+  end: "2025-10-24"
+  city: "수원"
+  venue: "수원SK아트리움 (소공연장)"
+  address: "경기도 수원시 장안구 이목로 24-25 (정자동)"
+  dong: "정자1동"
+  dong_code: "41111571"
+  lat: 37.3096379
+  lon: 126.98655699999995
+  name: "수원SK아트리움 하우스 콘서트, 지민도로시의 Refresh: New Wave [수원]"
+  schedule: "금요일(19:30)"
+  venue_seats: 1250
+  status: "공연완료"
+  id: "PF263510"
+  source: "KOPIS 대중음악"
+- start: "2025-10-26"
+  end: "2025-10-26"
+  city: "안산"
+  venue: "안산문화예술의전당 (달맞이극장)"
+  address: "경기도 안산시 단원구 화랑로 312 (고잔동)"
+  dong: "고잔동"
+  dong_code: "41273525"
+  lat: 37.3196723
+  lon: 126.82255570000007
+  name: "안산시민과 함께하는 안산농협 로컬푸드 음악회 [안산]"
+  schedule: "일요일(14:00)"
+  venue_seats: 3429
+  status: "공연완료"
+  id: "PF276328"
+  source: "KOPIS 대중음악"
+- start: "2025-10-26"
+  end: "2025-10-26"
+  city: "화성"
+  venue: "소다 미술관 (소다 미술관)"
+  address: "경기도 화성시 효행로707번길 30 (안녕동)"
+  dong: "화산동"
+  dong_code: "41590570"
+  lat: 37.201595
+  lon: 127.00615
+  name: "윱반라인 4집 앨범, Between Fact & Fiction: Live [화성]"
+  schedule: "일요일(16:30)"
+  venue_seats: 50
+  status: "공연완료"
+  id: "PF275302"
+  source: "KOPIS 대중음악"
+- start: "2025-10-31"
+  end: "2025-10-31"
+  city: "수원"
+  venue: "경기아트센터(구. 경기도문화의전당) (소극장)"
+  address: "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당"
+  dong: "인계동"
+  dong_code: "41115730"
+  lat: 37.2618899
+  lon: 127.0374319
+  name: "대한민국 피아노페스티벌, 조윤성트리오 재즈콘서트: The Jazz X Classic [수원]"
+  schedule: "금요일(19:30)"
+  venue_seats: 3032
+  status: "공연완료"
+  id: "PF273788"
+  source: "KOPIS 대중음악"
+- start: "2025-10-31"
+  end: "2025-10-31"
+  city: "화성"
+  venue: "인스파이어 컬쳐홀 (인스파이어 컬쳐홀)"
+  address: "경기도 화성시 동탄첨단산업1로 27 (영천동)"
+  dong: "동탄5동"
+  dong_code: "41590590"
+  lat: 37.211026
+  lon: 127.08947
+  name: "차기은 Jazz with Movement [화성]"
+  schedule: "금요일(19:00)"
+  venue_seats: 0
+  status: "공연완료"
+  id: "PF276703"
+  source: "KOPIS 대중음악"
