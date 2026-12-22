@@ -1,4 +1,4 @@
-# preprocessing — 카드 데이터 전처리
+# preprocessing — 데이터 수집 · 전처리
 
 ## aggregate_monthly.py
 
@@ -53,3 +53,46 @@ python preprocessing/build_unified_master.py \
   - 축제 날짜 오타 2건 교정 (`안양충훈벚꽃축제 2025` `4/5~4/6`, `화성 정조효문화제 2023` `10/7~10/8`)
   - 기온 순서 역전 6건 보정 (`ta_avg_f`가 실측 `[min, max]` 밖인 경우 실측 중간값 적용, `ta_avg_order_fixed=1` 표시)
   - `is_clean_control_day`에 시 경계 포함 축제/장기축제 인접 동(`fest_nb_all`, `long_fest_nb_all`)과 동일 동 스포츠·콘서트 제외 반영, 과천·이천 미수집 구분용 `has_events_data` 추가
+
+---
+
+## fetch_weather.py · fetch_weather_warnings.py
+
+기상청 [API허브](https://apihub.kma.go.kr)에서 12개 시의 일별 날씨와 기상특보(2022-01-01 ~ 2025-10-31)를 받아, `build_unified_master.py`의 `--weather-dir`에 넣을 CSV를 만듭니다.
+
+**이미 받은 파일은 팀 드라이브 [07_추가확보데이터 > 날씨 데이터](https://drive.google.com/drive/folders/1HmtFeSgIlGlZa8NXoP6_AVtjRSuU9yAi)에 있습니다(팀원만 열람).** 그대로 쓰려면 내려받아 `data/external/weather/`에 두면 되고, 다시 받을 때만 아래를 실행합니다.
+
+```bash
+pip install pandas
+cp .env.example .env    # KMA_API_KEY에 API허브 인증키 입력
+python preprocessing/fetch_weather.py --out data/external/weather
+python preprocessing/fetch_weather_warnings.py --out data/external/weather
+```
+
+API 응답 원문은 `<out>/raw`, `<out>/raw_warning`에 남고, 다시 실행하면 이미 받은 것은 건너뜁니다. 받지 못한 달이 있으면 결측으로 두고 종료 코드 1로 끝납니다. 결과 파일은 커밋하지 않습니다.
+
+| 파일 | 내용 |
+|---|---|
+| `weather_daily.csv` | 날짜 × 시 일별 날씨 (16,800행) |
+| `weather_missing.csv` | 시별 원래 결측률(%)과 비 온 날(1mm 이상) 수 |
+| `weather_stations.csv` | 시별로 쓴 관측소 번호 · 종류 · 위치 |
+| `weather_warning_daily.csv` | 날짜 × 시 특보 표시 (16,800행) |
+| `weather_warning_events.csv` | 특보 발표 · 해제 기록 (4,573건) |
+
+`weather_daily.csv`의 열
+
+| 열 | 설명 |
+|---|---|
+| `stn`, `src` | 관측소 번호, 종류(ASOS 종관 / AWS 방재) |
+| `ta_avg`, `ta_max`, `ta_min`, `rn_day` | 원래 값. 일평균 · 최고 · 최저기온(℃), 일강수량(mm). 결측은 빈칸 |
+| `*_f` | 결측을 같은 날 가장 가까운 관측소 값으로 채운 값. **모델에는 이 열을 씁니다** |
+| `*_from` | 채울 때 값을 가져온 시. 빈칸이면 원래 값 |
+
+`weather_warning_daily.csv`는 폭염 · 한파 · 호우 · 대설 · 강풍 · 건조 · 태풍마다 그날 가장 높은 단계를 적습니다(0 없음, 2 주의보, 3 경보). `특보_아무거나`는 하나라도 있으면 1입니다.
+
+처리 규칙과 주의점
+
+- 강수의 AWS `null`과 ASOS `-9.0`은 비가 오지 않은 것(0)으로, AWS `x`와 기온의 ASOS `-9.0`은 결측으로 봅니다.
+- 원래 결측이 많은 곳은 안양(강수 14.2%)과 용인(강수 11.5%)입니다. 채운 칸은 평균기온 397개, 강수 769개입니다.
+- 평균기온만 이웃 값으로 채운 날은 `ta_avg_f`가 최저 · 최고기온 범위를 벗어날 수 있습니다. `build_unified_master.py`가 보정합니다.
+- 예비특보는 효력이 없어 뺐습니다. 특보 단계 · 명령 코드는 기상청 관례대로 해석했고 공식 코드표와 대조하지는 않았습니다.
