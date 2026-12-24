@@ -36,7 +36,7 @@ iM Digital Banker Academy 유희왕 팀 프로젝트이며 기간은 2026-12-21 
 | [`festivals/`](festivals/) | 축제 목록과 출처 |
 | [`events/`](events/) | 경기 · 콘서트 일정, 대형 매장 · 교통 개통 목록 |
 | [`preprocessing/`](preprocessing/) | 카드 매출 집계, 외부 데이터 결합, 학습 테이블 생성 |
-| [`analysis/`](analysis/) | 매출 효과 계산 [코드](analysis/festival_effect.py)와 [실행 방법](analysis/FESTIVAL_EFFECT.md), 탐색 분석 스크립트와 [결과 요약](analysis/EDA_Q1_Q5_REPORT.md), 축제 후기 URL 수집 |
+| [`analysis/`](analysis/) | 매출 효과 계산 [코드](analysis/festival_effect.py)와 [실행 방법](analysis/FESTIVAL_EFFECT.md), 참고용 [개선 모델](analysis/FESTIVAL_EFFECT_IMPROVED.md), 탐색 분석 스크립트와 [결과 요약](analysis/EDA_Q1_Q5_REPORT.md), 축제 후기 URL 수집 |
 | [`tests/`](tests/) | 가상 자료로 돌리는 테스트 |
 
 ## 학습 테이블 만드는 순서
