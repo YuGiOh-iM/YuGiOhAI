@@ -10,7 +10,8 @@
   uv run analysis/festival_effect.py placebo <out> --models ridge --events <회차들>      비교할 공식 Ridge (먼저 실행)
   uv run analysis/chronos_zero_shot.py run   <out> --weights <모델 폴더 또는 이름>        대표 5건 계산 후 점수 출력
   uv run analysis/chronos_zero_shot.py score <out>                                     저장한 결과의 점수만 다시 보기
-입력 경로 옵션(--panel 등)과 --events는 festival_effect.py와 같다. 자세한 설명: analysis/CHRONOS_ZERO_SHOT.md
+입력 경로 옵션(--panel 등)과 --events는 festival_effect.py와 같다. --all을 붙이면 79회차를 모두 계산한다.
+자세한 설명: analysis/CHRONOS_ZERO_SHOT.md (5건), analysis/CHRONOS_79.md (79회차)
 """
 import argparse
 import sys
@@ -22,6 +23,7 @@ ap.add_argument("out", type=Path)
 ap.add_argument("--weights", default="amazon/chronos-2", help="모델 폴더 또는 허깅페이스 이름")
 ap.add_argument("--inputs", default="ridge,none", help="ridge: 공식 Ridge와 같은 입력, none: 매출 기록만")
 ap.add_argument("--device", default="cpu")
+ap.add_argument("--all", action="store_true", help="대표 5건 대신 79회차 모두")
 A, rest = ap.parse_known_args()
 sys.argv = ["festival_effect.py", "score", str(A.out), "--models", "ridge", *rest]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -35,6 +37,8 @@ D = pd.Timedelta
 NAMES = {"ridge": "Chronos-2 (Ridge와 같은 입력)", "none": "Chronos-2 (매출 기록만)"}
 OUT = A.out / f"chronos_{F.A.target}"
 EVENTS = sorted(x for x in F.A.events.split(",") if x) or sorted(F.REP5)
+if A.all:  # 학습일이 모자라 공식 계산에서도 빠지는 회차는 뺀다
+    EVENTS = [ev for ev, r in F.f.iterrows() if len(F.train_dates(r.start, r.main_dong)) >= F.MIN_TRAIN]
 if set(A.inputs.split(",")) - set(NAMES):
     sys.exit(f"--inputs에는 {list(NAMES)}만 쓸 수 있습니다")
 

@@ -293,6 +293,7 @@ def main():
     ap.add_argument("--events", default="", help="쉼표로 구분된 event_id (비우면 전체 80회차 중 유효 79회차)")
     ap.add_argument("--jobs", type=int, default=-1)
     ap.add_argument("--out", type=Path, default=None, help="선택: 회차별 점수 CSV 저장 경로 (data/ 아래 권장)")
+    ap.add_argument("--raw", type=Path, default=None, help="선택: 동마다 한 줄인 가짜 축제 결과 저장 경로 (매출액이 들어 있어 data/ 아래에만)")
     args = ap.parse_args()
 
     for pth in [args.panel, args.festivals, args.surge]:
@@ -309,6 +310,10 @@ def main():
     all_rows = [row for sub in res_lists for row in sub]
     df = pd.DataFrame(all_rows, columns=["event_id", "pid", "actual_sum", "pred_sum", "abs_err_sum", "e"])
     print(f"계산 완료 ({time.time() - t1:.1f}s). 유효 회차: {df.event_id.nunique()}건, 총 행: {len(df)}", flush=True)
+
+    if args.raw is not None:
+        args.raw.parent.mkdir(parents=True, exist_ok=True)
+        df.to_csv(args.raw, index=False, encoding="utf-8-sig")
 
     g = df.groupby("event_id")
     sc = pd.DataFrame({
