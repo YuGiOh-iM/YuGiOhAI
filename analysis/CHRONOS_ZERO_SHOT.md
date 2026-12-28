@@ -2,6 +2,8 @@
 
 `chronos_zero_shot.py`는 공개된 시계열 파운데이션 모델 [Chronos-2](https://huggingface.co/amazon/chronos-2)(Apache-2.0)로 "축제가 없었다면 나왔을 매출"을 예측하고, 공식 Ridge와 같은 가짜 축제로 채점합니다.
 
+> **79회차 전체 결과는 [CHRONOS_79.md](CHRONOS_79.md)에 있습니다.**
+>
 > **공식 모델과 결과는 바뀌지 않습니다.** 대표 축제 5건의 가짜 축제 999개만 본 첫 비교입니다. 실제 축제의 효과는 계산하지 않습니다.
 
 ## 1. 방법
