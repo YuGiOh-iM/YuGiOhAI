@@ -7,7 +7,7 @@
 비교 동, 가짜 축제, 학습 기간, 기본 입력은 festival_effect.py의 함수를 그대로 쓰고, 입력만 한 묶음씩 더한다.
 
 사용 (저장소 폴더에서. <out>은 data/ 아래로):
-  uv run analysis/ridge_extra_features.py run   <out> --sales <할인 행사 기간 CSV>   79회차 계산 후 점수 출력 (CPU 4개로 약 15분)
+  uv run analysis/ridge_extra_features.py run   <out> --sales <할인 행사 기간 CSV>   79회차 계산 후 점수 출력 (CPU 4개로 약 6분)
   uv run analysis/ridge_extra_features.py score <out>                              저장한 결과의 점수만 다시 보기
 입력 경로 옵션(--panel 등)과 --events, --jobs는 festival_effect.py와 같다. 자세한 설명: analysis/RIDGE_EXTRA_FEATURES.md
 """
