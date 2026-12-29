@@ -1,6 +1,6 @@
 # /// script
 # requires-python = "==3.12.*"
-# dependencies = ["pandas==3.1.2", "numpy==2.5.5", "scikit-learn==1.10.0", "lightgbm==4.7.0", "chronos-forecasting==3.0.0", "peft"]
+# dependencies = ["pandas==3.1.2", "numpy==2.5.5", "scikit-learn==1.10.0", "lightgbm==4.7.0", "chronos-forecasting==3.0.0", "peft==0.22.0"]
 # ///
 """Chronos-2를 우리 매출로 파인튜닝(LoRA)하고, 학습에 쓰지 않은 2025년 축제로만 채점한다 (실험용).
 
