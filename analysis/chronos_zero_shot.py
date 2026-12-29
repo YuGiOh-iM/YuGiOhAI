@@ -13,6 +13,7 @@
 입력 경로 옵션(--panel 등)과 --events는 festival_effect.py와 같다. --all을 붙이면 79회차를 모두 계산한다.
 --extra로 입력을 한 가지씩 바꿔 볼 수 있다. 결과는 chronos_<매출 열>_<이름> 폴더에 따로 저장한다.
 자세한 설명: analysis/CHRONOS_ZERO_SHOT.md (5건), analysis/CHRONOS_79.md (79회차), analysis/CHRONOS_EXTRA_INPUTS.md (입력 바꾸기)
+--weights amazon/chronos-3-base로 Chronos-3를 쓸 수 있다. 설명: analysis/CHRONOS_3.md
 """
 import argparse
 import sys
@@ -38,12 +39,13 @@ import pandas as pd  # noqa: E402
 import festival_effect as F  # noqa: E402
 
 D = pd.Timedelta
-NAMES = {"ridge": "Chronos-2 (Ridge와 같은 입력)", "none": "Chronos-2 (매출 기록만)"}
+VER = "3" if "chronos-3" in A.weights.lower() else "2"
+NAMES = {"ridge": f"Chronos-{VER} (Ridge와 같은 입력)", "none": f"Chronos-{VER} (매출 기록만)"}
 if A.extra:
-    NAMES["ridge"] = f"Chronos-2 (+ {EXTRA[A.extra]})"
+    NAMES["ridge"] = f"Chronos-{VER} (+ {EXTRA[A.extra]})"
     if A.inputs != "ridge":
         sys.exit("--extra는 --inputs ridge와 함께 씁니다")
-OUT = A.out / f"chronos_{F.A.target}{'_' + A.extra if A.extra else ''}"
+OUT = A.out / f"chronos{'3' if VER == '3' else ''}_{F.A.target}{'_' + A.extra if A.extra else ''}"
 MORE = {"localpay": ["incentive_pct"],
         "events": ["same_concert", "nb_concert", "same_baseball", "same_soccer", "nb_baseball", "nb_soccer"]}.get(A.extra, [])
 if MORE:  # 공식 코드가 읽지 않는 열
@@ -112,7 +114,9 @@ def run_event(pipe, ev, kind):
         kept.append(d)
         base.append(off[n:])
     fest, rows = np.asarray(future >= s), []
-    for d, off, o in zip(kept, base, pipe.predict(items, prediction_length=len(future), batch_size=512)):
+    # 다른 동의 입력에는 이 동의 축제 기간 매출이 들어 있다. 함께 예측하면(Chronos-3의 기본값) 정답이 새므로 끈다
+    out = pipe.predict(items, prediction_length=len(future), batch_size=512, cross_learning=False)
+    for d, off, o in zip(kept, base, out):
         q = o[0].numpy()  # (분위수, 날짜)
         p = np.expm1((q if len(q) == len(pipe.quantiles) else q.T) + off).mean(axis=0)[fest]  # 분위수 평균을 기댓값으로 쓴다
         a = np.expm1(F.Y.loc[s:e, d].values)
