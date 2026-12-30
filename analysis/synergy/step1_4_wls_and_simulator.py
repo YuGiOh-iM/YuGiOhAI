@@ -198,11 +198,7 @@ def run_step4_simulator(df: pd.DataFrame):
         # Step 2/3 검증 기반 리스크·시너지 배지
         badges = []
         if cfg["pop_total"] <= df["pop_total"].quantile(0.25):
-            badges.append({"type": "SYNERGY", "label": "소규모 상권 집중 효과", "note": "TWFE 순수 시너지 +25.2%p (음식업 +31.7%p, p<0.01)"})
-        if cfg["weekend"] == 1:
-            badges.append({"type": "SYNERGY", "label": "주말 개최 시너지", "note": "TWFE 음식업 순수 시너지 +22.6%p (p=0.013)"})
-        if cfg.get("charge_limit_manwon", 30) >= 50:
-            badges.append({"type": "POLICY", "label": "지역화폐 충전한도 ≥50만", "note": "음식업·결제건수 양(+)의 보조 시너지 (+4~9%p 방향)"})
+            badges.append({"type": "SYNERGY", "label": "소규모 상권 집중 효과", "note": "동×요일+날짜 고정효과 재계산 +13.8%p (음식업 +16.8%p, p<0.01)"})
         if cfg.get("heavy_rain_risk", False):
             badges.append({"type": "RISK", "label": "강수(≥20mm) 리스크", "note": "하남 이성산성·부천 비보이 사례: 큰비 시 15~20%p 하락 가능"})
         if cfg.get("pm10_bad_risk", False):
